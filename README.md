@@ -34,11 +34,14 @@ Options: `--platform=vinted|depop|ebay`, `--bg=white|warm|transparent`, `--lift=
 Output:
 
 - `output/studio_<name>.png`: a 1200x1500 (4:5) flat-lay shot. The garment is trimmed to its outline, scaled to fit inside 144px of padding and centred on a radial studio backdrop (`#FCFCFC` to `#F0F0F0` for `white`, `#F6F4F0` to `#EAE6DF` for `warm`), with a directional contact shadow and a tight edge shadow. `transparent` gives the same layout with no backdrop or shadow.
+- `output/debug_compare.png`: each cropped original next to its studio result, one row per photo, for spotting mask errors.
 - `output/listing.json`: brand, size, materials, condition, flaws, seller checks, title, description, prices and hashtags.
 
 What happens to the garment pixels:
 
-- The fal.ai Bria model only supplies the alpha mask. Colour comes from the original photo (after EXIF rotation), never from the model.
+- Solid black or white letterbox bars (phone screenshots) are cropped off first, losslessly, so the model and Gemini get full resolution on the photo. A side is only cropped where the photo meets the bar along a straight line.
+- fal.ai BiRefNet v2 (`General Use (Heavy)`, 2048x2048) only supplies the mask. Colour comes from the original photo (after EXIF rotation), never from the model.
+- The mask's soft edge values are kept (no thresholding), then feathered with a 0.6px blur so edges are anti-aliased.
 - The garment is scaled uniformly to fit the canvas. This resamples pixels but adds nothing.
 - With `--lift=on`, one global brightness curve lifts dark tones slightly. It scales R, G and B together (hue unchanged), is monotonic (a stain stays darker than the fabric around it) and is capped at +10%. Use `--lift=off` to keep colours exactly as photographed.
 - Nothing else touches the garment. Each saved PNG is decoded again and every opaque garment pixel is compared with the garment layer. A mismatch means a shadow or backdrop leaked onto the garment, and the image is not saved.

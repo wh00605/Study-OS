@@ -28,12 +28,16 @@ export async function encodeLosslessPng(rgb: Buffer, width: number, height: numb
 }
 
 /**
- * Pull only the alpha channel out of the model's cutout, resized to the
- * source dimensions if the model returned a different size.
+ * Read the segmentation result as a single-channel mask at the source size.
+ * Accepts either a cutout with alpha (uses the alpha channel) or a greyscale
+ * mask image (uses its brightness). The soft values are kept as they are:
+ * no thresholding, so partial-coverage edge pixels stay partial.
  */
-export async function extractMask(cutoutPng: Buffer, width: number, height: number): Promise<Buffer> {
-  const meta = await sharp(cutoutPng).metadata();
-  let pipeline = sharp(cutoutPng).ensureAlpha().extractChannel(3);
+export async function extractMask(maskOrCutout: Buffer, width: number, height: number): Promise<Buffer> {
+  const meta = await sharp(maskOrCutout).metadata();
+  let pipeline = meta.hasAlpha
+    ? sharp(maskOrCutout).ensureAlpha().extractChannel(3)
+    : sharp(maskOrCutout).toColourspace("b-w").extractChannel(0);
   if (meta.width !== width || meta.height !== height) {
     pipeline = pipeline.resize(width, height, { fit: "fill", kernel: "lanczos3" });
   }
@@ -42,6 +46,129 @@ export async function extractMask(cutoutPng: Buffer, width: number, height: numb
     throw new Error(`Unexpected mask shape ${info.width}x${info.height}x${info.channels}`);
   }
   return data;
+}
+
+/**
+ * Feather the mask with a tiny Gaussian (default 0.6px) so the edge is
+ * anti-aliased rather than stair-stepped. Symmetric, so it doesn't shrink
+ * or grow the garment outline.
+ */
+export async function featherMask(mask: Buffer, width: number, height: number, sigma = 0.6): Promise<Buffer> {
+  const { data, info } = await sharp(mask, { raw: { width, height, channels: 1 } })
+    .blur(sigma)
+    .extractChannel(0)
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+  if (info.channels !== 1 || data.length !== width * height) {
+    throw new Error(`Unexpected feathered mask shape ${info.width}x${info.height}x${info.channels}`);
+  }
+  return data;
+}
+
+export interface ContentBox {
+  left: number;
+  top: number;
+  width: number;
+  height: number;
+}
+
+/**
+ * Find solid black or white letterbox bars (phone screenshots, padded exports)
+ * and return the box inside them.
+ *
+ * A line (row or column) is bar if at least 85% of its pixels are near-black
+ * (luma <= 16) or near-white (luma >= 245), which tolerates status-bar text and
+ * buttons drawn on the bar. The photo is the longest run of non-bar lines.
+ * A side is only trimmed if the photo meets the bar along a straight edge: a
+ * line within 4px of the boundary must be at most 10% bar-coloured. That stops
+ * a garment on a white seamless backdrop being "cropped" to its own outline.
+ * Returns null when there is nothing to crop or the result would be
+ * implausibly small.
+ */
+export function findLetterbox(rgb: Buffer, width: number, height: number): ContentBox | null {
+  const luma = (i: number) => 0.2126 * rgb[i]! + 0.7152 * rgb[i + 1]! + 0.0722 * rgb[i + 2]!;
+  const barFraction = (count: number, at: (k: number) => number) => {
+    let dark = 0, light = 0;
+    for (let k = 0; k < count; k++) {
+      const l = luma(at(k));
+      if (l <= 16) dark++;
+      else if (l >= 245) light++;
+    }
+    return Math.max(dark, light) / count;
+  };
+  const longestRun = (fr: number[]): [number, number] => {
+    let best: [number, number] = [0, -1], start = -1;
+    fr.forEach((f, i) => {
+      const bar = f >= 0.85;
+      if (!bar && start < 0) start = i;
+      if ((bar || i === fr.length - 1) && start >= 0) {
+        const endIdx = bar ? i - 1 : i;
+        if (endIdx - start > best[1] - best[0]) best = [start, endIdx];
+        start = -1;
+      }
+    });
+    return best;
+  };
+  /** Trim to [lo, hi] only on sides where a clean photo line sits next to the boundary. */
+  const cleanEdges = (fr: number[], lo: number, hi: number): [number, number] => {
+    const clean = (from: number, step: number) =>
+      [0, 1, 2, 3].some((k) => {
+        const i = from + k * step;
+        return i >= lo && i <= hi && fr[i]! <= 0.1;
+      });
+    const a = lo > 0 && clean(lo, 1) ? lo + 2 : 0; // +2: skip anti-aliased boundary
+    const b = hi < fr.length - 1 && clean(hi, -1) ? hi - 2 : fr.length - 1;
+    return [a, b];
+  };
+
+  const rowFr = Array.from({ length: height }, (_, y) => barFraction(width, (x) => (y * width + x) * 3));
+  const [rTop, rBottom] = longestRun(rowFr);
+  if (rBottom < rTop) return null;
+  const [top, bottom] = cleanEdges(rowFr, rTop, rBottom);
+  const colFr = Array.from({ length: width }, (_, x) => barFraction(bottom - top + 1, (k) => ((top + k) * width + x) * 3));
+  const [cLeft, cRight] = longestRun(colFr);
+  if (cRight < cLeft) return null;
+  const [left, right] = cleanEdges(colFr, cLeft, cRight);
+
+  const box = { left, top, width: right - left + 1, height: bottom - top + 1 };
+  const trimmed = box.width < width - 8 || box.height < height - 8;
+  const plausible = box.width * box.height >= width * height * 0.25;
+  return trimmed && plausible ? box : null;
+}
+
+/** Lossless crop of a raw RGB buffer. */
+export function cropRgb(rgb: Buffer, width: number, box: ContentBox): Buffer {
+  const out = Buffer.alloc(box.width * box.height * 3);
+  for (let y = 0; y < box.height; y++) {
+    const from = ((box.top + y) * width + box.left) * 3;
+    rgb.copy(out, y * box.width * 3, from, from + box.width * 3);
+  }
+  return out;
+}
+
+/**
+ * Side-by-side check image: each photo's cropped original on the left and its
+ * studio result on the right, one row per photo, every panel 1000px tall.
+ */
+export async function debugCompare(rows: { original: Buffer; studio: Buffer }[]): Promise<Buffer> {
+  const H = 1000, GAP = 16;
+  const panels = await Promise.all(
+    rows.map(async (r) =>
+      Promise.all(
+        [r.original, r.studio].map(async (img) => {
+          const { data, info } = await sharp(img).resize({ height: H }).flatten({ background: "#888888" }).png().toBuffer({ resolveWithObject: true });
+          return { data, width: info.width };
+        }),
+      ),
+    ),
+  );
+  const width = Math.max(...panels.map(([a, b]) => a!.width + b!.width + GAP * 3));
+  const height = panels.length * (H + GAP) + GAP;
+  const composites = panels.flatMap(([a, b], i) => [
+    { input: a!.data, left: GAP, top: GAP + i * (H + GAP) },
+    { input: b!.data, left: GAP * 2 + a!.width, top: GAP + i * (H + GAP) },
+  ]);
+  return sharp({ create: { width, height, channels: 3, background: "#2b2b2b" } }).composite(composites).png().toBuffer();
 }
 
 /**

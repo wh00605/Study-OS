@@ -8,6 +8,10 @@ import {
   decodeOriented,
   encodeLosslessPng,
   extractMask,
+  featherMask,
+  findLetterbox,
+  cropRgb,
+  debugCompare,
   type Background,
   type StudioOptions,
 } from "./studio.js";
@@ -18,7 +22,7 @@ const OUTPUT_DIR = path.resolve("output");
 const IMAGE_EXT = new Set([".jpg", ".jpeg", ".png", ".webp"]);
 const PLATFORMS: Platform[] = ["vinted", "depop", "ebay"];
 const BACKGROUNDS: Background[] = ["white", "warm", "transparent"];
-const BG_MODEL = "fal-ai/bria/background/remove";
+const BG_MODEL = "fal-ai/birefnet/v2";
 
 function describe(err: unknown): string {
   const e = err as Error & { cause?: unknown };
@@ -64,18 +68,52 @@ async function download(url: string): Promise<Buffer> {
   return Buffer.from(await res.arrayBuffer());
 }
 
-async function processPhoto(photo: { name: string; data: Buffer }, opts: StudioOptions): Promise<string> {
-  const { rgb, width, height } = await decodeOriented(photo.data);
+interface PreparedPhoto {
+  name: string;
+  rgb: Buffer;
+  width: number;
+  height: number;
+  /** Lossless PNG of the oriented, letterbox-cropped photo. */
+  png: Buffer;
+  cropNote: string | null;
+}
 
-  // Upload a lossless, orientation-applied copy so the mask lines up pixel for pixel.
-  const uploadPng = await encodeLosslessPng(rgb, width, height);
-  const imageUrl = await fal.storage.upload(new Blob([new Uint8Array(uploadPng)], { type: "image/png" }));
+/** Decode, apply EXIF rotation and crop letterbox bars. All lossless. */
+async function preparePhoto(photo: { name: string; data: Buffer }): Promise<PreparedPhoto> {
+  const decoded = await decodeOriented(photo.data);
+  let { rgb, width, height } = decoded;
+  let cropNote: string | null = null;
+  const box = findLetterbox(rgb, width, height);
+  if (box) {
+    rgb = cropRgb(rgb, width, box);
+    cropNote = `cropped letterbox ${width}x${height} -> ${box.width}x${box.height}`;
+    width = box.width;
+    height = box.height;
+  }
+  return { name: photo.name, rgb, width, height, png: await encodeLosslessPng(rgb, width, height), cropNote };
+}
 
-  const result = await fal.subscribe(BG_MODEL, { input: { image_url: imageUrl } });
-  const cutoutUrl = result.data?.image?.url;
-  if (!cutoutUrl) throw new Error(`${BG_MODEL} returned no image (request ${result.requestId}).`);
+async function segment(png: Buffer): Promise<Buffer> {
+  const imageUrl = await fal.storage.upload(new Blob([new Uint8Array(png)], { type: "image/png" }));
+  const result = await fal.subscribe(BG_MODEL, {
+    input: {
+      image_url: imageUrl,
+      model: "General Use (Heavy)",
+      operating_resolution: "2048x2048",
+      output_mask: true,
+      // Only the mask is used; colour always comes from the original photo.
+      refine_foreground: false,
+    },
+  });
+  const url = result.data?.mask_image?.url ?? result.data?.image?.url;
+  if (!url) throw new Error(`${BG_MODEL} returned no mask (request ${result.requestId}).`);
+  return download(url);
+}
 
-  const mask = await extractMask(await download(cutoutUrl), width, height);
+async function processPhoto(photo: PreparedPhoto, opts: StudioOptions): Promise<{ line: string; studio: Buffer }> {
+  const { rgb, width, height } = photo;
+  const rawMask = await extractMask(await segment(photo.png), width, height);
+  const mask = await featherMask(rawMask, width, height, 0.6);
   const cutout = buildCutout(rgb, mask, width, height);
   const studio = await composeStudio(cutout, opts);
 
@@ -88,8 +126,12 @@ async function processPhoto(photo: { name: string; data: Buffer }, opts: StudioO
   const outName = `studio_${path.parse(photo.name).name}.png`;
   await writeFile(path.join(OUTPUT_DIR, outName), studio.png);
   const steps = [`scaled ${studio.scale.toFixed(2)}x`, opts.lift ? "shadow lift on" : "colours as shot"];
+  if (photo.cropNote) steps.unshift(photo.cropNote);
   if (studio.scale > 1.5) steps.push("upscaled: shoot closer for a sharper result");
-  return `${outName}  (${steps.join(", ")}; ${studio.lockedPixelCount.toLocaleString()} garment pixels verified free of compositing)`;
+  return {
+    line: `${outName}  (${steps.join(", ")}; ${studio.lockedPixelCount.toLocaleString()} garment pixels verified free of compositing)`,
+    studio: studio.png,
+  };
 }
 
 function printSummary(listing: Listing, platform: Platform): void {
@@ -128,21 +170,34 @@ async function main(): Promise<void> {
   console.log(`Found ${photos.length} photo(s): ${photos.map((p) => p.name).join(", ")}`);
   console.log(`Platform: ${platform}   Background: ${bg}   Shadow lift: ${lift ? "on" : "off"}\n`);
 
-  console.log("Step 1: background removal and studio composite");
+  const prepared = await Promise.all(photos.map(preparePhoto));
+
+  console.log(`Step 1: background removal (${BG_MODEL}) and studio composite`);
   let failures = 0;
-  for (const photo of photos) {
+  const debugRows: { original: Buffer; studio: Buffer }[] = [];
+  for (const photo of prepared) {
     try {
-      console.log(`  ✓ ${await processPhoto(photo, { bg, lift })}`);
+      const r = await processPhoto(photo, { bg, lift });
+      console.log(`  ✓ ${r.line}`);
+      debugRows.push({ original: photo.png, studio: r.studio });
     } catch (err) {
       failures++;
       console.error(`  ✗ ${photo.name}: ${describe(err)}`);
     }
   }
+  if (debugRows.length) {
+    await writeFile(path.join(OUTPUT_DIR, "debug_compare.png"), await debugCompare(debugRows));
+    console.log("  ✓ debug_compare.png  (cropped original | studio result)");
+  }
 
   console.log("\nStep 2: evidence-only listing (gemini-2.5-flash)");
   let listing: Listing;
   try {
-    listing = await generateListing(geminiKey, photos, platform);
+    listing = await generateListing(
+      geminiKey,
+      prepared.map((p) => ({ name: p.name, data: p.png })),
+      platform,
+    );
   } catch (err) {
     console.error(`  ✗ Listing failed: ${describe(err)}`);
     process.exitCode = 1;
