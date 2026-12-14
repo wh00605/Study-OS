@@ -107,10 +107,13 @@ ZERO GUESSING
 - Never invent brand authenticity, fabric composition, size, or era if not explicitly legible on a label.
 - detected_brand, tag_size and materials must be copied from a legible label. If a label is missing, cropped, blurry or unreadable, return null for that field and add a warning to seller_checks_required, e.g. "Size tag not legible: confirm size before listing."
 - Do not infer a brand from style, cut or logo shape alone. Do not call an item authentic, genuine or vintage unless a label proves it.
+- Printed design or collaboration text on the outside of an item is not the maker's label. If it is the only legible brand text, report it exactly as printed and add a seller check to confirm the full brand and model from the inside label.
+- For footwear, the size is on the inside tongue or heel label. If that label is not legible, tag_size is null.
 - Do not state measurements. Add "Add pit-to-pit and length measurements" to seller_checks_required.
 
 HONEST DEFECT REPORTING
 - Inspect collars, cuffs, hems, seams, buttons, zips and prints for fading, cracking, pilling, stains, pulls and holes.
+- For footwear, inspect the toe box (creasing), suede and leather panels (scuffs, dirt, marks), sole edges (wear, yellowing, separation), heel (drag), laces (discolouring) and insoles (wear).
 - List every visible flaw in detected_flaws as "<flaw> at <exact location>", e.g. "Pilling across lower front hem".
 - Repeat every flaw plainly in listing_description. Never downplay a defect with marketing language ("barely noticeable", "adds character", "minor" when it is not).
 - If a region is not shown in any photo (e.g. no back view), say so in seller_checks_required.
