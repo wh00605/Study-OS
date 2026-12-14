@@ -17,3 +17,27 @@ Work is placed earliest deadline first. Each task can start a fixed number of da
 ## Notes on the data
 
 ECO1014's weekly checklist (lectures, readings, quizzes, midterm) is dated 2027 in SurreyLearn. Those items were moved back 52 weeks to the same week of the 2026/27 term and are tagged "date estimated". Lecture and seminar times come from the checklist, not the timetable.
+
+## Garment listing CLI
+
+A separate Node.js tool in this repo (`src/`) that turns raw photos of one secondhand garment into studio cutouts and a listing JSON for Vinted, Depop or eBay.
+
+```bash
+npm install
+cp .env.example .env   # add FAL_KEY and GEMINI_API_KEY
+# put 1-4 photos in ./input (front, back, label, flaw close-up)
+npm run process -- --platform=vinted --bg=white
+```
+
+Options: `--platform=vinted|depop|ebay`, `--bg=white|warm|transparent`.
+
+Output:
+
+- `output/studio_<name>.png`: the garment on a square `#FFFFFF` or `#F7F5F0` canvas with a soft two-layer drop shadow, or a transparent cutout.
+- `output/listing.json`: brand, size, materials, condition, flaws, seller checks, title, description, prices and hashtags.
+
+Pixel lock: the fal.ai Bria model only supplies the alpha mask. The garment's RGB values are copied byte for byte from the original photo (after EXIF rotation), and each output is decoded again and checked. Any changed opaque pixel aborts that image.
+
+Listing honesty: Gemini (`gemini-2.5-flash`) gets a strict system instruction and a JSON schema. Brand, size and materials must come from a legible label or are `null`. After the model replies, code re-applies the rules: missing fields add seller checks, the eBay title is capped at 80 characters in Title Case without emojis, and Depop hashtags are normalised to 8.
+
+Run `npm run typecheck` to type-check.

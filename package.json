@@ -1,0 +1,25 @@
+{
+  "name": "garment-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CLI that turns raw secondhand clothing photos into pixel-locked studio cutouts and an evidence-only listing JSON.",
+  "type": "module",
+  "scripts": {
+    "process": "tsx src/process.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fal-ai/client": "^1.11.0",
+    "@google/genai": "^3.9.0",
+    "dotenv": "^18.0.10",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
