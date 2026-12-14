@@ -9,6 +9,7 @@ import {
   encodeLosslessPng,
   extractMask,
   type Background,
+  type StudioOptions,
 } from "./studio.js";
 import { generateListing, type Listing, type Platform } from "./listing.js";
 
@@ -25,18 +26,20 @@ function describe(err: unknown): string {
   return `${e.message ?? String(err)}${cause}`;
 }
 
-function parseArgs(argv: string[]): { platform: Platform; bg: Background } {
+function parseArgs(argv: string[]): { platform: Platform; bg: Background; lift: boolean } {
   const opts: Record<string, string> = {};
   for (const arg of argv) {
     const m = /^--([a-z]+)=(.*)$/.exec(arg);
-    if (!m) throw new Error(`Unrecognised argument "${arg}". Use --platform=vinted|depop|ebay --bg=white|warm|transparent`);
+    if (!m) throw new Error(`Unrecognised argument "${arg}". Use --platform=vinted|depop|ebay --bg=white|warm|transparent --lift=on|off`);
     opts[m[1]!] = m[2]!.toLowerCase();
   }
   const platform = (opts.platform ?? "vinted") as Platform;
   const bg = (opts.bg ?? "white") as Background;
   if (!PLATFORMS.includes(platform)) throw new Error(`--platform must be one of ${PLATFORMS.join(", ")}`);
   if (!BACKGROUNDS.includes(bg)) throw new Error(`--bg must be one of ${BACKGROUNDS.join(", ")}`);
-  return { platform, bg };
+  const liftArg = opts.lift ?? "on";
+  if (liftArg !== "on" && liftArg !== "off") throw new Error("--lift must be on or off");
+  return { platform, bg, lift: liftArg === "on" };
 }
 
 function requireEnv(name: string): string {
@@ -61,7 +64,7 @@ async function download(url: string): Promise<Buffer> {
   return Buffer.from(await res.arrayBuffer());
 }
 
-async function processPhoto(photo: { name: string; data: Buffer }, bg: Background): Promise<string> {
+async function processPhoto(photo: { name: string; data: Buffer }, opts: StudioOptions): Promise<string> {
   const { rgb, width, height } = await decodeOriented(photo.data);
 
   // Upload a lossless, orientation-applied copy so the mask lines up pixel for pixel.
@@ -74,17 +77,19 @@ async function processPhoto(photo: { name: string; data: Buffer }, bg: Backgroun
 
   const mask = await extractMask(await download(cutoutUrl), width, height);
   const cutout = buildCutout(rgb, mask, width, height);
-  const studio = await composeStudio(cutout, bg);
+  const studio = await composeStudio(cutout, opts);
 
   if (studio.lockedPixelMismatches !== 0) {
     throw new Error(
-      `Pixel lock failed: ${studio.lockedPixelMismatches} of ${studio.lockedPixelCount} garment pixels changed. Output not saved.`,
+      `Garment check failed: ${studio.lockedPixelMismatches} of ${studio.lockedPixelCount} garment pixels were altered by compositing. Output not saved.`,
     );
   }
 
   const outName = `studio_${path.parse(photo.name).name}.png`;
   await writeFile(path.join(OUTPUT_DIR, outName), studio.png);
-  return `${outName}  (${studio.lockedPixelCount.toLocaleString()} garment pixels verified unchanged)`;
+  const steps = [`scaled ${studio.scale.toFixed(2)}x`, opts.lift ? "shadow lift on" : "colours as shot"];
+  if (studio.scale > 1.5) steps.push("upscaled: shoot closer for a sharper result");
+  return `${outName}  (${steps.join(", ")}; ${studio.lockedPixelCount.toLocaleString()} garment pixels verified free of compositing)`;
 }
 
 function printSummary(listing: Listing, platform: Platform): void {
@@ -113,7 +118,7 @@ function printSummary(listing: Listing, platform: Platform): void {
 }
 
 async function main(): Promise<void> {
-  const { platform, bg } = parseArgs(process.argv.slice(2));
+  const { platform, bg, lift } = parseArgs(process.argv.slice(2));
   const falKey = requireEnv("FAL_KEY");
   const geminiKey = requireEnv("GEMINI_API_KEY");
   fal.config({ credentials: falKey });
@@ -121,13 +126,13 @@ async function main(): Promise<void> {
   await mkdir(OUTPUT_DIR, { recursive: true });
   const photos = await loadPhotos();
   console.log(`Found ${photos.length} photo(s): ${photos.map((p) => p.name).join(", ")}`);
-  console.log(`Platform: ${platform}   Background: ${bg}\n`);
+  console.log(`Platform: ${platform}   Background: ${bg}   Shadow lift: ${lift ? "on" : "off"}\n`);
 
   console.log("Step 1: background removal and studio composite");
   let failures = 0;
   for (const photo of photos) {
     try {
-      console.log(`  ✓ ${await processPhoto(photo, bg)}`);
+      console.log(`  ✓ ${await processPhoto(photo, { bg, lift })}`);
     } catch (err) {
       failures++;
       console.error(`  ✗ ${photo.name}: ${describe(err)}`);

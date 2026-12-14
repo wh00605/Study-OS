@@ -2,11 +2,6 @@ import sharp from "sharp";
 
 export type Background = "white" | "warm" | "transparent";
 
-const BACKGROUND_RGB: Record<Exclude<Background, "transparent">, [number, number, number]> = {
-  white: [0xff, 0xff, 0xff],
-  warm: [0xf7, 0xf5, 0xf0],
-};
-
 export interface RawRgba {
   data: Buffer;
   width: number;
@@ -97,124 +92,201 @@ function cropRgba(src: RawRgba, box: Box): RawRgba {
   return { data: out, width: box.width, height: box.height };
 }
 
+/** Output canvas: 4:5 portrait, the shape Vinted and Depop show in their feeds. */
+export const CANVAS_W = 1200;
+export const CANVAS_H = 1500;
+/** Uniform padding on every side, as a share of canvas width (144px). */
+const PADDING = Math.round(CANVAS_W * 0.12);
+
+interface Backdrop {
+  center: [number, number, number];
+  corner: [number, number, number];
+}
+
+const BACKDROPS: Record<Exclude<Background, "transparent">, Backdrop> = {
+  white: { center: [0xfc, 0xfc, 0xfc], corner: [0xf0, 0xf0, 0xf0] },
+  warm: { center: [0xf6, 0xf4, 0xf0], corner: [0xea, 0xe6, 0xdf] },
+};
+
+/** Flat-lay contact shadows, in canvas pixels. */
+const SHADOWS = [
+  { dx: 3, dy: 8, sigma: 10, opacity: 0.18 }, // directional key-light shadow
+  { dx: 0, dy: 2, sigma: 3, opacity: 0.25 }, // tight ambient occlusion along edges
+];
+
+export interface StudioOptions {
+  bg: Background;
+  /** Global shadow-lift tone curve on the garment. Off = colours exactly as photographed. */
+  lift: boolean;
+}
+
 /**
- * Build a single-channel shadow layer on a canvas of the given size: the
- * garment mask, shifted down, blurred, and scaled to a given opacity.
+ * Radial studio sweep: lighter centre falling off to the corners, with a
+ * small random dither so an 8-bit PNG doesn't show gradient bands.
  */
-async function shadowLayer(
-  garment: RawRgba,
-  canvasW: number,
-  canvasH: number,
-  offsetX: number,
-  offsetY: number,
-  sigma: number,
-  opacity: number,
-): Promise<Buffer> {
-  const plane = Buffer.alloc(canvasW * canvasH);
-  for (let y = 0; y < garment.height; y++) {
-    const cy = y + offsetY;
-    if (cy < 0 || cy >= canvasH) continue;
-    for (let x = 0; x < garment.width; x++) {
-      const cx = x + offsetX;
-      if (cx < 0 || cx >= canvasW) continue;
-      plane[cy * canvasW + cx] = garment.data[(y * garment.width + x) * 4 + 3]!;
+function renderBackdrop(b: Backdrop): Buffer {
+  const out = Buffer.alloc(CANVAS_W * CANVAS_H * 3);
+  const cx = CANVAS_W / 2, cy = CANVAS_H * 0.46;
+  const maxD = Math.hypot(Math.max(cx, CANVAS_W - cx), Math.max(cy, CANVAS_H - cy));
+  let seed = 0x9e3779b9;
+  const rand = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 0x100000000) - 0.5;
+  for (let y = 0; y < CANVAS_H; y++) {
+    for (let x = 0; x < CANVAS_W; x++) {
+      const t = Math.hypot(x - cx, y - cy) / maxD;
+      const s = t * t * (3 - 2 * t); // smoothstep: flat centre, soft fall-off
+      const i = (y * CANVAS_W + x) * 3;
+      for (let c = 0; c < 3; c++) {
+        out[i + c] = Math.max(0, Math.min(255, Math.round(b.center[c]! + (b.corner[c]! - b.center[c]!) * s + rand())));
+      }
     }
   }
-  const { data: blurred, info } = await sharp(plane, { raw: { width: canvasW, height: canvasH, channels: 1 } })
-    .blur(Math.max(0.3, sigma))
+  return out;
+}
+
+/**
+ * Trim to the mask's bounding box and scale uniformly to fit inside the
+ * padded area. Sharp premultiplies alpha while resampling, so no dark fringe.
+ */
+async function fitGarment(cutout: RawRgba): Promise<{ garment: RawRgba; left: number; top: number; scale: number }> {
+  const box = alphaBoundingBox(cutout);
+  if (!box) throw new Error("Background removal returned an empty mask: no garment found.");
+  const cropped = cropRgba(cutout, box);
+  const scale = Math.min((CANVAS_W - 2 * PADDING) / box.width, (CANVAS_H - 2 * PADDING) / box.height);
+  const w = Math.max(1, Math.round(box.width * scale));
+  const h = Math.max(1, Math.round(box.height * scale));
+  const data = await sharp(cropped.data, { raw: { width: box.width, height: box.height, channels: 4 } })
+    .resize(w, h, { fit: "fill", kernel: "lanczos3" })
+    .raw()
+    .toBuffer();
+  return {
+    garment: { data, width: w, height: h },
+    left: Math.round((CANVAS_W - w) / 2),
+    top: Math.round((CANVAS_H - h) / 2),
+    scale,
+  };
+}
+
+/**
+ * Gentle shadow lift. One global, monotonic curve on luma, applied as a
+ * per-pixel gain to R, G and B together so hue and saturation ratios stay put.
+ * Monotonic means a darker spot (stain, wrinkle) stays darker than its
+ * surroundings; highlights are left almost untouched.
+ * Gain is capped at 1.10, because saturated dark colours (navy, royal blue)
+ * have low luma and would otherwise brighten far more than greys.
+ */
+export function applyShadowLift(img: RawRgba): void {
+  const STRENGTH = 0.35, GAMMA = 0.8, MAX_GAIN = 1.1;
+  const lut = new Float32Array(256);
+  for (let v = 0; v < 256; v++) {
+    const y = v / 255;
+    const lifted = y + STRENGTH * (Math.pow(y, GAMMA) - y);
+    lut[v] = v === 0 ? 1 : Math.min(MAX_GAIN, lifted / y);
+  }
+  const d = img.data;
+  for (let i = 0; i < d.length; i += 4) {
+    if (d[i + 3] === 0) continue;
+    const luma = Math.round(0.2126 * d[i]! + 0.7152 * d[i + 1]! + 0.0722 * d[i + 2]!);
+    let gain = lut[luma]!;
+    // Never push any channel past 255: that would shift the hue.
+    const peak = Math.max(d[i]!, d[i + 1]!, d[i + 2]!);
+    if (peak * gain > 255) gain = 255 / peak;
+    d[i] = Math.round(d[i]! * gain);
+    d[i + 1] = Math.round(d[i + 1]! * gain);
+    d[i + 2] = Math.round(d[i + 2]! * gain);
+  }
+}
+
+/** Blurred, offset, opacity-scaled copy of the garment mask on a canvas-sized plane. */
+async function shadowLayer(
+  garment: RawRgba,
+  left: number,
+  top: number,
+  s: { dx: number; dy: number; sigma: number; opacity: number },
+): Promise<Buffer> {
+  const plane = Buffer.alloc(CANVAS_W * CANVAS_H);
+  for (let y = 0; y < garment.height; y++) {
+    const cy = y + top + s.dy;
+    if (cy < 0 || cy >= CANVAS_H) continue;
+    for (let x = 0; x < garment.width; x++) {
+      const cx = x + left + s.dx;
+      if (cx < 0 || cx >= CANVAS_W) continue;
+      plane[cy * CANVAS_W + cx] = garment.data[(y * garment.width + x) * 4 + 3]!;
+    }
+  }
+  const { data, info } = await sharp(plane, { raw: { width: CANVAS_W, height: CANVAS_H, channels: 1 } })
+    .blur(s.sigma)
     .extractChannel(0)
     .raw()
     .toBuffer({ resolveWithObject: true });
-  if (info.channels !== 1 || blurred.length !== canvasW * canvasH) {
+  if (info.channels !== 1 || data.length !== CANVAS_W * CANVAS_H) {
     throw new Error(`Unexpected shadow layer shape ${info.width}x${info.height}x${info.channels}`);
   }
-  for (let i = 0; i < blurred.length; i++) blurred[i] = Math.round(blurred[i]! * opacity);
-  return blurred;
+  for (let i = 0; i < data.length; i++) data[i] = Math.round(data[i]! * s.opacity);
+  return data;
 }
 
 export interface StudioResult {
   png: Buffer;
-  /** Fully opaque garment pixels whose output RGB differs from the source. Must be 0. */
+  /**
+   * Opaque garment pixels in the saved PNG that differ from the garment layer
+   * (source pixels after only the uniform resize and, if on, the tone curve).
+   * Must be 0: proves no backdrop, shadow or other edit landed on the garment.
+   */
   lockedPixelMismatches: number;
   lockedPixelCount: number;
+  scale: number;
 }
 
-/**
- * Compose the cutout onto a square studio canvas with a two-layer shadow:
- * a tight contact shadow and a wide, faint ambient one.
- */
-export async function composeStudio(cutout: RawRgba, bg: Background): Promise<StudioResult> {
-  if (bg === "transparent") {
-    const png = await sharp(cutout.data, { raw: { width: cutout.width, height: cutout.height, channels: 4 } })
-      .png()
-      .toBuffer();
-    const check = verifyPixelLock(cutout, { data: await decodeRgba(png), width: cutout.width, height: cutout.height }, 0, 0);
-    return { png, ...check };
+export async function composeStudio(cutout: RawRgba, opts: StudioOptions): Promise<StudioResult> {
+  const { garment, left, top, scale } = await fitGarment(cutout);
+  if (opts.lift) applyShadowLift(garment);
+
+  if (opts.bg === "transparent") {
+    const canvas = Buffer.alloc(CANVAS_W * CANVAS_H * 4);
+    for (let y = 0; y < garment.height; y++) {
+      garment.data.copy(canvas, ((y + top) * CANVAS_W + left) * 4, y * garment.width * 4, (y + 1) * garment.width * 4);
+    }
+    const png = await sharp(canvas, { raw: { width: CANVAS_W, height: CANVAS_H, channels: 4 } }).png().toBuffer();
+    return { png, scale, ...verifyGarment(garment, await decodeRgba(png), left, top) };
   }
 
-  const box = alphaBoundingBox(cutout);
-  if (!box) throw new Error("Background removal returned an empty mask: no garment found.");
-  const garment = cropRgba(cutout, box);
-
-  const longest = Math.max(garment.width, garment.height);
-  const side = Math.round(longest * 1.18);
-  const left = Math.round((side - garment.width) / 2);
-  // Sit the garment slightly above centre to leave room for the shadow.
-  const top = Math.round((side - garment.height) / 2 - longest * 0.02);
-
-  const contact = await shadowLayer(garment, side, side, left, top + Math.round(longest * 0.006), longest * 0.006, 0.22);
-  const ambient = await shadowLayer(garment, side, side, left, top + Math.round(longest * 0.02), longest * 0.025, 0.14);
-
-  const [r, g, b] = BACKGROUND_RGB[bg];
-  // Shadow tint: background darkened, so warm backdrops get a warm shadow.
-  const sr = Math.round(r * 0.25), sg = Math.round(g * 0.23), sb = Math.round(b * 0.21);
-  const canvas = Buffer.alloc(side * side * 3);
-  for (let i = 0, p = 0; p < side * side; p++, i += 3) {
-    // Screen the two shadow alphas together so overlaps don't over-darken.
-    const a = 1 - (1 - contact[p]! / 255) * (1 - ambient[p]! / 255);
-    canvas[i] = Math.round(r + (sr - r) * a);
-    canvas[i + 1] = Math.round(g + (sg - g) * a);
-    canvas[i + 2] = Math.round(b + (sb - b) * a);
+  const canvas = renderBackdrop(BACKDROPS[opts.bg]);
+  const layers = await Promise.all(SHADOWS.map((s) => shadowLayer(garment, left, top, s)));
+  for (let p = 0, i = 0; p < CANVAS_W * CANVAS_H; p++, i += 3) {
+    // Screen the layers together so overlaps deepen gradually.
+    let keep = 1;
+    for (const l of layers) keep *= 1 - l[p]! / 255;
+    if (keep === 1) continue;
+    // Shadow = the surface multiplied darker, so it keeps the backdrop's tint.
+    const a = 1 - keep;
+    for (let c = 0; c < 3; c++) canvas[i + c] = Math.round(canvas[i + c]! * (1 - a * 0.85));
   }
 
-  // Alpha-composite the garment by hand so opaque pixels are copied, not resampled.
   for (let y = 0; y < garment.height; y++) {
-    const cy = y + top;
-    if (cy < 0 || cy >= side) continue;
     for (let x = 0; x < garment.width; x++) {
-      const cx = x + left;
-      if (cx < 0 || cx >= side) continue;
       const s = (y * garment.width + x) * 4;
-      const d = (cy * side + cx) * 3;
       const a = garment.data[s + 3]!;
       if (a === 0) continue;
-      if (a === 255) {
-        canvas[d] = garment.data[s]!;
-        canvas[d + 1] = garment.data[s + 1]!;
-        canvas[d + 2] = garment.data[s + 2]!;
-      } else {
-        const t = a / 255;
-        canvas[d] = Math.round(garment.data[s]! * t + canvas[d]! * (1 - t));
-        canvas[d + 1] = Math.round(garment.data[s + 1]! * t + canvas[d + 1]! * (1 - t));
-        canvas[d + 2] = Math.round(garment.data[s + 2]! * t + canvas[d + 2]! * (1 - t));
+      const d = ((y + top) * CANVAS_W + (x + left)) * 3;
+      const t = a / 255;
+      for (let c = 0; c < 3; c++) {
+        canvas[d + c] = a === 255 ? garment.data[s + c]! : Math.round(garment.data[s + c]! * t + canvas[d + c]! * (1 - t));
       }
     }
   }
 
-  const png = await sharp(canvas, { raw: { width: side, height: side, channels: 3 } }).png().toBuffer();
-  const decoded = await sharp(png).ensureAlpha().raw().toBuffer();
-  const check = verifyPixelLock(garment, { data: decoded, width: side, height: side }, left, top);
-  return { png, ...check };
+  const png = await sharp(canvas, { raw: { width: CANVAS_W, height: CANVAS_H, channels: 3 } }).png().toBuffer();
+  return { png, scale, ...verifyGarment(garment, await decodeRgba(png), left, top) };
 }
 
 async function decodeRgba(png: Buffer): Promise<Buffer> {
   return sharp(png).ensureAlpha().raw().toBuffer();
 }
 
-/** Re-read the encoded output and confirm every opaque garment pixel is byte-identical to the source. */
-function verifyPixelLock(
+/** Re-read the encoded output and compare every opaque garment pixel to the garment layer. */
+function verifyGarment(
   garment: RawRgba,
-  output: RawRgba,
+  output: Buffer,
   left: number,
   top: number,
 ): { lockedPixelMismatches: number; lockedPixelCount: number } {
@@ -224,12 +296,8 @@ function verifyPixelLock(
       const s = (y * garment.width + x) * 4;
       if (garment.data[s + 3] !== 255) continue;
       count++;
-      const d = ((y + top) * output.width + (x + left)) * 4;
-      if (
-        output.data[d] !== garment.data[s] ||
-        output.data[d + 1] !== garment.data[s + 1] ||
-        output.data[d + 2] !== garment.data[s + 2]
-      ) {
+      const d = ((y + top) * CANVAS_W + (x + left)) * 4;
+      if (output[d] !== garment.data[s] || output[d + 1] !== garment.data[s + 1] || output[d + 2] !== garment.data[s + 2]) {
         mismatches++;
       }
     }

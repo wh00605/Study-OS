@@ -29,14 +29,19 @@ cp .env.example .env   # add FAL_KEY and GEMINI_API_KEY
 npm run process -- --platform=vinted --bg=white
 ```
 
-Options: `--platform=vinted|depop|ebay`, `--bg=white|warm|transparent`.
+Options: `--platform=vinted|depop|ebay`, `--bg=white|warm|transparent`, `--lift=on|off` (default `on`).
 
 Output:
 
-- `output/studio_<name>.png`: the garment on a square `#FFFFFF` or `#F7F5F0` canvas with a soft two-layer drop shadow, or a transparent cutout.
+- `output/studio_<name>.png`: a 1200x1500 (4:5) flat-lay shot. The garment is trimmed to its outline, scaled to fit inside 144px of padding and centred on a radial studio backdrop (`#FCFCFC` to `#F0F0F0` for `white`, `#F6F4F0` to `#EAE6DF` for `warm`), with a directional contact shadow and a tight edge shadow. `transparent` gives the same layout with no backdrop or shadow.
 - `output/listing.json`: brand, size, materials, condition, flaws, seller checks, title, description, prices and hashtags.
 
-Pixel lock: the fal.ai Bria model only supplies the alpha mask. The garment's RGB values are copied byte for byte from the original photo (after EXIF rotation), and each output is decoded again and checked. Any changed opaque pixel aborts that image.
+What happens to the garment pixels:
+
+- The fal.ai Bria model only supplies the alpha mask. Colour comes from the original photo (after EXIF rotation), never from the model.
+- The garment is scaled uniformly to fit the canvas. This resamples pixels but adds nothing.
+- With `--lift=on`, one global brightness curve lifts dark tones slightly. It scales R, G and B together (hue unchanged), is monotonic (a stain stays darker than the fabric around it) and is capped at +10%. Use `--lift=off` to keep colours exactly as photographed.
+- Nothing else touches the garment. Each saved PNG is decoded again and every opaque garment pixel is compared with the garment layer. A mismatch means a shadow or backdrop leaked onto the garment, and the image is not saved.
 
 Listing honesty: Gemini (`gemini-2.5-flash`) gets a strict system instruction and a JSON schema. Brand, size and materials must come from a legible label or are `null`. After the model replies, code re-applies the rules: missing fields add seller checks, the eBay title is capped at 80 characters in Title Case without emojis, and Depop hashtags are normalised to 8.
 
