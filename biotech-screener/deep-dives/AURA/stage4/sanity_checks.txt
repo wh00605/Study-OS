@@ -1,0 +1,32 @@
+[PASS] low: HR weights sum to 1: 1.0000
+[PASS] low: sham weights sum to 1: 1.0000
+[PASS] low: weight centred on HR 0.35-0.55 and sham 30-50%: HR mass 0.63, sham mass 0.77
+[PASS] low: no weight below HR 0.25 (Phase 2 ~0.14 not used): grid floor 0.25
+[PASS] base: HR weights sum to 1: 1.0000
+[PASS] base: sham weights sum to 1: 1.0000
+[PASS] base: weight centred on HR 0.35-0.55 and sham 30-50%: HR mass 0.75, sham mass 0.84
+[PASS] base: no weight below HR 0.25 (Phase 2 ~0.14 not used): grid floor 0.25
+[PASS] high: HR weights sum to 1: 1.0000
+[PASS] high: sham weights sum to 1: 1.0000
+[PASS] high: weight centred on HR 0.35-0.55 and sham 30-50%: HR mass 0.80, sham mass 0.77
+[PASS] high: no weight below HR 0.25 (Phase 2 ~0.14 not used): grid floor 0.25
+[PASS] b_to_cutoff/low: PoS within cell range: 0.079 in [0.002, 0.851]
+[PASS] b_to_cutoff/low: penalty only lowers PoS: 0.079 <= 0.086
+[PASS] b_to_cutoff/base: PoS within cell range: 0.366 in [0.012, 0.981]
+[PASS] b_to_cutoff/base: penalty only lowers PoS: 0.366 <= 0.371
+[PASS] b_to_cutoff/high: PoS within cell range: 0.709 in [0.023, 0.999]
+[PASS] b_to_cutoff/high: penalty only lowers PoS: 0.709 <= 0.709
+[PASS] a_trunc65/low: PoS within cell range: 0.055 in [0.002, 0.758]
+[PASS] a_trunc65/low: penalty only lowers PoS: 0.055 <= 0.063
+[PASS] a_trunc65/base: PoS within cell range: 0.260 in [0.010, 0.926]
+[PASS] a_trunc65/base: penalty only lowers PoS: 0.260 <= 0.274
+[PASS] a_trunc65/high: PoS within cell range: 0.533 in [0.021, 0.964]
+[PASS] a_trunc65/high: penalty only lowers PoS: 0.533 <= 0.538
+[PASS] low: rule (b) PoS >= rule (a): 0.079 vs 0.055
+[PASS] base: rule (b) PoS >= rule (a): 0.366 vs 0.260
+[PASS] high: rule (b) PoS >= rule (a): 0.709 vs 0.533
+[PASS] b_to_cutoff: low <= base <= high: 0.079 / 0.366 / 0.709
+[PASS] a_trunc65: low <= base <= high: 0.055 / 0.260 / 0.533
+[PASS] b_to_cutoff: tornado base reproduces: 0.366
+[PASS] a_trunc65: tornado base reproduces: 0.260
+ALL CHECKS PASS
