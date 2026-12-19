@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "20261219T212805Z",
+  "retrieved_at": "20261219T214020Z",
   "api_version": "2.0.5",
   "api_data_timestamp": "2026-12-18T10:00:05",
   "window": [
@@ -55,7 +55,7 @@
     "excluded_no_industry_party: lead sponsor class OTHER_GOV, no industry collaborator": 2,
     "excluded_no_industry_party: lead sponsor class NETWORK, no industry collaborator [flag: month date straddles edge]": 1
   },
-  "raw_file": "raw/stage1/ctgov_studies_20261219T212805Z.json",
+  "raw_file": "raw/stage1/ctgov_studies_20261219T214020Z.json",
   "http_stats": {
     "network": 4,
     "cache_hits": 0,

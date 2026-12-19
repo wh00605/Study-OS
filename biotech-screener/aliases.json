@@ -1,0 +1,4 @@
+{
+  "note": "Stage 2 review decisions, keyed by raw sponsor name exactly as in the registry. action: match (needs cik), not_listed, or reject. Stage 2 applies these before matching.",
+  "decisions": {}
+}

@@ -52,6 +52,13 @@ class Client:
 
     def get_json(self, url, params=None, refresh=False):
         """Return (parsed_json, meta). meta has retrieved_at and from_cache."""
+        return self._get(url, params, refresh, lambda r: r.json())
+
+    def get_text(self, url, params=None, refresh=False):
+        """Same as get_json but for plain-text bodies."""
+        return self._get(url, params, refresh, lambda r: r.text)
+
+    def _get(self, url, params, refresh, parse):
         path = self.cache_dir / (self._key(url, params) + ".json")
         if path.exists() and not refresh:
             self.stats["cache_hits"] += 1
@@ -63,7 +70,7 @@ class Client:
             resp = self.session.get(url, params=params, headers=self.headers, timeout=60)
             self.stats["network"] += 1
             if resp.status_code == 200:
-                body = resp.json()
+                body = parse(resp)
                 retrieved_at = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
                 path.parent.mkdir(parents=True, exist_ok=True)
                 tmp = path.with_suffix(".tmp")

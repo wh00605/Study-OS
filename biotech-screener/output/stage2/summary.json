@@ -1,0 +1,56 @@
+{
+  "run_at": "20261219T214506Z",
+  "today": "2026-12-19",
+  "inputs": {
+    "pairs": 271,
+    "unique_sponsor_names": 146,
+    "stage1_summary_retrieved_at": "20261219T214020Z"
+  },
+  "sources": {
+    "ticker_file": {
+      "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "retrieved_at": "2026-12-19T21:41:05Z",
+      "rows": 10331
+    },
+    "cik_name_list": {
+      "url": "https://www.sec.gov/Archives/edgar/cik-lookup-data.txt",
+      "retrieved_at": "2026-12-19T21:42:08Z",
+      "lines": 1072359
+    },
+    "submissions_fetched": 92,
+    "docs_read": [
+      "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "https://www.sec.gov/os/accessing-edgar-data",
+      "https://www.sec.gov/about/developer-resources",
+      "https://www.sec.gov/about/webmaster-frequently-asked-questions"
+    ]
+  },
+  "aliases_applied": 0,
+  "counts_unique_names": {
+    "excluded_no_sec_match": 56,
+    "foreign_issuer_excluded": 10,
+    "matched_domestic": 32,
+    "needs_review": 48
+  },
+  "counts_pairs": {
+    "excluded_no_sec_match": 66,
+    "foreign_issuer_excluded": 38,
+    "matched_domestic": 67,
+    "needs_review": 100
+  },
+  "tiers_unique_names": {
+    "0": 56,
+    "1": 41,
+    "2": 4,
+    "3": 4,
+    "4": 2,
+    "5": 8,
+    "6": 31
+  },
+  "rebrand_days": 730,
+  "http_stats": {
+    "network": 0,
+    "cache_hits": 94,
+    "retries": 0
+  }
+}
