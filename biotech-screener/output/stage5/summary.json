@@ -1,0 +1,13 @@
+{
+  "passed": 4,
+  "shortlist": 4,
+  "overflow": 0,
+  "below_minimum": true,
+  "needs_manual_check": 2,
+  "order": "runway margin desc, ownership rank asc, market cap asc",
+  "ownership_scale": {
+    "1": "owned outright",
+    "2": "owned; royalties on in-licensed IP or a partner holds some territories",
+    "3": "in-licensed compound (milestones and royalties to licensor)"
+  }
+}

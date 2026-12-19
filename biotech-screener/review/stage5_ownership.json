@@ -1,0 +1,21 @@
+{
+ "note": "Ownership rank per company for Stage 5 ordering; scale in screener/stage5.py.",
+ "companies": {
+  "AURA": {
+   "rank": 2,
+   "basis": "bel-sar is the only product candidate; pays low single-digit royalties to Rakuten and NIH on in-licensed IP (Stage 3 quotes 'ownership', 'ownership2', 'sole_candidate')"
+  },
+  "FDMT": {
+   "rank": 2,
+   "basis": "retains rights outside the Otsuka Territory; Otsuka holds an exclusive royalty-bearing licence in APAC (Stage 3 quote 'ownership')"
+  },
+  "VTVT": {
+   "rank": 2,
+   "basis": "G42 holds rights in the Partner Territory; vTv runs trials elsewhere at its own cost (Stage 3 quotes 'ownership', 'ownership2')"
+  },
+  "VOR": {
+   "rank": 3,
+   "basis": "telitacicept in-licensed from RemeGen outside Greater China; up to $330m regulatory and $3.775bn sales milestones plus tiered royalties (Stage 3 quotes 'ownership', 'milestones', 'royalty')"
+  }
+ }
+}

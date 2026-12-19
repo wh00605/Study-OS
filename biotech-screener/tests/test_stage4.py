@@ -35,3 +35,12 @@ def test_diff_one_row_per_changed_field():
         ("A", "overall_status", "RECRUITING", "ACTIVE_NOT_RECRUITING"), ("A", "enrollment_count", "100", "120")}
     assert all(c["old_retrieved_at"] == "T1" and c["new_retrieved_at"] == "T2" for c in changes)
     assert added == ["D"] and removed == ["C"]
+
+
+def test_stage5_order_is_margin_then_ownership_then_cap():
+    from screener.stage5 import sort_key
+    rows = [{"t": "a", "runway_margin_months": "5", "ownership_rank": 2, "market_cap_usd": "100"},
+            {"t": "b", "runway_margin_months": "5", "ownership_rank": 1, "market_cap_usd": "900"},
+            {"t": "c", "runway_margin_months": "5", "ownership_rank": 1, "market_cap_usd": "50"},
+            {"t": "d", "runway_margin_months": "9", "ownership_rank": 3, "market_cap_usd": "999"}]
+    assert [r["t"] for r in sorted(rows, key=sort_key)] == ["d", "c", "b", "a"]
