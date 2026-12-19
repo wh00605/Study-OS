@@ -5,8 +5,8 @@
   "companies_reviewed": 15,
   "trial_rows": 16,
   "counts": {
-    "fail": 9,
-    "needs_manual_check": 3,
+    "fail": 10,
+    "needs_manual_check": 2,
     "pass": 4
   },
   "http_stats": {

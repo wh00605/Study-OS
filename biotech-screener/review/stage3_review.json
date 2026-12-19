@@ -1,5 +1,5 @@
 {
- "note": "Stage 3 review by Claude from filing text, 2026-12-19. Every quote is checked verbatim against the cited filing by stage3.check_quotes. 'periodic' = latest 10-Q/10-K, 'annual' = latest 10-K.",
+ "note": "Stage 3 review by Claude from filing text, 2026-12-19. Every quote is checked verbatim against the cited filing by stage3.check_quotes. 'periodic' = latest 10-Q/10-K, 'annual' = latest 10-K. Decisions applied 2026-12-19: BBNX fail, MGTX exhibit read, SRPT manual, FDMT pass with flags.",
  "companies": {
   "ANNX": {
    "ownership": "worldwide rights held, including through exclusive licenses; licence terms may include milestones and royalties (amounts not stated)",
@@ -133,7 +133,8 @@
      "text": "will be sufficient to fund our projected operating expenses and capital expenditure requirements for the foreseeable future"
     }
    },
-   "going_concern": false
+   "going_concern": false,
+   "force_fail": "collaborator-led / trial not confirmed in filings (user, 2026-12-19)"
   },
   "EYPT": {
    "going_concern": true,
@@ -165,7 +166,9 @@
    "flags": [
     "Hercules loan $20.0m funded, interest-only period 29 months from June 2026, matures 2031-06-01",
     "minimum cash covenant can apply no earlier than 2028-01-01, after readout + 6 months; not deducted",
-    "price source share count excludes 16.0m pre-funded warrants"
+    "price source share count excludes 16.0m pre-funded warrants",
+    "thin runway margin: 1.3 months (accepted as pass by user, 2026-12-19)",
+    "NCT06864988-to-4FRONT-1 match inferred from registry title and date (accepted by user)"
    ],
    "quotes": {
     "cash": {
@@ -222,10 +225,11 @@
    "covenant_min_cash": 0,
    "one_offs": "operating cash inflows of $46.6m (Q4 2025) and $17.8m (Q1 2026) make trailing four quarters cash-positive",
    "unclear": [
-    "Oberland Royalty Notes: repayment schedule and any maturity not confirmed from filing text"
+    "Oberland Royalty Notes: True-Up Payment timing is redacted in the filed agreement"
    ],
    "flags": [
-    "Notes Purchase Agreement principal of $75.0m repaid"
+    "Notes Purchase Agreement principal of $75.0m repaid",
+    "Oberland Royalty Notes mature on the 10th anniversary of the Effective Date (~2036), per Exhibit 10.1 to 8-K 0001104659-26-080949"
    ],
    "quotes": {
     "ownership": {
@@ -243,6 +247,16 @@
     "runway_statement": {
      "doc": "periodic",
      "text": "sufficient to enable us to fund our operating expenses and capital expenditure requirements into the second half of 2028"
+    },
+    "royalty_note_maturity": {
+     "text_path": "raw/stage3/text/1735438_0001104659-26-080949_mgtx-20260630xex10d1.htm.txt",
+     "accession": "0001104659-26-080949 (Exhibit 10.1)",
+     "text": "\" Maturity Date \" means the 10th anniversary of the Effective Date."
+    },
+    "true_up": {
+     "text_path": "raw/stage3/text/1735438_0001104659-26-080949_mgtx-20260630xex10d1.htm.txt",
+     "accession": "0001104659-26-080949 (Exhibit 10.1)",
+     "text": "\" True-Up Payment Date \" means the date that is [***] following the Test Date."
     }
    },
    "going_concern": false
@@ -322,7 +336,8 @@
     "ex-US rights to delandistrogene moxeparvovec not confirmed from 10-Q text"
    ],
    "flags": [
-    "$158.6m 2027 convertible notes due September 2027, within 12 months after readout (2027-05-31)"
+    "$158.6m 2027 convertible notes due September 2027, within 12 months after readout (2027-05-31)",
+    "kept in needs manual check by user, 2026-12-19"
    ],
    "quotes": {
     "debt": {

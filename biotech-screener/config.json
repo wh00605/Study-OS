@@ -32,7 +32,8 @@
   "decisions": {
     "month_precision_edge_dates": "keep in buckets with flag; verify company-stated timing in Stage 3/4 (user, 2026-12-19)",
     "market_cap_join_order": "price CSV exported after Stage 2 for matched domestic tickers; Stage 3 joins market cap first and fails > $2bn before reading filings (user, 2026-12-19)",
-    "non_biotech_collaborators": "keep in bucket B; no hand-dropping; fail via Stage 3 ownership check (user, 2026-12-19)"
+    "non_biotech_collaborators": "keep in bucket B; no hand-dropping; fail via Stage 3 ownership check (user, 2026-12-19)",
+    "going_concern_rule": "auto-fail only on explicit management or auditor 'substantial doubt' language; 'prepared on a going concern basis' plus uncertainty boilerplate is flagged, not failed (user, 2026-12-19)"
   },
   "sec": {
     "min_interval_seconds": 0.2,

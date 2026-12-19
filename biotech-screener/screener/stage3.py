@@ -314,7 +314,7 @@ def check_quotes(review, ev):
     for t, rv in review.items():
         for item, q in rv.get("quotes", {}).items():
             for one in (q if isinstance(q, list) else [q]):
-                doc = ev[t]["docs"][one["doc"]]
+                doc = one if "text_path" in one else ev[t]["docs"][one["doc"]]
                 text = (ROOT / doc["text_path"]).read_text()
                 if norm_ws(one["text"]) not in text:
                     bad.append(f"{t} {item}: quote not found in {doc['accession']}: {one['text'][:80]}")
@@ -370,6 +370,9 @@ def decide(ticker, ev, rv, mrow, today):
                 flags.append(f"one-off items: {rv['one_offs']}")
         if rv.get("going_concern"):
             status, _ = "fail", reasons.append("going-concern language in filing")
+        if rv.get("force_fail"):
+            status = "fail"
+            reasons.append(f"review decision: {rv['force_fail']}")
         for item in rv.get("unclear", []):
             if status != "fail":
                 status = "needs_manual_check"

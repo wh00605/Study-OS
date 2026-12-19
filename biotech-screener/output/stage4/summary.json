@@ -1,0 +1,16 @@
+{
+  "today": "2026-12-19",
+  "trials_checked": 6,
+  "flags": 6,
+  "flags_by_check": {
+    "company timing": 3,
+    "company timing interpretation": 2,
+    "stale estimate": 1
+  },
+  "snapshot_saved": "snapshots/ctgov_20261219T214020Z.json",
+  "snapshot_trials": 448,
+  "diff_against": null,
+  "changed_fields": 0,
+  "added_trials": 0,
+  "removed_trials": 0
+}

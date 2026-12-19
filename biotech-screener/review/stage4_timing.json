@@ -1,0 +1,52 @@
+{
+ "note": "Company-stated topline timing per surviving trial. window = the calendar span the stated timing covers. Quotes checked verbatim.",
+ "trials": {
+  "AURA:NCT06007690": {
+   "stated": "topline from 15-month primary endpoint in 2H 2027",
+   "window": [
+    "2027-07-01",
+    "2027-12-31"
+   ],
+   "quote": {
+    "doc": "periodic",
+    "accession": "0001193125-26-452636",
+    "text": "We expect topline data from the trial's 15-month primary endpoint in the second half of 2027"
+   }
+  },
+  "FDMT:NCT06864988": {
+   "stated": "4FRONT-1 topline Q2 2027 (NCT match inferred)",
+   "window": [
+    "2027-04-01",
+    "2027-06-30"
+   ],
+   "interpretation": "NCT06864988 assumed to be 4FRONT-1 (user accepted 2026-12-19)",
+   "quote": {
+    "doc": "periodic",
+    "accession": "0001193125-26-458477",
+    "text": "We anticipate topline data for 4FRONT-1 in the second quarter of 2027"
+   }
+  },
+  "VTVT:NCT06334133": {
+   "stated": "CATT1 topline mid-2027",
+   "window": [
+    "2027-05-01",
+    "2027-08-31"
+   ],
+   "interpretation": "'mid-2027' read as May to August 2027 (Claude's interpretation); CATT1 matched to NCT06334133 by title",
+   "quote": {
+    "doc": "periodic",
+    "accession": "0001641489-26-000036",
+    "text": "we expect to report topline results in mid-2027"
+   }
+  },
+  "VOR:NCT06456580": {
+   "stated": "not stated in 10-Q 0001193125-26-439905"
+  },
+  "MGTX:NCT05926583": {
+   "stated": "not stated: Japanese RPGR study not mentioned in 10-Q 0001104659-26-125914 or 10-K"
+  },
+  "SRPT:NCT05881408": {
+   "stated": "not stated for this study in 10-Q 0001193125-26-449721"
+  }
+ }
+}
