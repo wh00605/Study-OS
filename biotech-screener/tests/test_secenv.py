@@ -16,7 +16,7 @@ def test_from_dotenv(monkeypatch, tmp_path):
     assert secenv.load_sec_user_agent() == "Research Bot ops@research-team.org"
 
 
-@pytest.mark.parametrize("bad", ["no-contact-here", "admin@example.com", "Name admin@example.com"])
+@pytest.mark.parametrize("bad", ["no-contact-here", "admin@example.com", "Name admin@example.com", "Your Name you@yourdomain.com"])
 def test_rejects_bad(monkeypatch, bad):
     monkeypatch.setenv("SEC_USER_AGENT", bad)
     with pytest.raises(secenv.MissingUserAgent):

@@ -31,6 +31,6 @@ def load_sec_user_agent():
     # A name followed by an email-shaped contact. Reject obvious placeholders.
     if not re.search(r"\S+\s+\S+@\S+\.\S+", ua):
         raise MissingUserAgent(f"{VAR} must be '<name> <email>'")
-    if re.search(r"@(example|sample)\.", ua, re.I):
+    if re.search(r"@(example|sample|yourdomain)\.", ua, re.I):
         raise MissingUserAgent(f"{VAR} looks like a placeholder, not a real contact")
     return ua
