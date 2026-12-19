@@ -1,5 +1,5 @@
 {
-  "run_at": "20261219T214506Z",
+  "run_at": "20261219T214809Z",
   "today": "2026-12-19",
   "inputs": {
     "pairs": 271,
@@ -17,7 +17,7 @@
       "retrieved_at": "2026-12-19T21:42:08Z",
       "lines": 1072359
     },
-    "submissions_fetched": 92,
+    "submissions_fetched": 54,
     "docs_read": [
       "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
       "https://www.sec.gov/os/accessing-edgar-data",
@@ -25,32 +25,29 @@
       "https://www.sec.gov/about/webmaster-frequently-asked-questions"
     ]
   },
-  "aliases_applied": 0,
+  "aliases_applied": 48,
   "counts_unique_names": {
+    "excluded_by_review": 32,
     "excluded_no_sec_match": 56,
-    "foreign_issuer_excluded": 10,
-    "matched_domestic": 32,
-    "needs_review": 48
+    "foreign_issuer_excluded": 15,
+    "matched_domestic": 43
   },
   "counts_pairs": {
+    "excluded_by_review": 46,
     "excluded_no_sec_match": 66,
-    "foreign_issuer_excluded": 38,
-    "matched_domestic": 67,
-    "needs_review": 100
+    "foreign_issuer_excluded": 54,
+    "matched_domestic": 105
   },
   "tiers_unique_names": {
     "0": 56,
-    "1": 41,
-    "2": 4,
-    "3": 4,
-    "4": 2,
-    "5": 8,
-    "6": 31
+    "1": 40,
+    "2": 2,
+    "alias": 48
   },
   "rebrand_days": 730,
   "http_stats": {
     "network": 0,
-    "cache_hits": 94,
+    "cache_hits": 56,
     "retries": 0
   }
 }

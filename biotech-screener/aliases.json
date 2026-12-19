@@ -1,4 +1,312 @@
 {
-  "note": "Stage 2 review decisions, keyed by raw sponsor name exactly as in the registry. action: match (needs cik), not_listed, or reject. Stage 2 applies these before matching.",
-  "decisions": {}
+  "note": "Stage 2 review decisions, keyed by raw sponsor name exactly as in the registry. action: match (needs cik; optional flag), exclude (goes to excluded_by_review with the note as reason), not_listed. Stage 2 applies these before matching. Group 7 (no-match list) left as excluded by the user, 2026-12-19.",
+  "decisions": {
+    "Alexion Pharmaceuticals, Inc.": {
+      "action": "exclude",
+      "note": "Group E: legacy subsidiary / deregistered entity, excluded for v1",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Almirall, S.A.": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Amicus Therapeutics": {
+      "action": "match",
+      "cik": 1048477,
+      "note": "Group D: acquired by BioMarin Pharmaceutical (BMRN), completed 2026-04-27 (user-supplied)",
+      "decided_by": "user",
+      "date": "2026-12-19",
+      "flag": "sponsor acquired by parent 2026-04-27 (user); confirm drug ownership in Stage 3"
+    },
+    "Apellis Pharmaceuticals, Inc.": {
+      "action": "match",
+      "cik": 875045,
+      "note": "Group D: acquired by Biogen (BIIB), completed 2026-05-14 (user-supplied)",
+      "decided_by": "user",
+      "date": "2026-12-19",
+      "flag": "sponsor acquired by parent 2026-05-14 (user); confirm drug ownership in Stage 3"
+    },
+    "Astellas Pharma Global Development, Inc.": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Astellas Pharma Inc": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Aurion Biotech": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Bayer": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "BeiGene": {
+      "action": "match",
+      "cik": 1651308,
+      "note": "Group B: rebrand match approved",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "CSL Behring": {
+      "action": "exclude",
+      "note": "Group C: foreign / OTC ADR, no periodic 10-K/10-Q/20-F",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Cancer Prevention Pharmaceuticals, Inc.": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Castle Creek Biosciences, LLC.": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Celgene": {
+      "action": "exclude",
+      "note": "Group E: legacy subsidiary / deregistered entity, excluded for v1",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Crinetics Pharmaceuticals Inc.": {
+      "action": "match",
+      "cik": 875320,
+      "note": "Group D: acquired by Vertex Pharmaceuticals (VRTX), completed 2026-09-01 (user-supplied)",
+      "decided_by": "user",
+      "date": "2026-12-19",
+      "flag": "sponsor acquired by parent 2026-09-01 (user); confirm drug ownership in Stage 3"
+    },
+    "Daewoong Pharmaceutical Co. LTD.": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Day One Biopharmaceuticals, Inc.": {
+      "action": "exclude",
+      "note": "Group D: acquired by Servier (private), completed 2026-04-23 (user-supplied)",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Deciphera Pharmaceuticals, LLC": {
+      "action": "exclude",
+      "note": "Group E: legacy subsidiary / deregistered entity, excluded for v1",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Eli Lilly and Company": {
+      "action": "match",
+      "cik": 59478,
+      "note": "Group A: proposed match approved",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "EyePoint Pharmaceuticals, Inc.": {
+      "action": "match",
+      "cik": 1314102,
+      "note": "Group B: rebrand match approved",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Genmab": {
+      "action": "match",
+      "cik": 1434265,
+      "note": "Group A: proposed match approved",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Genomic Health®, Inc.": {
+      "action": "exclude",
+      "note": "Group E: legacy subsidiary / deregistered entity, excluded for v1",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "H. Lundbeck A/S": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Hoffmann-La Roche": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Innovent Biologics (Suzhou) Co. Ltd.": {
+      "action": "exclude",
+      "note": "Group C: foreign / OTC ADR, no periodic 10-K/10-Q/20-F",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Innovent Biologics Technology Limited (Shanghai R&D Center)": {
+      "action": "exclude",
+      "note": "Group C: foreign / OTC ADR, no periodic 10-K/10-Q/20-F",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Insud Pharma": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Kissei Pharmaceutical Co., Ltd.": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Loxo Oncology, Inc.": {
+      "action": "exclude",
+      "note": "Group E: legacy subsidiary / deregistered entity, excluded for v1",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "MeiraGTx Ocular UK Ltd": {
+      "action": "match",
+      "cik": 1735438,
+      "note": "Group A: proposed match approved",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Merck Sharp & Dohme LLC": {
+      "action": "match",
+      "cik": 310158,
+      "note": "Group A: proposed match approved",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Millennium Pharmaceuticals, Inc.": {
+      "action": "exclude",
+      "note": "Group E: legacy subsidiary / deregistered entity, excluded for v1",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Mylan Pharmaceuticals Inc": {
+      "action": "exclude",
+      "note": "Group E: legacy subsidiary / deregistered entity, excluded for v1",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Novartis Pharmaceuticals": {
+      "action": "match",
+      "cik": 1114448,
+      "note": "Group A: proposed match approved",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "OncoC4, Inc.": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Ono Pharmaceutical Co., Ltd.": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Organon and Co": {
+      "action": "match",
+      "cik": 1821825,
+      "note": "Group A: proposed match approved",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Pharvaris Netherlands B.V.": {
+      "action": "match",
+      "cik": 1830487,
+      "note": "Group A: proposed match approved",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Sanofi Pasteur, a Sanofi Company": {
+      "action": "match",
+      "cik": 1121404,
+      "note": "Group A: proposed match approved",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd.": {
+      "action": "exclude",
+      "note": "Group C: foreign / OTC ADR, no periodic 10-K/10-Q/20-F",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Statistics & Data Corporation": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Stealth BioTherapeutics Inc.": {
+      "action": "exclude",
+      "note": "Group E: legacy subsidiary / deregistered entity, excluded for v1",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Swedish Orphan Biovitrum": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Takeda": {
+      "action": "match",
+      "cik": 1395064,
+      "note": "Group A: proposed match approved",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Tetra Discovery Partners": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Vertex Pharmaceuticals Incorporated": {
+      "action": "match",
+      "cik": 875320,
+      "note": "Group A: proposed match approved",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Viatris Innovation GmbH": {
+      "action": "match",
+      "cik": 1792044,
+      "note": "Group A: proposed match approved",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Yong Zhao, MD, PhD": {
+      "action": "exclude",
+      "note": "Group F: SEC registrant, not a US-listed periodic filer",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    },
+    "Zogenix, Inc.": {
+      "action": "exclude",
+      "note": "Group E: legacy subsidiary / deregistered entity, excluded for v1",
+      "decided_by": "user",
+      "date": "2026-12-19"
+    }
+  }
 }

@@ -286,10 +286,15 @@ def resolve(name, idx, subs, aliases, today):
         a = aliases[name]
         base.update(tier="alias", reason=f"alias file: {a.get('note', '')}".strip())
         if a["action"] == "match":
-            return _company(base, int(a["cik"]), idx, subs, today, "matched")
+            row = _company(base, int(a["cik"]), idx, subs, today, "matched")
+            if a.get("flag"):
+                row["flags"] = a["flag"]
+            return row
         if a["action"] == "not_listed":
             return dict(base, status="excluded_no_sec_match")
-        return dict(base, status="excluded_alias_rejected")
+        if a["action"] == "exclude":
+            return dict(base, status="excluded_by_review")
+        raise ValueError(f"Unknown alias action {a['action']!r} for {name!r}")
     tier, ciks, reason, extra = candidates(name, idx)
     base.update(tier=tier, reason=reason)
     if tier == 0:
@@ -389,8 +394,9 @@ def run(config, client, today=None):
         if d["status"] == "matched":
             d["status"] = ("foreign_issuer_excluded" if d["filer_type"] == "foreign" and not foreign_ok
                            else f"matched_{d['filer_type']}")
-            if d["exchange"] and "OTC" in d["exchange"]:
-                d["flags"] = "OTC-only listing"
+            exch = [e for e in d["exchange"].split("|") if e]
+            if exch and all(e == "OTC" for e in exch):
+                d["flags"] = "; ".join(x for x in (d.get("flags"), "OTC-only listing") if x)
 
     out_pairs = []
     for p in pairs:
@@ -431,7 +437,7 @@ def run(config, client, today=None):
         write_csv(OUT / f"{status}.csv", rows, cols)
     pair_cols = ["nct_id", "bucket", "role", "sponsor_raw", "normalised", "status", "cik", "ticker",
                  "filer_type", "latest_periodic_accession", "submissions_url",
-                 "primary_completion_date", "flags_stage1", "reason"]
+                 "primary_completion_date", "flags_stage1", "flags", "reason"]
     write_csv(OUT / "sponsor_trial_pairs.csv", out_pairs, pair_cols)
 
     # Price request for Stage 3: matched domestic tickers only, values left blank for the user.

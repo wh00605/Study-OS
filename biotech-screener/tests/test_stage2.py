@@ -144,3 +144,16 @@ def test_filer_type_uses_latest_periodic():
 
 def test_foreign_only_6k_is_foreign():
     assert s2.filer_profile(sub("6-K"), TODAY)["filer_type"] == "foreign"
+
+
+def test_alias_exclude_and_flag(idx):
+    a = {"Omega Pharma, Inc.": {"action": "match", "cik": 103, "note": "user", "flag": "acquired"},
+         "Alphaco": {"action": "exclude", "note": "user: private owner"}}
+    assert res("Omega Pharma, Inc.", idx, a)["flags"] == "acquired"
+    r = res("Alphaco", idx, a)
+    assert r["status"] == "excluded_by_review" and "private owner" in r["reason"]
+
+
+def test_alias_unknown_action_fails(idx):
+    with pytest.raises(ValueError):
+        res("Alphaco", idx, {"Alphaco": {"action": "maybe"}})
