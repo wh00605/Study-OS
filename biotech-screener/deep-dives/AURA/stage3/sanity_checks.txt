@@ -1,0 +1,39 @@
+Stage 3 sanity checks, run 2026-12-19T22:31:51, nsim=4000, seed=20261219
+[PASS] accrual LPI=low: 86 by 2026-05-04 in all draws; pt108 at week 131.7 (2026-06-15); cutoff 2027-09-13
+[PASS] accrual LPI=base: 86 by 2026-05-04 in all draws; pt108 at week 136.0 (2026-07-15); cutoff 2027-10-13
+[PASS] accrual LPI=high: 86 by 2026-05-04 in all draws; pt108 at week 139.9 (2026-08-11); cutoff 2027-11-09
+[PASS] randomisation 2:1:2: mean arm sizes [43.2 21.6 43.2]; max |80ug - sham| = 2
+[PASS] control P(prog<=65w) p=0.2 shape=1.0: simulated 0.2011 vs target 0.20
+[PASS] control P(prog<=65w) p=0.2 shape=0.75: simulated 0.2018 vs target 0.20
+[PASS] control P(prog<=65w) p=0.2 shape=1.5: simulated 0.1983 vs target 0.20
+[PASS] control P(prog<=65w) p=0.3 shape=1.0: simulated 0.2977 vs target 0.30
+[PASS] control P(prog<=65w) p=0.3 shape=0.75: simulated 0.2993 vs target 0.30
+[PASS] control P(prog<=65w) p=0.3 shape=1.5: simulated 0.3012 vs target 0.30
+[PASS] control P(prog<=65w) p=0.4 shape=1.0: simulated 0.3955 vs target 0.40
+[PASS] control P(prog<=65w) p=0.4 shape=0.75: simulated 0.4016 vs target 0.40
+[PASS] control P(prog<=65w) p=0.4 shape=1.5: simulated 0.3963 vs target 0.40
+[PASS] control P(prog<=65w) p=0.5 shape=1.0: simulated 0.4936 vs target 0.50
+[PASS] control P(prog<=65w) p=0.5 shape=0.75: simulated 0.4976 vs target 0.50
+[PASS] control P(prog<=65w) p=0.5 shape=1.5: simulated 0.5053 vs target 0.50
+[PASS] control P(prog<=65w) p=0.6 shape=1.0: simulated 0.5989 vs target 0.60
+[PASS] control P(prog<=65w) p=0.6 shape=0.75: simulated 0.6018 vs target 0.60
+[PASS] control P(prog<=65w) p=0.6 shape=1.5: simulated 0.6027 vs target 0.60
+[PASS] PH check HR=0.25: trt P(prog<=65w) 0.1183 vs 1-0.6^HR = 0.1199
+[PASS] PH check HR=0.35: trt P(prog<=65w) 0.1666 vs 1-0.6^HR = 0.1637
+[PASS] PH check HR=0.45: trt P(prog<=65w) 0.2081 vs 1-0.6^HR = 0.2054
+[PASS] PH check HR=0.55: trt P(prog<=65w) 0.2468 vs 1-0.6^HR = 0.2449
+[PASS] PH check HR=0.65: trt P(prog<=65w) 0.2848 vs 1-0.6^HR = 0.2825
+[PASS] PH check HR=0.75: trt P(prog<=65w) 0.3171 vs 1-0.6^HR = 0.3183
+[PASS] dropout low: P(drop<=1y) 0.0490 vs 0.05
+[PASS] dropout base: P(drop<=1y) 0.1512 vs 0.15
+[PASS] dropout high: P(drop<=1y) 0.2464 vs 0.25
+[PASS] log-rank vs scipy.stats.logrank (40 datasets, ties incl.): max |p diff| = 1.33e-15
+[PASS] scan observation hand example (q12w): times [12.0, 24.0, 12.0, 65.0, 65.0, 108.0] events [True, True, False, False, True, True]
+[PASS] type I error HR=1, alpha=0.005 two-sided: mean rejection 0.0050 over 810 null cells (range 0.0015-0.0083); one-direction win 0.0024 vs alpha/2=0.0025
+[PASS] type I error HR=1, alpha=0.025 two-sided: mean rejection 0.0253 over 810 null cells (range 0.0195-0.0330); one-direction win 0.0128 vs alpha/2=0.0125
+[PASS] type I error HR=1, alpha=0.05 two-sided: mean rejection 0.0506 over 810 null cells (range 0.0415-0.0605); one-direction win 0.0256 vs alpha/2=0.025
+[PASS] power decreases as HR rises: 0 violations
+[PASS] power ordered by alpha (0.005 <= 0.025 <= 0.05): 0 violations
+[PASS] events rule b >= rule a: 0 violations
+[PASS] events continuous >= q12w >= q24w (rule a): 0 violations
+[PASS] simulated power between Freedman and Schoenfeld (+-2 pts), alpha 0.025, cont., exp, rule a: 0 of 30 cells outside band []
