@@ -1,0 +1,491 @@
+{
+ "generated_at": "2026-12-19T22:05:26+00:00",
+ "notes": [
+  "ClinicalTrials.gov record history: not available in the documented API v2 (no history endpoint in the OpenAPI spec); not fetched.",
+  "Study document files themselves (PDFs) are not downloaded; metadata only."
+ ],
+ "files": [
+  {
+   "file": "ctgov/NCT06007690_full.json",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06007690",
+   "reason": "full study record, all fields",
+   "accession": "",
+   "form": "",
+   "filing_date": "",
+   "bytes": 21251,
+   "sha256": "70883308729d34fa3e38e7e71bb60f45401e7e79b28337e8db0436dd4290d983"
+  },
+  {
+   "file": "ctgov/NCT06007690_study_documents.json",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06007690",
+   "reason": "documentSection.largeDocumentModule.largeDocs (0 entries)",
+   "accession": "",
+   "form": "",
+   "filing_date": "",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "file": "sec/2024-03-27_S-3_0001193125-24-078268/d811986dex231.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312524078268/d811986dex231.htm",
+   "reason": "S-3 shelf filed 2024-03-27 (effective 2024-04-05); base for the May 2026 follow-on",
+   "accession": "0001193125-24-078268",
+   "form": "S-3",
+   "filing_date": "2024-03-27",
+   "bytes": 2136,
+   "sha256": "4915dfff2e0c7be716702813ee25842107aaf66a355784e807a520c751a3d41e"
+  },
+  {
+   "file": "sec/2024-03-27_S-3_0001193125-24-078268/d811986dex45.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312524078268/d811986dex45.htm",
+   "reason": "S-3 shelf filed 2024-03-27 (effective 2024-04-05); base for the May 2026 follow-on",
+   "accession": "0001193125-24-078268",
+   "form": "S-3",
+   "filing_date": "2024-03-27",
+   "bytes": 277191,
+   "sha256": "ca5f0b818789494e90a9afc35703b823c2a197785116bed6fd3bff9128b7e0ac"
+  },
+  {
+   "file": "sec/2024-03-27_S-3_0001193125-24-078268/d811986dex46.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312524078268/d811986dex46.htm",
+   "reason": "S-3 shelf filed 2024-03-27 (effective 2024-04-05); base for the May 2026 follow-on",
+   "accession": "0001193125-24-078268",
+   "form": "S-3",
+   "filing_date": "2024-03-27",
+   "bytes": 279445,
+   "sha256": "5eec7053e61f176176dd55744172f2552d93ab47d10d9114661dd954edcf7977"
+  },
+  {
+   "file": "sec/2024-03-27_S-3_0001193125-24-078268/d811986dex51.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312524078268/d811986dex51.htm",
+   "reason": "S-3 shelf filed 2024-03-27 (effective 2024-04-05); base for the May 2026 follow-on",
+   "accession": "0001193125-24-078268",
+   "form": "S-3",
+   "filing_date": "2024-03-27",
+   "bytes": 16086,
+   "sha256": "0f483b45256fe41f4d6be066e0d79da180abaadb61228fe179e3920f73f2db32"
+  },
+  {
+   "file": "sec/2024-03-27_S-3_0001193125-24-078268/d811986dex52.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312524078268/d811986dex52.htm",
+   "reason": "S-3 shelf filed 2024-03-27 (effective 2024-04-05); base for the May 2026 follow-on",
+   "accession": "0001193125-24-078268",
+   "form": "S-3",
+   "filing_date": "2024-03-27",
+   "bytes": 8781,
+   "sha256": "0f4ba4b64252daa97376203b8244b89751cf74c24461a6e2e72a8960c182aeb1"
+  },
+  {
+   "file": "sec/2024-03-27_S-3_0001193125-24-078268/d811986dexfilingfees.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312524078268/d811986dexfilingfees.htm",
+   "reason": "S-3 shelf filed 2024-03-27 (effective 2024-04-05); base for the May 2026 follow-on",
+   "accession": "0001193125-24-078268",
+   "form": "S-3",
+   "filing_date": "2024-03-27",
+   "bytes": 72257,
+   "sha256": "11ae2569d6100f1e407408bd264dd9306eae769b7bec24969fb1e4637ac13b2b"
+  },
+  {
+   "file": "sec/2024-03-27_S-3_0001193125-24-078268/d811986ds3.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312524078268/d811986ds3.htm",
+   "reason": "S-3 shelf filed 2024-03-27 (effective 2024-04-05); base for the May 2026 follow-on",
+   "accession": "0001193125-24-078268",
+   "form": "S-3",
+   "filing_date": "2024-03-27",
+   "bytes": 402869,
+   "sha256": "8b5efc6d09a8fe06b8876969083f96f9f5134fb8ecc38a644baafd6edb41f5d4"
+  },
+  {
+   "file": "sec/2025-05-15_424B5_0001193125-25-120252/d936971d424b5.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312525120252/d936971d424b5.htm",
+   "reason": "424B5 preliminary prospectus supplement, May 2025 follow-on (common and pre-funded warrants)",
+   "accession": "0001193125-25-120252",
+   "form": "424B5",
+   "filing_date": "2025-05-15",
+   "bytes": 497855,
+   "sha256": "10e9dabe1947bb700acaf312560e91cf1f256659ac4b0fe1a9e0e87fb9adfbb2"
+  },
+  {
+   "file": "sec/2025-05-16_424B5_0001193125-25-121280/d936971d424b5.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312525121280/d936971d424b5.htm",
+   "reason": "424B5 final prospectus supplement, May 2025 follow-on (common and pre-funded warrants)",
+   "accession": "0001193125-25-121280",
+   "form": "424B5",
+   "filing_date": "2025-05-16",
+   "bytes": 495792,
+   "sha256": "617c4e8c8dedef2b0544eb6886512ee172378cc4616b3f1b050f3dd1304dbdb9"
+  },
+  {
+   "file": "sec/2026-03-30_10-K_0001193125-26-130401/aura-20251231.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526130401/aura-20251231.htm",
+   "reason": "latest 10-K",
+   "accession": "0001193125-26-130401",
+   "form": "10-K",
+   "filing_date": "2026-03-30",
+   "bytes": 3042134,
+   "sha256": "73a7e48d386e16d78d301c0728d4df5ec0a398ec759d31b56e5cb7b3bb41164e"
+  },
+  {
+   "file": "sec/2026-03-30_10-K_0001193125-26-130401/aura-ex23_1.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526130401/aura-ex23_1.htm",
+   "reason": "latest 10-K",
+   "accession": "0001193125-26-130401",
+   "form": "10-K",
+   "filing_date": "2026-03-30",
+   "bytes": 9837,
+   "sha256": "a32defc5ba51712b248a1263ede512616ddc5d3ccadd00032620aae7656d7e04"
+  },
+  {
+   "file": "sec/2026-03-30_10-K_0001193125-26-130401/aura-ex31_1.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526130401/aura-ex31_1.htm",
+   "reason": "latest 10-K",
+   "accession": "0001193125-26-130401",
+   "form": "10-K",
+   "filing_date": "2026-03-30",
+   "bytes": 16818,
+   "sha256": "2faeb9545e4664d58f9e006e3b04b22a5b0d92c324fbbfdfe7e927bffc5cdcea"
+  },
+  {
+   "file": "sec/2026-03-30_10-K_0001193125-26-130401/aura-ex31_2.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526130401/aura-ex31_2.htm",
+   "reason": "latest 10-K",
+   "accession": "0001193125-26-130401",
+   "form": "10-K",
+   "filing_date": "2026-03-30",
+   "bytes": 17090,
+   "sha256": "6963283eb582ef7b5717005ac19f7fe4db53650503195c0ed0853f14767890fd"
+  },
+  {
+   "file": "sec/2026-03-30_10-K_0001193125-26-130401/aura-ex32_1.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526130401/aura-ex32_1.htm",
+   "reason": "latest 10-K",
+   "accession": "0001193125-26-130401",
+   "form": "10-K",
+   "filing_date": "2026-03-30",
+   "bytes": 19568,
+   "sha256": "358704e5aa5b17dd5110a7276b979b72434eeda2182ff6cf629c1d51b029456c"
+  },
+  {
+   "file": "sec/2026-03-30_10-K_0001193125-26-130401/aura-ex4_1.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526130401/aura-ex4_1.htm",
+   "reason": "latest 10-K",
+   "accession": "0001193125-26-130401",
+   "form": "10-K",
+   "filing_date": "2026-03-30",
+   "bytes": 77507,
+   "sha256": "600bdd91675dc973cf4e9cd2bdf8967180483e88549c3d9cbd9138d43764cbd1"
+  },
+  {
+   "file": "sec/2026-05-04_424B5_0001193125-26-202458/d145684d424b5.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526202458/d145684d424b5.htm",
+   "reason": "424B5 preliminary prospectus supplement, May 2026 follow-on (pre-funded warrants)",
+   "accession": "0001193125-26-202458",
+   "form": "424B5",
+   "filing_date": "2026-05-04",
+   "bytes": 496367,
+   "sha256": "1597c5b789178b30573e607455127b3a4113a2933e76cd1248844ed37ac75b32"
+  },
+  {
+   "file": "sec/2026-05-04_8-K_0001193125-26-204049/d38347d8k.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526204049/d38347d8k.htm",
+   "reason": "8-K 2026-05-04 (Item 1.01): May 2026 offering agreement",
+   "accession": "0001193125-26-204049",
+   "form": "8-K",
+   "filing_date": "2026-05-04",
+   "bytes": 33701,
+   "sha256": "90d94f20ad01da3650120bd1b4f334a07ea975fe0c16f4cfee4fd93e126fdd3a"
+  },
+  {
+   "file": "sec/2026-05-05_424B5_0001193125-26-204513/d145684d424b5.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526204513/d145684d424b5.htm",
+   "reason": "424B5 final prospectus supplement, May 2026 follow-on (pre-funded warrants)",
+   "accession": "0001193125-26-204513",
+   "form": "424B5",
+   "filing_date": "2026-05-05",
+   "bytes": 493568,
+   "sha256": "e1f91816836e3d065a231e046321d901eafc1f2c9871710be0748d3c5b3fdfc5"
+  },
+  {
+   "file": "sec/2026-05-05_8-K_0001193125-26-206804/d133115d8k.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526206804/d133115d8k.htm",
+   "reason": "8-K 2026-05-05 (Item 1.01): May 2026 offering",
+   "accession": "0001193125-26-206804",
+   "form": "8-K",
+   "filing_date": "2026-05-05",
+   "bytes": 36282,
+   "sha256": "2f8d6e6ade3b0b8082c09b56acc57bf3f9642d382e4bcf2adc7a66d4fd0e23f6"
+  },
+  {
+   "file": "sec/2026-05-05_8-K_0001193125-26-206804/d133115dex11.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526206804/d133115dex11.htm",
+   "reason": "8-K 2026-05-05 (Item 1.01): May 2026 offering",
+   "accession": "0001193125-26-206804",
+   "form": "8-K",
+   "filing_date": "2026-05-05",
+   "bytes": 336567,
+   "sha256": "32fae37f17da7fad422aa4b3f50cac0cef3a266aca41f706cc93a6c2ff11113c"
+  },
+  {
+   "file": "sec/2026-05-05_8-K_0001193125-26-206804/d133115dex41.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526206804/d133115dex41.htm",
+   "reason": "8-K 2026-05-05 (Item 1.01): May 2026 offering",
+   "accession": "0001193125-26-206804",
+   "form": "8-K",
+   "filing_date": "2026-05-05",
+   "bytes": 77182,
+   "sha256": "375a0c9c4a4cd7e20d482d0ec5dbc90ce32bd3d96624ba82761179f01aa2d211"
+  },
+  {
+   "file": "sec/2026-05-05_8-K_0001193125-26-206804/d133115dex51.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526206804/d133115dex51.htm",
+   "reason": "8-K 2026-05-05 (Item 1.01): May 2026 offering",
+   "accession": "0001193125-26-206804",
+   "form": "8-K",
+   "filing_date": "2026-05-05",
+   "bytes": 11059,
+   "sha256": "c8cb65b1153583425174aff82c07e11c18badd2176e0909d9fa2c06d12341c35"
+  },
+  {
+   "file": "sec/2026-08-11_S-3_0001193125-26-344699/d140546dex12.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526344699/d140546dex12.htm",
+   "reason": "S-3 shelf filed 2026-08-11 (effective 2026-08-20); carries the 2026 Sales Agreement ATM prospectus",
+   "accession": "0001193125-26-344699",
+   "form": "S-3",
+   "filing_date": "2026-08-11",
+   "bytes": 199534,
+   "sha256": "8b56142acfdefd27b2210105e7e896f784d4724a22780df9ab17d1fce9035c2e"
+  },
+  {
+   "file": "sec/2026-08-11_S-3_0001193125-26-344699/d140546dex231.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526344699/d140546dex231.htm",
+   "reason": "S-3 shelf filed 2026-08-11 (effective 2026-08-20); carries the 2026 Sales Agreement ATM prospectus",
+   "accession": "0001193125-26-344699",
+   "form": "S-3",
+   "filing_date": "2026-08-11",
+   "bytes": 1815,
+   "sha256": "bdf0c94343c9fa302b8b5d7a5d3f71c0f2a52f7c4f7bfd36bd5d0f5c91018654"
+  },
+  {
+   "file": "sec/2026-08-11_S-3_0001193125-26-344699/d140546dex41.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526344699/d140546dex41.htm",
+   "reason": "S-3 shelf filed 2026-08-11 (effective 2026-08-20); carries the 2026 Sales Agreement ATM prospectus",
+   "accession": "0001193125-26-344699",
+   "form": "S-3",
+   "filing_date": "2026-08-11",
+   "bytes": 55423,
+   "sha256": "47160c5c56d35c35a9a7425d25e2efa4c0e2b9581eee37f5821087341e61bba5"
+  },
+  {
+   "file": "sec/2026-08-11_S-3_0001193125-26-344699/d140546dex51.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526344699/d140546dex51.htm",
+   "reason": "S-3 shelf filed 2026-08-11 (effective 2026-08-20); carries the 2026 Sales Agreement ATM prospectus",
+   "accession": "0001193125-26-344699",
+   "form": "S-3",
+   "filing_date": "2026-08-11",
+   "bytes": 24503,
+   "sha256": "b941e263ece49f6b2e7414e91d1fcf1f2a8f90dddba68f3f70fc52b56a0d0b6d"
+  },
+  {
+   "file": "sec/2026-08-11_S-3_0001193125-26-344699/d140546dexfilingfees.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526344699/d140546dexfilingfees.htm",
+   "reason": "S-3 shelf filed 2026-08-11 (effective 2026-08-20); carries the 2026 Sales Agreement ATM prospectus",
+   "accession": "0001193125-26-344699",
+   "form": "S-3",
+   "filing_date": "2026-08-11",
+   "bytes": 35136,
+   "sha256": "ff8874383d0b5c421f9363d9efbc1be08cdd5a4aca7ce8dde790d8b7fb2b09ed"
+  },
+  {
+   "file": "sec/2026-08-11_S-3_0001193125-26-344699/d140546ds3.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526344699/d140546ds3.htm",
+   "reason": "S-3 shelf filed 2026-08-11 (effective 2026-08-20); carries the 2026 Sales Agreement ATM prospectus",
+   "accession": "0001193125-26-344699",
+   "form": "S-3",
+   "filing_date": "2026-08-11",
+   "bytes": 411390,
+   "sha256": "57b21e61e448c0fed7a158da9555a947d09a86ea0383e1841cb1a6d6958e5497"
+  },
+  {
+   "file": "sec/2026-11-09_10-Q_0001193125-26-452636/aura-20260930.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452636/aura-20260930.htm",
+   "reason": "latest 10-Q",
+   "accession": "0001193125-26-452636",
+   "form": "10-Q",
+   "filing_date": "2026-11-09",
+   "bytes": 3133041,
+   "sha256": "fc3fb6d3f6280dc8eab9dccac6043690e9a547b86f0344dd84e3a3224fbcfd15"
+  },
+  {
+   "file": "sec/2026-11-09_10-Q_0001193125-26-452636/aura-ex10_3.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452636/aura-ex10_3.htm",
+   "reason": "latest 10-Q",
+   "accession": "0001193125-26-452636",
+   "form": "10-Q",
+   "filing_date": "2026-11-09",
+   "bytes": 40726,
+   "sha256": "6213be7870adbbf95151223c533345edbfcbd43f90faacb5cb19d8136b047141"
+  },
+  {
+   "file": "sec/2026-11-09_10-Q_0001193125-26-452636/aura-ex10_4.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452636/aura-ex10_4.htm",
+   "reason": "latest 10-Q",
+   "accession": "0001193125-26-452636",
+   "form": "10-Q",
+   "filing_date": "2026-11-09",
+   "bytes": 39358,
+   "sha256": "0a5a9f71d350dad1b645487f2ad8458dd9cf374af77601fb1bce412c73b8c01c"
+  },
+  {
+   "file": "sec/2026-11-09_10-Q_0001193125-26-452636/aura-ex31_1.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452636/aura-ex31_1.htm",
+   "reason": "latest 10-Q",
+   "accession": "0001193125-26-452636",
+   "form": "10-Q",
+   "filing_date": "2026-11-09",
+   "bytes": 20051,
+   "sha256": "e77dba7f74dff36df21f048cc8092444888b74622b4b7b020dca139605fef503"
+  },
+  {
+   "file": "sec/2026-11-09_10-Q_0001193125-26-452636/aura-ex31_2.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452636/aura-ex31_2.htm",
+   "reason": "latest 10-Q",
+   "accession": "0001193125-26-452636",
+   "form": "10-Q",
+   "filing_date": "2026-11-09",
+   "bytes": 21090,
+   "sha256": "fbf57fb3dd0a77efcee75ec9fdebfd82e4e980233d85ffbb99b9514bc16e9940"
+  },
+  {
+   "file": "sec/2026-11-09_10-Q_0001193125-26-452636/aura-ex32_1.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452636/aura-ex32_1.htm",
+   "reason": "latest 10-Q",
+   "accession": "0001193125-26-452636",
+   "form": "10-Q",
+   "filing_date": "2026-11-09",
+   "bytes": 22602,
+   "sha256": "7546263d346ebaac0cda332c6e5ab1497050496f5ac0b173a378a1d94379cfe6"
+  },
+  {
+   "file": "sec/2026-11-09_8-K_0001193125-26-452620/aura-20261109.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452620/aura-20261109.htm",
+   "reason": "8-K filed after 2026-09-30",
+   "accession": "0001193125-26-452620",
+   "form": "8-K",
+   "filing_date": "2026-11-09",
+   "bytes": 54853,
+   "sha256": "d20bcf4e59192d07048e386f0ef21f160df0873b1660e2ca4a3c42c49d289190"
+  },
+  {
+   "file": "sec/2026-11-09_8-K_0001193125-26-452620/aura-ex99_1.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452620/aura-ex99_1.htm",
+   "reason": "8-K filed after 2026-09-30",
+   "accession": "0001193125-26-452620",
+   "form": "8-K",
+   "filing_date": "2026-11-09",
+   "bytes": 287726,
+   "sha256": "0571c6a35e7bdbb2db02e20416592e8ade88269f00238dda1bc05496a4ffdf3c"
+  },
+  {
+   "file": "sec/2026-11-09_8-K_0001193125-26-452620/aura-ex99_2.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452620/aura-ex99_2.htm",
+   "reason": "8-K filed after 2026-09-30",
+   "accession": "0001193125-26-452620",
+   "form": "8-K",
+   "filing_date": "2026-11-09",
+   "bytes": 27533,
+   "sha256": "ea7aa06122928ef9b3b375ad7349e76555d8b2d8d7fc38769b0ea8d2b38892f4"
+  },
+  {
+   "file": "sec/2026-12-16_8-K_0001193125-26-498458/aura-20261215.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526498458/aura-20261215.htm",
+   "reason": "8-K filed after 2026-09-30",
+   "accession": "0001193125-26-498458",
+   "form": "8-K",
+   "filing_date": "2026-12-16",
+   "bytes": 56518,
+   "sha256": "8855c2cfe9226276023d5d07c6ec1d4be573704050b40294b4e88f903a2b1cd1"
+  },
+  {
+   "file": "sec/referenced_exhibits/0000950170-25-043943_aura-ex10_14.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000095017025043943/aura-ex10_14.htm",
+   "reason": "exhibit referenced from 0001193125-26-130401: 10.13% First Amendment to License Agreement with Clearside Biomedical, Inc., dated February 23, 2022 (incorporated by reference to Exhibit 10.14 of the Registrant's Annual Report on Form 10-K (File No",
+   "accession": "0000950170-25-043943",
+   "form": "",
+   "filing_date": "",
+   "bytes": 32264,
+   "sha256": "22a35f0b43d026de47a90e82961ee9e643ac7c14ee9f26d69268700d0c266122"
+  },
+  {
+   "file": "sec/referenced_exhibits/0001193125-21-295543_d209588dex1011.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001501796/000119312521295543/d209588dex1011.htm",
+   "reason": "exhibit referenced from 0001193125-26-130401: 10.10\u2020 Exclusive Patent License Agreement with the National Institutes of Health, dated September 3, 2013 as amended (incorporated by reference to Exhibit 10.11 of the Registrant\u2019s Registration Statem",
+   "accession": "0001193125-21-295543",
+   "form": "",
+   "filing_date": "",
+   "bytes": 350899,
+   "sha256": "0c7d80066780ef39f76f8e861ed0d8ca5f610fa4e1691f78d2491ccf6f6a6c12"
+  },
+  {
+   "file": "sec/referenced_exhibits/0001193125-21-295543_d209588dex1012.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001501796/000119312521295543/d209588dex1012.htm",
+   "reason": "exhibit referenced from 0001193125-26-130401: 10.11\u2020 Exclusive License and Supply Agreement with Rakuten Medical, Inc. (successor-in-interest to LI-COR, Inc.), dated January 31, 2014, as amended (incorporated by reference to Exhibit 10.12 of the ",
+   "accession": "0001193125-21-295543",
+   "form": "",
+   "filing_date": "",
+   "bytes": 243126,
+   "sha256": "75ad3cd38c80c122acd1b9e370c7893bbd91bef11f8aabafe93f58cc7fe6314c"
+  },
+  {
+   "file": "sec/referenced_exhibits/0001193125-21-295543_d209588dex1013.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001501796/000119312521295543/d209588dex1013.htm",
+   "reason": "exhibit referenced from 0001193125-26-130401: 10.12\u2020 License Agreement with Clearside Biomedical, Inc., dated July 3, 2019 (incorporated by reference to Exhibit 10.13 of the Registrant\u2019s Registration Statement on Form S-1 (File No. 333-260156) fi",
+   "accession": "0001193125-21-295543",
+   "form": "",
+   "filing_date": "",
+   "bytes": 253315,
+   "sha256": "85f96ea4a26b229f95976a3d9a84fea987f198b4d4f196670999c7b481cb3505"
+  },
+  {
+   "file": "sec/referenced_exhibits/0001193125-25-121677_d213451dex41.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312525121677/d213451dex41.htm",
+   "reason": "exhibit referenced from 0001193125-26-130401: 4.3 Form of Pre-Funded Warrant to Purchase Common Stock (incorporated by reference to Exhibit 4.1 of the Registrant\u2019s Current Report on Form 8-K (File No. 001-40971) filed on May 16, 2025).",
+   "accession": "0001193125-25-121677",
+   "form": "",
+   "filing_date": "",
+   "bytes": 76831,
+   "sha256": "3ffb4c544eba22f48acd5a1de1027b4b83a7cf518ce502baed5788ecb56162bb"
+  },
+  {
+   "file": "sec/referenced_exhibits/0001193125-25-121677_d213451dex42.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312525121677/d213451dex42.htm",
+   "reason": "exhibit referenced from 0001193125-26-130401: 4.4 Form of Common Stock Warrant to Purchase Common Stock (incorporated by reference to Exhibit 4.2 of the Registrant\u2019s Current Report on Form 8-K (File No. 001-40971) filed on May 16, 2025).",
+   "accession": "0001193125-25-121677",
+   "form": "",
+   "filing_date": "",
+   "bytes": 86625,
+   "sha256": "8e9c085efe865fbddbe6184cdf7567937bc80ebc21e9ae00c182f6d3cae0a714"
+  },
+  {
+   "file": "sec/submissions.json",
+   "url": "https://data.sec.gov/submissions/CIK0001501796.json",
+   "reason": "EDGAR submissions record (filing index)",
+   "accession": "",
+   "form": "",
+   "filing_date": "",
+   "bytes": 94431,
+   "sha256": "9307c7b3e7543b6a6b1a51bbae26f53e5e6a13f422c956384b3a34393ddcbd1f"
+  }
+ ],
+ "http_stats": {
+  "sec": {
+   "network": 1,
+   "cache_hits": 59,
+   "retries": 0
+  },
+  "ctgov": {
+   "network": 2,
+   "cache_hits": 0,
+   "retries": 0
+  }
+ }
+}

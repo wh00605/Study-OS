@@ -1,0 +1,728 @@
+{
+ "ticker": "AURA",
+ "trial": "NCT06007690 (CoMpass, AU-011-301)",
+ "prepared": "2026-12-19",
+ "price_date": "2026-12-18",
+ "inputs": [
+  {
+   "name": "n_enrolled",
+   "value": 108,
+   "units": "patients",
+   "time_basis": "n/a",
+   "population": "All randomised, early choroidal melanoma (small CM or indeterminate lesions)",
+   "source_doc": "ClinicalTrials.gov API v2 NCT06007690_full.json (data timestamp 2026-12-18)",
+   "locator": "designModule.enrollmentInfo",
+   "quote": "count = 108, type = ACTUAL",
+   "status": "Cited"
+  },
+  {
+   "name": "randomization_ratio",
+   "value": [
+    2,
+    1,
+    2
+   ],
+   "units": "ratio 80ug:40ug:sham",
+   "time_basis": "n/a",
+   "population": "All randomised",
+   "source_doc": "8-K 2026-11-09 Ex 99.2 November 2026 deck (0001193125-26-452620)",
+   "locator": "Phase 3 Registration Study slide",
+   "quote": "Randomization 2:1:2",
+   "status": "Cited"
+  },
+  {
+   "name": "analysed_comparison",
+   "value": [
+    "80ug",
+    "sham"
+   ],
+   "units": "arms",
+   "time_basis": "n/a",
+   "population": "80 ug vs sham only; 40 ug excluded",
+   "source_doc": "10-K FY2025 (0001193125-26-130401); 8-K 2026-11-09 Ex 99.2 November 2026 deck (0001193125-26-452620)",
+   "locator": "10-K Item 1 Phase 3 section; deck footnote b",
+   "quote": "Endpoints will only compare the bel-sar high dose regimen to sham / 40 µg bel-sar arm included for masking; excluded from statistical analysis",
+   "status": "Cited"
+  },
+  {
+   "name": "arm_sizes_actual",
+   "value": null,
+   "note": "Nominal 43.2/21.6/43.2 from 2:1:2 (code); actual counts not disclosed",
+   "units": "patients",
+   "time_basis": "n/a",
+   "population": "Per arm",
+   "source_doc": "Not found",
+   "locator": "",
+   "quote": "",
+   "status": "Unknown"
+  },
+  {
+   "name": "analysis_population",
+   "value": "ITT",
+   "note": "User base-case assumption; SAP not public",
+   "units": "label",
+   "time_basis": "n/a",
+   "population": "Primary analysis",
+   "source_doc": "Not found",
+   "locator": "",
+   "quote": "",
+   "status": "My range"
+  },
+  {
+   "name": "enrollment_start",
+   "value": "2023-12-06",
+   "units": "date",
+   "time_basis": "calendar",
+   "population": "First patient",
+   "source_doc": "ClinicalTrials.gov API v2 NCT06007690_full.json (data timestamp 2026-12-18)",
+   "locator": "statusModule.startDateStruct",
+   "quote": "2023-12-06, ACTUAL",
+   "status": "Cited"
+  },
+  {
+   "name": "enrolled_by_2026_05_04",
+   "value": 86,
+   "date": "2026-05-04",
+   "units": "patients",
+   "time_basis": "calendar",
+   "population": "Cumulative enrolled",
+   "source_doc": "424B5 2026-05-04 (0001193125-26-202458)",
+   "locator": "CoMpass Enrollment Update",
+   "quote": "As of May 4, 2026, 86 patients have been enrolled in the study",
+   "status": "Cited"
+  },
+  {
+   "name": "enrollment_complete_by",
+   "value": "2026-08-11",
+   "note": "Latest possible LPI; exact LPI date not disclosed",
+   "units": "date",
+   "time_basis": "calendar",
+   "population": "All 108",
+   "source_doc": "8-K 2026-08-11 Ex 99.1 Q2 release (0001193125-26-343408)",
+   "locator": "headline and business update",
+   "quote": "fully enrolled with 108 patients, which exceeded the enrollment target",
+   "status": "Cited"
+  },
+  {
+   "name": "last_patient_in",
+   "low": "2026-06-15",
+   "base": "2026-07-15",
+   "high": "2026-08-11",
+   "units": "date",
+   "time_basis": "calendar",
+   "population": "Last randomised patient",
+   "source_doc": "User judgement within cited bounds 2026-05-04 to 2026-08-11",
+   "locator": "",
+   "quote": "",
+   "status": "My range"
+  },
+  {
+   "name": "accrual_shape",
+   "base": "uniform",
+   "sensitivity": "back-loaded (Stage 4)",
+   "units": "label",
+   "time_basis": "calendar, 2023-12-06 to 2026-05-04 (86 pts), then to LPI (22 pts)",
+   "population": "All randomised",
+   "source_doc": "User judgement",
+   "locator": "",
+   "quote": "",
+   "status": "My range, no source"
+  },
+  {
+   "name": "primary_endpoint",
+   "value": {
+    "type": "time to event",
+    "thickness_increase_mm": 0.5,
+    "lbd_increase_mm": 1.5,
+    "read_by": "masked independent reading center"
+   },
+   "units": "label",
+   "time_basis": "n/a",
+   "population": "80ug vs sham",
+   "source_doc": "8-K 2026-11-09 Ex 99.2 November 2026 deck (0001193125-26-452620); ClinicalTrials.gov API v2 NCT06007690_full.json (data timestamp 2026-12-18)",
+   "locator": "Phase 3 slide; outcomesModule.primaryOutcomes",
+   "quote": "Time to tumor progression: Increase in tumor thickness ≥0.5 mm or ≥1.5 mm in LBD",
+   "status": "Cited"
+  },
+  {
+   "name": "primary_timepoint",
+   "value": 65,
+   "note": "Company describes as 15 months (10-K, deck); log #2",
+   "units": "weeks",
+   "time_basis": "weeks from randomisation",
+   "population": "Per patient",
+   "source_doc": "ClinicalTrials.gov API v2 NCT06007690_full.json (data timestamp 2026-12-18)",
+   "locator": "outcomesModule.primaryOutcomes[0].timeFrame",
+   "quote": "65 weeks",
+   "status": "Cited"
+  },
+  {
+   "name": "primary_analysis_trigger",
+   "value": "LPI + 65 weeks",
+   "units": "label",
+   "time_basis": "calendar",
+   "population": "Trial",
+   "source_doc": "10-K FY2025 (0001193125-26-130401)",
+   "locator": "Item 1, Phase 3 Randomized Controlled Trial",
+   "quote": "Endpoints will only compare the bel-sar high dose regimen to sham when the last patient completes 15 months of follow up",
+   "status": "Cited"
+  },
+  {
+   "name": "followup_rule",
+   "variants": [
+    "a: each patient censored at 65 weeks",
+    "b: all follow-up to data cutoff at LPI + 65 weeks"
+   ],
+   "note": "Run and report both separately",
+   "units": "label",
+   "time_basis": "weeks from randomisation",
+   "population": "All analysed",
+   "source_doc": "User decision; SAP not public",
+   "locator": "",
+   "quote": "",
+   "status": "My range"
+  },
+  {
+   "name": "alpha",
+   "low": 0.005,
+   "base": 0.025,
+   "high": 0.05,
+   "sidedness": "Unknown",
+   "units": "probability",
+   "time_basis": "n/a",
+   "population": "Primary test",
+   "source_doc": "8-K 2026-11-09 Ex 99.2 November 2026 deck (0001193125-26-452620)",
+   "locator": "Appendix 'Phase 2 Data Support Phase 3 Assumptions'",
+   "quote": "Phase 3 trial design P < 0.005 93% power (Δ20) ... P < 0.05 ... 94% power (Δ30)",
+   "status": "My range"
+  },
+  {
+   "name": "power_assumption",
+   "value": "93% at Δ20 (P<0.005); 94% at Δ30 (P<0.05)",
+   "note": "Δ units not defined; likely tumour-control percentage points; not a model input",
+   "units": "text",
+   "time_basis": "Not stated",
+   "population": "Not stated",
+   "source_doc": "8-K 2026-11-09 Ex 99.2 November 2026 deck (0001193125-26-452620); 10-K FY2025 (0001193125-26-130401)",
+   "locator": "Deck appendix; 10-K Item 1",
+   "quote": "P < 0.005 93% power (Δ20) / The trial is powered at greater than 90%",
+   "status": "Ambiguous"
+  },
+  {
+   "name": "stratification",
+   "value": "growth rate",
+   "units": "label",
+   "time_basis": "n/a",
+   "population": "Randomisation",
+   "source_doc": "8-K 2026-11-09 Ex 99.2 November 2026 deck (0001193125-26-452620)",
+   "locator": "Appendix",
+   "quote": "phase 3 randomization stratified by growth rate",
+   "status": "Cited"
+  },
+  {
+   "name": "dropout_rate_annual",
+   "low": 0.05,
+   "base": 0.15,
+   "high": 0.25,
+   "note": "Separate from administrative censoring",
+   "units": "fraction per year",
+   "time_basis": "years from randomisation",
+   "population": "All analysed",
+   "source_doc": "User judgement",
+   "locator": "",
+   "quote": "",
+   "status": "My range, no source"
+  },
+  {
+   "name": "sham_progression_hazard",
+   "value": null,
+   "note": "Awaiting peer-reviewed natural-history papers. Weibull/exponential first; mixture-cure only if a cited paper shows a plateau",
+   "units": "hazard or survival curve",
+   "time_basis": "months from randomisation",
+   "population": "Untreated growing small CM / indeterminate lesions",
+   "source_doc": "Not found",
+   "locator": "",
+   "quote": "",
+   "status": "Unknown"
+  },
+  {
+   "name": "treatment_effect",
+   "value": null,
+   "reference": {
+    "source": "8-K 2026-11-09 Ex 99.2 November 2026 deck (0001193125-26-452620)",
+    "locator": "Phase 2 tumour control slide",
+    "quote": "Therapeutic regimen 3 cycles, phase 3-eligible 10 80% (8/10); Subtherapeutic regimen ≤2 cycles 10 20% (2/10)",
+    "caveat": "Open-label, post hoc dose grouping, n=10 each, 12 months; not a sham control"
+   },
+   "note": "User to supply range or approve a grid sweep",
+   "units": "HR or tumour-control difference",
+   "time_basis": "months from randomisation",
+   "population": "80ug vs sham",
+   "source_doc": "Not found (no event timing announced to back-solve from)",
+   "locator": "",
+   "quote": "",
+   "status": "Unknown"
+  },
+  {
+   "name": "assessment_visit_schedule",
+   "value": null,
+   "note": "Determines interval censoring of progression times",
+   "units": "weeks",
+   "time_basis": "weeks from randomisation",
+   "population": "All",
+   "source_doc": "Not found",
+   "locator": "",
+   "quote": "",
+   "status": "Unknown"
+  },
+  {
+   "name": "registry_primary_completion",
+   "value": "2027-11-15",
+   "units": "date",
+   "time_basis": "calendar",
+   "population": "Trial",
+   "source_doc": "ClinicalTrials.gov API v2 NCT06007690_full.json (data timestamp 2026-12-18)",
+   "locator": "statusModule.primaryCompletionDateStruct",
+   "quote": "2027-11-15, ESTIMATED",
+   "status": "Cited"
+  },
+  {
+   "name": "topline_guidance",
+   "value": "2H 2027",
+   "units": "period",
+   "time_basis": "calendar",
+   "population": "Trial",
+   "source_doc": "8-K 2026-11-09 Ex 99.2 November 2026 deck (0001193125-26-452620)",
+   "locator": "Pipeline and closing slides",
+   "quote": "Topline data from the 15-month primary endpoint remain on track for 2H 2027",
+   "status": "Cited"
+  },
+  {
+   "name": "share_price",
+   "value": 7.07,
+   "note": "User input; no live market data",
+   "units": "USD/share",
+   "time_basis": "calendar 2026-12-18 close",
+   "population": "Common",
+   "source_doc": "User-supplied",
+   "locator": "",
+   "quote": "",
+   "status": "My range"
+  },
+  {
+   "name": "shares_common",
+   "value": 104074302,
+   "units": "shares",
+   "time_basis": "calendar 2026-11-04",
+   "population": "Common outstanding",
+   "source_doc": "10-Q Q3 2026 (0001193125-26-452636)",
+   "locator": "Cover page",
+   "quote": "As of November 4, 2026, the Registrant had 104,074,302 shares of common stock",
+   "status": "Cited"
+  },
+  {
+   "name": "shares_base_incl_prefunded",
+   "value": 111445737,
+   "note": "User decision (log #4)",
+   "units": "shares",
+   "time_basis": "calendar",
+   "population": "Common + pre-funded warrants",
+   "source_doc": "Code from cited figures",
+   "locator": "",
+   "quote": "",
+   "status": "Cited"
+  },
+  {
+   "name": "cash_and_securities",
+   "value": 297.2,
+   "units": "USD m",
+   "time_basis": "calendar 2026-09-30",
+   "population": "Company",
+   "source_doc": "10-Q Q3 2026 (0001193125-26-452636)",
+   "locator": "MD&A Overview",
+   "quote": "cash and cash equivalents and marketable securities of $297.2 million",
+   "status": "Cited"
+  },
+  {
+   "name": "total_liabilities",
+   "value": 34.19,
+   "units": "USD m",
+   "time_basis": "calendar 2026-09-30",
+   "population": "Company",
+   "source_doc": "10-Q Q3 2026 (0001193125-26-452636)",
+   "locator": "Balance sheet",
+   "quote": "Total Liabilities | 34,190 (thousands)",
+   "status": "Cited"
+  },
+  {
+   "name": "debt",
+   "value": 0,
+   "units": "USD m",
+   "time_basis": "calendar 2026-09-30",
+   "population": "Company",
+   "source_doc": "10-Q Q3 2026 (0001193125-26-452636)",
+   "locator": "Balance sheet",
+   "quote": "No debt line; liabilities are payables, lease liabilities, accruals",
+   "status": "Cited"
+  },
+  {
+   "name": "operating_cash_burn_2026",
+   "value": {
+    "Q1": 29.893,
+    "Q2": 32.501,
+    "Q3": 26.44
+   },
+   "note": "Q2, Q3 by subtraction in code",
+   "units": "USD m per quarter",
+   "time_basis": "calendar quarters",
+   "population": "Company",
+   "source_doc": "10-Q Q1 (0001193125-26-216808), Q2 (0001193125-26-343429), Q3",
+   "locator": "Cash flow statements",
+   "quote": "(29,893); (62,394) six months; (88,834) nine months",
+   "status": "Cited"
+  },
+  {
+   "name": "runway_guidance",
+   "value": "1H 2029",
+   "units": "period",
+   "time_basis": "calendar",
+   "population": "Company",
+   "source_doc": "10-Q Q3 2026 (0001193125-26-452636)",
+   "locator": "MD&A Overview",
+   "quote": "sufficient to fund our operations into the first half of 2029",
+   "status": "Cited"
+  },
+  {
+   "name": "restructuring",
+   "value": {
+    "low": 2.9,
+    "high": 3.2
+   },
+   "units": "USD m",
+   "time_basis": "calendar",
+   "population": "Company",
+   "source_doc": "8-K 2026-08-11 (0001193125-26-343408)",
+   "locator": "Item 2.05",
+   "quote": "reduce its workforce by approximately 20% ... approximately $2.9 million to $3.2 million",
+   "status": "Cited"
+  }
+ ],
+ "required_for_model": [
+  "n_enrolled",
+  "randomization_ratio",
+  "analysed_comparison",
+  "analysis_population",
+  "enrollment_start",
+  "enrolled_by_2026_05_04",
+  "last_patient_in",
+  "accrual_shape",
+  "primary_timepoint",
+  "primary_analysis_trigger",
+  "followup_rule",
+  "alpha",
+  "dropout_rate_annual",
+  "sham_progression_hazard",
+  "treatment_effect",
+  "assessment_visit_schedule"
+ ],
+ "do_not_use_if_missing": [
+  "sham_progression_hazard",
+  "treatment_effect",
+  "assessment_visit_schedule",
+  "last_patient_in",
+  "alpha",
+  "dropout_rate_annual"
+ ],
+ "interim_analyses": [],
+ "interim_analyses_note": "None disclosed; fixed design per 10-K (primary comparison when last patient completes 15 months); user accepted as base case",
+ "capital_structure": [
+  {
+   "instrument": "Common stock",
+   "shares": 104074302,
+   "source": "10-Q Q3 2026 (0001193125-26-452636)",
+   "locator": "Cover page",
+   "status": "Cited"
+  },
+  {
+   "instrument": "Pre-funded warrants 2025",
+   "shares": 3571435,
+   "exercise_price": 1e-05,
+   "treatment": "counted as outstanding",
+   "blocker": "9.99%, adjustable to max 19.99% on 61 days notice",
+   "price_reset": "none",
+   "source": "Form of pre-funded warrant, 0001193125-25-121677 Ex 4.3; 10-Q Q3 2026 (0001193125-26-452636) Note 10",
+   "locator": "Section 11; Note 10",
+   "status": "Cited"
+  },
+  {
+   "instrument": "Pre-funded warrants 2026",
+   "shares": 3800000,
+   "exercise_price": 1e-05,
+   "treatment": "counted as outstanding",
+   "blocker": "[4.99%][9.99%] per holder (bracketed in form), adjustable to max 19.99%",
+   "price_reset": "none",
+   "source": "8-K 2026-05-05 Ex 4.1 (0001193125-26-206804); 10-Q Q3 2026 (0001193125-26-452636) Note 10",
+   "locator": "Section 11",
+   "status": "Cited; per-holder blocker Unknown"
+  },
+  {
+   "instrument": "Common warrants 2025",
+   "shares": 3795186,
+   "exercise_price": 4.9,
+   "expiry": "2030-05-16",
+   "blocker": "9.99%, adjustable to max 19.99%",
+   "price_reset": "none found; Section 9 adjusts only for splits, pro rata distributions, purchase rights, fundamental transactions (proportional)",
+   "fundamental_transaction": "holder may take Black-Scholes value; volatility greater of 100% and 100-day; consideration in kind if not board-approved",
+   "source": "Form of common warrant, 0001193125-25-121677 Ex 4.4; 10-Q Q3 2026 (0001193125-26-452636) Note 10",
+   "locator": "Sections 2, 9, 11; Note 10",
+   "quote": "Each common stock warrant has an initial exercise price per share of $4.90",
+   "status": "Cited (expiry computed from 5th anniversary of 2025-05-16)"
+  },
+  {
+   "instrument": "Stock options",
+   "shares": 11361998,
+   "weighted_avg_exercise_price": 7.47,
+   "exercisable": 5065415,
+   "exercisable_waep": 7.88,
+   "as_of": "2026-09-30",
+   "source": "10-Q Q3 2026 (0001193125-26-452636)",
+   "locator": "Note 9 option table",
+   "status": "Cited",
+   "note": "Strike distribution not disclosed; TSM on WAEP is an approximation to flag"
+  },
+  {
+   "instrument": "Options granted 2026-12-15",
+   "shares": 60000,
+   "exercise_price": "Not found",
+   "source": "8-K 2026-12-16 (0001193125-26-498458)",
+   "locator": "Item 5.02",
+   "status": "Cited; strike Unknown"
+  },
+  {
+   "instrument": "RSUs",
+   "shares": 4503931,
+   "as_of": "2026-09-30",
+   "source": "10-Q Q3 2026 (0001193125-26-452636)",
+   "locator": "Note 13",
+   "status": "Cited"
+  },
+  {
+   "instrument": "RSUs granted 2026-12-15",
+   "shares": 30000,
+   "source": "8-K 2026-12-16",
+   "locator": "Item 5.02",
+   "status": "Cited"
+  },
+  {
+   "instrument": "ATM (Jefferies 2026 Sales Agreement)",
+   "capacity_usd_m": 200.0,
+   "commission": 0.03,
+   "used_to_2026_09_30": 0,
+   "source": "10-Q Q3 2026 (0001193125-26-452636); S-3 2026-08-11 Ex 1.2 (0001193125-26-344699)",
+   "locator": "Note 1; Selling Commission definition",
+   "status": "Cited"
+  },
+  {
+   "instrument": "Shelf S-3",
+   "capacity_usd_m": 500.0,
+   "includes_atm": true,
+   "filed": "2026-08-11",
+   "source": "S-3 0001193125-26-344699",
+   "locator": "Cover",
+   "status": "Cited"
+  },
+  {
+   "instrument": "Convertible debt",
+   "value": null,
+   "source": "10-Q Q3 2026 (0001193125-26-452636)",
+   "locator": "Balance sheet",
+   "status": "Cited: none"
+  },
+  {
+   "instrument": "Exchange share cap / shareholder approval requirement",
+   "value": null,
+   "source": "Not found in warrant forms",
+   "status": "Unknown: none found"
+  }
+ ],
+ "licences": [
+  {
+   "licensor": "NIH",
+   "royalty": "low single-digit",
+   "milestones_usd_m": {
+    "dev_reg": 0.7,
+    "sales": 0.6
+   },
+   "source": "10-Q Q3 2026 (0001193125-26-452636)",
+   "locator": "Note 12",
+   "status": "Cited"
+  },
+  {
+   "licensor": "Rakuten (LI-COR)",
+   "royalty": "low single-digit",
+   "milestones_usd_m": 0.2,
+   "source": "10-Q Q3 2026 (0001193125-26-452636)",
+   "locator": "Note 12",
+   "status": "Cited"
+  },
+  {
+   "licensor": "Clearside Royalty LLC",
+   "royalty": "low to mid single-digit; on sublicense greater of 20% of receipts or low single-digit",
+   "milestones_usd_m": 21.0,
+   "amendment_payments_usd_m": {
+    "initial_paid": 1.0,
+    "manufacturing_achievement_payment": 1.5
+   },
+   "last_patent": "2034-08",
+   "source": "10-Q Q3 2026 (0001193125-26-452636); 10-Q Q1 2026 Ex 10.1 Section 7",
+   "locator": "Note 12; Second Amendment s.7",
+   "quote": "a one-time payment of One Million Five Hundred Thousand Dollars ($1,500,000) to Clearside (the 'Manufacturing Achievement Payment')",
+   "status": "Cited"
+  },
+  {
+   "licensor": "Inserm-Transfert",
+   "royalty_own_sales": "Unknown",
+   "royalty_on_sublicense": "low- to mid-single-digit, anti-stacking",
+   "phase3_milestone": "Unknown amount; triggered by achieving primary endpoint",
+   "source": "10-Q Q3 2026 (0001193125-26-452636)",
+   "locator": "Note 12",
+   "status": "Unknown (amounts)"
+  }
+ ],
+ "patents": [
+  {
+   "family": "NIH licensed",
+   "expiry": "2028-05-01"
+  },
+  {
+   "family": "Inserm co-owned",
+   "expiry": "2029-07-24"
+  },
+  {
+   "family": "Owned codon-optimised",
+   "expiry": "2033-02-07"
+  },
+  {
+   "family": "DHHS/NIH co-owned VLP-dye",
+   "expiry": "2034-09-18"
+  },
+  {
+   "family": "Owned formulation (pending US)",
+   "expiry": "2040-03-25"
+  }
+ ],
+ "discrepancy_log": [
+  {
+   "id": 1,
+   "item": "Sample size",
+   "a": "approximately 100 (10-K Item 1)",
+   "b": "108; exceeded enrollment target (CT.gov; Q2 release)",
+   "use": "108",
+   "status": "Open: registry History of Changes not obtained"
+  },
+  {
+   "id": 2,
+   "item": "Primary timepoint",
+   "a": "65 weeks (CT.gov)",
+   "b": "15 months (10-K; deck)",
+   "use": "65 weeks",
+   "status": "Resolved"
+  },
+  {
+   "id": 3,
+   "item": "Alpha",
+   "a": "P < 0.005 (deck)",
+   "b": "P < 0.05 (same slide)",
+   "use": "range 0.005/0.025/0.05",
+   "status": "Resolved as user range"
+  },
+  {
+   "id": 4,
+   "item": "Share basis",
+   "a": "104,074,302",
+   "b": "111,445,737 incl. pre-funded",
+   "use": "111,445,737",
+   "status": "Resolved"
+  },
+  {
+   "id": 5,
+   "item": "Warrant count",
+   "a": "11,166,621 (Note 13)",
+   "b": "3,795,186 common + 7,371,435 pre-funded (Note 10)",
+   "use": "count each once",
+   "status": "Resolved"
+  },
+  {
+   "id": 6,
+   "item": "Phase 2 vs Phase 3 dose",
+   "a": "720 µg median (deck)",
+   "b": "80 µg arm (deck)",
+   "use": "none",
+   "status": "Likely resolved (Stage 6): deck cohort 6 is 80 ug x 9 doses = 720 ug total; deck says Phase 3 uses same dose and regimen. Confirm against protocol."
+  },
+  {
+   "id": 7,
+   "item": "Clearside $1.5m trigger",
+   "a": "specified regulatory achievement (10-Q)",
+   "b": "Manufacturing Achievement Payment (Q1 10-Q Ex 10.1 s.7)",
+   "use": "Exhibit wording",
+   "status": "Resolved"
+  },
+  {
+   "id": 8,
+   "item": "LPI vs registry",
+   "a": "fully enrolled by 2026-08-11 (Q2 release)",
+   "b": "2027-11-15 minus 65 weeks = 2026-08-17 (CT.gov, code)",
+   "use": "user LPI range 2026-06-15/2026-07-15/2026-08-11",
+   "status": "Resolved as user range"
+  },
+  {
+   "id": 9,
+   "item": "Interim analyses",
+   "a": "compare when last patient completes 15 months (10-K)",
+   "b": "may conduct a pivotal trial based on an adaptive design (Q1/Q2 10-Q risk factor)",
+   "use": "fixed design, no interim",
+   "status": "Resolved: treated as boilerplate"
+  },
+  {
+   "id": 10,
+   "item": "Early CM pool size",
+   "a": "~8,000 US+EU (10-K FY2025 Item 1; deck incidence slide 'Local - early (~8,000)')",
+   "b": "~11,000/yr early CM (8-K 2026-11-09 Ex 99.2 deck, two slides)",
+   "use": "both shown in Stage 6 commercial bar",
+   "status": "Open"
+  },
+  {
+   "id": 11,
+   "item": "Growth requirement at entry",
+   "a": "CT.gov inclusion: clinical diagnosis of IL/small CM; no growth criterion",
+   "b": "Deck: 'Enriching for early documented growth; phase 3 randomization stratified by growth rate'",
+   "use": "bears on sham hazard weights",
+   "status": "Open"
+  },
+  {
+   "id": 12,
+   "item": "Deck power claim",
+   "a": "P<0.005 93% power (delta 20)",
+   "b": "P<0.05 94% power (delta 30); neither reproduces at 43/arm (Stage 6 table C)",
+   "use": "not used",
+   "status": "Open"
+  }
+ ],
+ "open_items": [
+  "CT.gov History of Changes",
+  "Inserm amounts",
+  "alpha sidedness",
+  "deck power claim definition (delta, baseline, n)",
+  "early CM pool 8,000 vs 11,000",
+  "epidemiology, pricing, M&A comps",
+  "natural-history papers for sham arm",
+  "protocol/SAP",
+  "visit schedule"
+ ],
+ "currently_blocking": [
+  "sham_progression_hazard",
+  "treatment_effect",
+  "assessment_visit_schedule"
+ ]
+}

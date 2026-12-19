@@ -1,0 +1,5 @@
+[PASS] base stack reproduces Stage 4 rule (b) 37%: 0.366
+[PASS] hostile stacks only lower PoS: ok
+[PASS] implied equity at base reproduces Stage 5 ~$2,592m: 2592
+[PASS] no delta-20 reading reaches 93% at P<0.005 with 43/arm: max 27%
+ALL CHECKS PASS

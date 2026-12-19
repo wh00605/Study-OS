@@ -1,0 +1,483 @@
+{
+ "pos_stacks": [
+  {
+   "scenario": "Base (Stage 4)",
+   "b_to_cutoff": {
+    "pos": 0.36589798641861715,
+    "implied_equity_m": 2591.7425867848633,
+    "need_ps_at_readout": 20.11069248420653
+   },
+   "a_trunc65": {
+    "pos": 0.2603390934755234,
+    "implied_equity_m": 3616.685748434724,
+    "need_ps_at_readout": 27.92294671153903
+   }
+  },
+  {
+   "scenario": "Design alpha is 0.005 (deck 'Phase 3 trial design P<0.005')",
+   "b_to_cutoff": {
+    "pos": 0.22023266914716927,
+    "implied_equity_m": 4263.67516549416,
+    "need_ps_at_readout": 32.85438681239782
+   },
+   "a_trunc65": {
+    "pos": 0.1330645307734583,
+    "implied_equity_m": 7014.849332604297,
+    "need_ps_at_readout": 53.82420525827095
+   }
+  },
+  {
+   "scenario": "Slow natural history (low sham weights)",
+   "b_to_cutoff": {
+    "pos": 0.32056587052597646,
+    "implied_equity_m": 2949.2071962449445,
+    "need_ps_at_readout": 22.83533567503827
+   },
+   "a_trunc65": {
+    "pos": 0.2164243334097656,
+    "implied_equity_m": 4337.576411424776,
+    "need_ps_at_readout": 33.417672019352324
+   }
+  },
+  {
+   "scenario": "Weaker drug (low HR weights)",
+   "b_to_cutoff": {
+    "pos": 0.2865525458733021,
+    "implied_equity_m": 3291.6845770590135,
+    "need_ps_at_readout": 25.445744199274888
+   },
+   "a_trunc65": {
+    "pos": 0.20183324698236463,
+    "implied_equity_m": 4646.529966920147,
+    "need_ps_at_readout": 35.772557451323756
+   }
+  },
+  {
+   "scenario": "Alpha 0.005 + slow natural history",
+   "b_to_cutoff": {
+    "pos": 0.18178137775873696,
+    "implied_equity_m": 5152.02527508411,
+    "need_ps_at_readout": 39.625510479220296
+   },
+   "a_trunc65": {
+    "pos": 0.10254088184476563,
+    "implied_equity_m": 9083.949224700184,
+    "need_ps_at_readout": 69.59516211092296
+   }
+  },
+  {
+   "scenario": "Alpha 0.005 + slow natural history + weaker drug",
+   "b_to_cutoff": {
+    "pos": 0.1294433768776823,
+    "implied_equity_m": 7209.299895392969,
+    "need_ps_at_readout": 55.306333524493816
+   },
+   "a_trunc65": {
+    "pos": 0.0727186722000651,
+    "implied_equity_m": 12783.09284844344,
+    "need_ps_at_readout": 97.7905308819905
+   }
+  },
+  {
+   "scenario": "Full Stage 4 low case",
+   "b_to_cutoff": {
+    "pos": 0.079495641435,
+    "implied_equity_m": 11698.78994933406,
+    "need_ps_at_readout": 89.52582877534725
+   },
+   "a_trunc65": {
+    "pos": 0.055213622268187504,
+    "implied_equity_m": 16815.603626907498,
+    "need_ps_at_readout": 128.52686881229315
+   }
+  }
+ ],
+ "fragility": [
+  {
+   "events": 20,
+   "hr_star_0.005": 0.28497789468487283,
+   "max_belsar_events_0.005": 3,
+   "hr_star_0.025": 0.36700281055252587,
+   "max_belsar_events_0.025": 4,
+   "hr_star_0.05": 0.41622781326372676,
+   "max_belsar_events_0.05": 5
+  },
+  {
+   "events": 24,
+   "hr_star_0.005": 0.3179164275460168,
+   "max_belsar_events_0.005": 4,
+   "hr_star_0.025": 0.4004970686262574,
+   "max_belsar_events_0.025": 6,
+   "hr_star_0.05": 0.4492606955385334,
+   "max_belsar_events_0.05": 6
+  },
+  {
+   "events": 30,
+   "hr_star_0.005": 0.3588022744632784,
+   "max_belsar_events_0.005": 6,
+   "hr_star_0.025": 0.4411172542415602,
+   "max_belsar_events_0.025": 8,
+   "hr_star_0.05": 0.4888607193972105,
+   "max_belsar_events_0.05": 9
+  },
+  {
+   "events": 34,
+   "hr_star_0.005": 0.38182051399849076,
+   "max_belsar_events_0.005": 8,
+   "hr_star_0.025": 0.4635714312887188,
+   "max_belsar_events_0.025": 10,
+   "hr_star_0.05": 0.5105523497723696,
+   "max_belsar_events_0.05": 10
+  },
+  {
+   "events": 40,
+   "hr_star_0.005": 0.4116169818653026,
+   "max_belsar_events_0.005": 10,
+   "hr_star_0.025": 0.49223758766336106,
+   "max_belsar_events_0.025": 12,
+   "hr_star_0.05": 0.5380547101270896,
+   "max_belsar_events_0.05": 13
+  },
+  {
+   "events": 48,
+   "hr_star_0.005": 0.4447153560125615,
+   "max_belsar_events_0.005": 13,
+   "hr_star_0.025": 0.5235947697196727,
+   "max_belsar_events_0.025": 15,
+   "hr_star_0.05": 0.5679096913306426,
+   "max_belsar_events_0.05": 16
+  }
+ ],
+ "deck_power_check": [
+  {
+   "sham_control": 0.2,
+   "belsar_control": 0.4,
+   "delta_pts": 20,
+   "hr": 0.5693234419266069,
+   "events": 60.2,
+   "logrank_power_0.005": 0.26706177853204505,
+   "binary_power_0.005": 0.23166041017861366,
+   "n_per_arm_for_93pct_0.005": 165.1592659222265,
+   "logrank_power_0.05": 0.5891449694869053,
+   "binary_power_0.05": 0.5452543260620447,
+   "n_per_arm_for_93pct_0.05": 106.28860437269914
+  },
+  {
+   "sham_control": 0.4,
+   "belsar_control": 0.6,
+   "delta_pts": 20,
+   "hr": 0.5574929506502402,
+   "events": 43.0,
+   "logrank_power_0.005": 0.1863947622170053,
+   "binary_power_0.005": 0.1803415247582919,
+   "n_per_arm_for_93pct_0.005": 214.9021587696797,
+   "logrank_power_0.05": 0.4823762581416463,
+   "binary_power_0.05": 0.47329302655872246,
+   "n_per_arm_for_93pct_0.05": 138.30075112507217
+  },
+  {
+   "sham_control": 0.5,
+   "belsar_control": 0.7,
+   "delta_pts": 20,
+   "hr": 0.5145731728297583,
+   "events": 34.400000000000006,
+   "logrank_power_0.005": 0.19528637457871384,
+   "binary_power_0.005": 0.19123599280163128,
+   "n_per_arm_for_93pct_0.005": 207.75356233344124,
+   "logrank_power_0.05": 0.4954085313383617,
+   "binary_power_0.05": 0.4895166614651776,
+   "n_per_arm_for_93pct_0.05": 133.7002563590732
+  },
+  {
+   "sham_control": 0.6,
+   "belsar_control": 0.8,
+   "delta_pts": 20,
+   "hr": 0.4368292053736752,
+   "events": 25.799999999999997,
+   "logrank_power_0.005": 0.2408304804084896,
+   "binary_power_0.005": 0.23166041017861366,
+   "n_per_arm_for_93pct_0.005": 178.272878648629,
+   "logrank_power_0.05": 0.5570271332123921,
+   "binary_power_0.05": 0.5452543260620447,
+   "n_per_arm_for_93pct_0.05": 114.72789833050676
+  },
+  {
+   "sham_control": 0.2,
+   "belsar_control": 0.5,
+   "delta_pts": 30,
+   "hr": 0.43067655807339306,
+   "events": 55.9,
+   "logrank_power_0.005": 0.6338678647485299,
+   "binary_power_0.005": 0.6045976301556706,
+   "n_per_arm_for_93pct_0.005": 79.5321436927869,
+   "logrank_power_0.05": 0.8828165402056485,
+   "binary_power_0.05": 0.8670030465052195,
+   "n_per_arm_for_93pct_0.05": 51.18308384741777
+  },
+  {
+   "sham_control": 0.5,
+   "belsar_control": 0.8,
+   "delta_pts": 30,
+   "hr": 0.3219280948873623,
+   "events": 30.099999999999998,
+   "logrank_power_0.005": 0.6187323407845248,
+   "binary_power_0.005": 0.6045976301556706,
+   "n_per_arm_for_93pct_0.005": 81.58971376670095,
+   "logrank_power_0.05": 0.874767966320023,
+   "binary_power_0.05": 0.8670030465052195,
+   "n_per_arm_for_93pct_0.05": 52.50723753830629
+  },
+  {
+   "sham_control": 0.2,
+   "belsar_control": 0.8,
+   "delta_pts": 60,
+   "hr": 0.1386468838532139,
+   "events": 43.0,
+   "logrank_power_0.005": 0.9998792652740819,
+   "binary_power_0.005": 0.9999832435642743,
+   "n_per_arm_for_93pct_0.005": 18.794192191159155,
+   "logrank_power_0.05": 0.9999968817904826,
+   "binary_power_0.05": 0.9999997062018374,
+   "n_per_arm_for_93pct_0.05": 12.09504321272087
+  }
+ ],
+ "commercial_bar": [
+  {
+   "scenario": "Base (Stage 4)",
+   "implied_equity_m": 2591.7425867848633,
+   "asset_value_m": 2435.2825584937386,
+   "multiple": 3,
+   "peak_sales_m": 811.7608528312462,
+   "net_price_k": 100,
+   "patients_per_yr": 8117.608528312463,
+   "share_of_8000": 1.0147010660390579,
+   "share_of_11000": 0.7379644116647693
+  },
+  {
+   "scenario": "Base (Stage 4)",
+   "implied_equity_m": 2591.7425867848633,
+   "asset_value_m": 2435.2825584937386,
+   "multiple": 3,
+   "peak_sales_m": 811.7608528312462,
+   "net_price_k": 150,
+   "patients_per_yr": 5411.739018874975,
+   "share_of_8000": 0.6764673773593719,
+   "share_of_11000": 0.49197627444317954
+  },
+  {
+   "scenario": "Base (Stage 4)",
+   "implied_equity_m": 2591.7425867848633,
+   "asset_value_m": 2435.2825584937386,
+   "multiple": 3,
+   "peak_sales_m": 811.7608528312462,
+   "net_price_k": 250,
+   "patients_per_yr": 3247.043411324985,
+   "share_of_8000": 0.4058804264156231,
+   "share_of_11000": 0.29518576466590773
+  },
+  {
+   "scenario": "Base (Stage 4)",
+   "implied_equity_m": 2591.7425867848633,
+   "asset_value_m": 2435.2825584937386,
+   "multiple": 4,
+   "peak_sales_m": 608.8206396234347,
+   "net_price_k": 100,
+   "patients_per_yr": 6088.206396234346,
+   "share_of_8000": 0.7610257995292933,
+   "share_of_11000": 0.5534733087485769
+  },
+  {
+   "scenario": "Base (Stage 4)",
+   "implied_equity_m": 2591.7425867848633,
+   "asset_value_m": 2435.2825584937386,
+   "multiple": 4,
+   "peak_sales_m": 608.8206396234347,
+   "net_price_k": 150,
+   "patients_per_yr": 4058.804264156231,
+   "share_of_8000": 0.5073505330195289,
+   "share_of_11000": 0.36898220583238467
+  },
+  {
+   "scenario": "Base (Stage 4)",
+   "implied_equity_m": 2591.7425867848633,
+   "asset_value_m": 2435.2825584937386,
+   "multiple": 4,
+   "peak_sales_m": 608.8206396234347,
+   "net_price_k": 250,
+   "patients_per_yr": 2435.2825584937386,
+   "share_of_8000": 0.30441031981171734,
+   "share_of_11000": 0.22138932349943077
+  },
+  {
+   "scenario": "Base (Stage 4)",
+   "implied_equity_m": 2591.7425867848633,
+   "asset_value_m": 2435.2825584937386,
+   "multiple": 5,
+   "peak_sales_m": 487.0565116987477,
+   "net_price_k": 100,
+   "patients_per_yr": 4870.565116987477,
+   "share_of_8000": 0.6088206396234347,
+   "share_of_11000": 0.44277864699886155
+  },
+  {
+   "scenario": "Base (Stage 4)",
+   "implied_equity_m": 2591.7425867848633,
+   "asset_value_m": 2435.2825584937386,
+   "multiple": 5,
+   "peak_sales_m": 487.0565116987477,
+   "net_price_k": 150,
+   "patients_per_yr": 3247.043411324985,
+   "share_of_8000": 0.4058804264156231,
+   "share_of_11000": 0.29518576466590773
+  },
+  {
+   "scenario": "Base (Stage 4)",
+   "implied_equity_m": 2591.7425867848633,
+   "asset_value_m": 2435.2825584937386,
+   "multiple": 5,
+   "peak_sales_m": 487.0565116987477,
+   "net_price_k": 250,
+   "patients_per_yr": 1948.226046794991,
+   "share_of_8000": 0.24352825584937388,
+   "share_of_11000": 0.17711145879954462
+  },
+  {
+   "scenario": "Design alpha is 0.005 (deck 'Phase 3 trial design P<0.005')",
+   "implied_equity_m": 4263.67516549416,
+   "asset_value_m": 4107.215137203035,
+   "multiple": 3,
+   "peak_sales_m": 1369.0717124010116,
+   "net_price_k": 100,
+   "patients_per_yr": 13690.717124010118,
+   "share_of_8000": 1.7113396405012646,
+   "share_of_11000": 1.2446106476372834
+  },
+  {
+   "scenario": "Design alpha is 0.005 (deck 'Phase 3 trial design P<0.005')",
+   "implied_equity_m": 4263.67516549416,
+   "asset_value_m": 4107.215137203035,
+   "multiple": 3,
+   "peak_sales_m": 1369.0717124010116,
+   "net_price_k": 150,
+   "patients_per_yr": 9127.144749340077,
+   "share_of_8000": 1.1408930936675097,
+   "share_of_11000": 0.8297404317581889
+  },
+  {
+   "scenario": "Design alpha is 0.005 (deck 'Phase 3 trial design P<0.005')",
+   "implied_equity_m": 4263.67516549416,
+   "asset_value_m": 4107.215137203035,
+   "multiple": 3,
+   "peak_sales_m": 1369.0717124010116,
+   "net_price_k": 250,
+   "patients_per_yr": 5476.286849604046,
+   "share_of_8000": 0.6845358562005058,
+   "share_of_11000": 0.4978442590549133
+  },
+  {
+   "scenario": "Design alpha is 0.005 (deck 'Phase 3 trial design P<0.005')",
+   "implied_equity_m": 4263.67516549416,
+   "asset_value_m": 4107.215137203035,
+   "multiple": 4,
+   "peak_sales_m": 1026.8037843007587,
+   "net_price_k": 100,
+   "patients_per_yr": 10268.037843007587,
+   "share_of_8000": 1.2835047303759484,
+   "share_of_11000": 0.9334579857279625
+  },
+  {
+   "scenario": "Design alpha is 0.005 (deck 'Phase 3 trial design P<0.005')",
+   "implied_equity_m": 4263.67516549416,
+   "asset_value_m": 4107.215137203035,
+   "multiple": 4,
+   "peak_sales_m": 1026.8037843007587,
+   "net_price_k": 150,
+   "patients_per_yr": 6845.358562005058,
+   "share_of_8000": 0.8556698202506322,
+   "share_of_11000": 0.6223053238186417
+  },
+  {
+   "scenario": "Design alpha is 0.005 (deck 'Phase 3 trial design P<0.005')",
+   "implied_equity_m": 4263.67516549416,
+   "asset_value_m": 4107.215137203035,
+   "multiple": 4,
+   "peak_sales_m": 1026.8037843007587,
+   "net_price_k": 250,
+   "patients_per_yr": 4107.215137203035,
+   "share_of_8000": 0.5134018921503793,
+   "share_of_11000": 0.373383194291185
+  },
+  {
+   "scenario": "Design alpha is 0.005 (deck 'Phase 3 trial design P<0.005')",
+   "implied_equity_m": 4263.67516549416,
+   "asset_value_m": 4107.215137203035,
+   "multiple": 5,
+   "peak_sales_m": 821.443027440607,
+   "net_price_k": 100,
+   "patients_per_yr": 8214.43027440607,
+   "share_of_8000": 1.0268037843007587,
+   "share_of_11000": 0.74676638858237
+  },
+  {
+   "scenario": "Design alpha is 0.005 (deck 'Phase 3 trial design P<0.005')",
+   "implied_equity_m": 4263.67516549416,
+   "asset_value_m": 4107.215137203035,
+   "multiple": 5,
+   "peak_sales_m": 821.443027440607,
+   "net_price_k": 150,
+   "patients_per_yr": 5476.286849604046,
+   "share_of_8000": 0.6845358562005058,
+   "share_of_11000": 0.4978442590549133
+  },
+  {
+   "scenario": "Design alpha is 0.005 (deck 'Phase 3 trial design P<0.005')",
+   "implied_equity_m": 4263.67516549416,
+   "asset_value_m": 4107.215137203035,
+   "multiple": 5,
+   "peak_sales_m": 821.443027440607,
+   "net_price_k": 250,
+   "patients_per_yr": 3285.7721097624276,
+   "share_of_8000": 0.41072151372030347,
+   "share_of_11000": 0.29870655543294794
+  }
+ ],
+ "cash_at_readout_m": 156.4600282911248,
+ "atm": [
+  {
+   "price": 5.0,
+   "gross_m": 100,
+   "new_shares_m": 20.0,
+   "pct_of_base": 0.17945953374600593
+  },
+  {
+   "price": 5.0,
+   "gross_m": 200,
+   "new_shares_m": 40.0,
+   "pct_of_base": 0.35891906749201186
+  },
+  {
+   "price": 7.07,
+   "gross_m": 100,
+   "new_shares_m": 14.144271570014144,
+   "pct_of_base": 0.12691621905658126
+  },
+  {
+   "price": 7.07,
+   "gross_m": 200,
+   "new_shares_m": 28.28854314002829,
+   "pct_of_base": 0.25383243811316253
+  },
+  {
+   "price": 9.0,
+   "gross_m": 100,
+   "new_shares_m": 11.111111111111112,
+   "pct_of_base": 0.0996997409700033
+  },
+  {
+   "price": 9.0,
+   "gross_m": 200,
+   "new_shares_m": 22.222222222222225,
+   "pct_of_base": 0.1993994819400066
+  }
+ ]
+}

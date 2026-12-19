@@ -1,0 +1,16 @@
+[PASS] no strike instruments ITM below $4.90: equity at $4.00/basic share
+[PASS] all instruments ITM at high value: ['Common warrants 2025', 'Stock options (WAEP)', 'Options granted 2026-12-15']
+[PASS] raise at fair price, no fee, leaves value per share unchanged: 8.414034 vs 8.414034
+[PASS] discounted raise lowers value per share: 8.0914 < 8.4140
+[PASS] success value per share rises with equity value: [ 3.82  5.94  7.98 11.79 15.6  23.22]
+[INFO] runway at burn 32.5/qtr (low_cash): cash lasts to 2029-01-11
+[INFO] runway at burn 29.6/qtr (base): cash lasts to 2029-04-03
+[INFO] runway at burn 26.4/qtr (high_cash): cash lasts to 2029-07-22
+[PASS] runway at base burn consistent with 'into 1H 2029' guidance: 2029-04-03
+[FLAG] readout 2028-01-05 (LPI base, lag high) falls after 2H 2027 guidance
+[FLAG] readout 2028-01-04 (LPI high, lag base) falls after 2H 2027 guidance
+[FLAG] readout 2028-02-01 (LPI high, lag high) falls after 2H 2027 guidance
+[PASS] failure value per share below current price in all cells: max 1.18
+[PASS] fixed point converged in all success cells: max iterations 85
+[PASS] implied success equity reproduces $7.07: 7.0700
+ALL CHECKS PASS
