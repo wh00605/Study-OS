@@ -1,0 +1,31 @@
+[PASS] Type I error, delta = -4.5, dropout 10%, alpha 0.005: rejection 0.0028 vs one-sided 0.0025 (tol 0.0014)
+[PASS] Type I error, delta = -4.5, dropout 10%, alpha 0.025: rejection 0.0129 vs one-sided 0.0125 (tol 0.0024)
+[PASS] Type I error, delta = -4.5, dropout 10%, alpha 0.05: rejection 0.0255 vs one-sided 0.0250 (tol 0.0032)
+[PASS] Type I error, delta = -4.5, dropout 15%, alpha 0.005: rejection 0.0027 vs one-sided 0.0025 (tol 0.0014)
+[PASS] Type I error, delta = -4.5, dropout 15%, alpha 0.025: rejection 0.0135 vs one-sided 0.0125 (tol 0.0024)
+[PASS] Type I error, delta = -4.5, dropout 15%, alpha 0.05: rejection 0.0258 vs one-sided 0.0250 (tol 0.0032)
+[PASS] Type I error, delta = -4.5, dropout 0%, alpha 0.005: rejection 0.0023 vs one-sided 0.0025 (tol 0.0014)
+[PASS] Type I error, delta = -4.5, dropout 0%, alpha 0.025: rejection 0.0118 vs one-sided 0.0125 (tol 0.0024)
+[PASS] Type I error, delta = -4.5, dropout 0%, alpha 0.05: rejection 0.0242 vs one-sided 0.0250 (tol 0.0032)
+[PASS] Type I error, delta = -4.0, dropout 10%, alpha 0.005: rejection 0.0025 vs one-sided 0.0025 (tol 0.0014)
+[PASS] Type I error, delta = -4.0, dropout 10%, alpha 0.025: rejection 0.0123 vs one-sided 0.0125 (tol 0.0024)
+[PASS] Type I error, delta = -4.0, dropout 10%, alpha 0.05: rejection 0.0251 vs one-sided 0.0250 (tol 0.0032)
+[PASS] Type I error, delta = -4.0, dropout 15%, alpha 0.005: rejection 0.0029 vs one-sided 0.0025 (tol 0.0014)
+[PASS] Type I error, delta = -4.0, dropout 15%, alpha 0.025: rejection 0.0130 vs one-sided 0.0125 (tol 0.0024)
+[PASS] Type I error, delta = -4.0, dropout 15%, alpha 0.05: rejection 0.0267 vs one-sided 0.0250 (tol 0.0032)
+[PASS] Type I error, delta = -4.0, dropout 0%, alpha 0.005: rejection 0.0025 vs one-sided 0.0025 (tol 0.0014)
+[PASS] Type I error, delta = -4.0, dropout 0%, alpha 0.025: rejection 0.0130 vs one-sided 0.0125 (tol 0.0024)
+[PASS] Type I error, delta = -4.0, dropout 0%, alpha 0.05: rejection 0.0254 vs one-sided 0.0250 (tol 0.0032)
+[PASS] Ceiling effect on Type I error is small (< 0.6 pt over nominal): with 0-100 ceiling, rejection 0.0291 vs 0.0250; observed mean diff -4.433 vs true -4.5 (control arm hits the ceiling more often, which narrows the gap slightly in 4D-150's favour)
+[PASS] Monotone: P(win) non-increasing as true difference worsens: 0 violations > 2 pts
+[PASS] Monotone in alpha: 0 violations > 2 pts
+[PASS] Monotone in SD (higher = lower power): 0 violations > 2 pts
+[PASS] Monotone in dropout (higher = lower power): 0 violations > 2 pts
+[PASS] Monotone in margin: 0 violations > 2 pts
+[PASS] Simulation (no ceiling) vs analytic power, margin 4.5, dropout 10%: max abs gap 0.021, mean 0.0028 over 90 cells
+[INFO] Grid (with ceiling) vs analytic (no ceiling): max gap 0.040, mean 0.0058; the gap is the ceiling effect
+[PASS] Dropout costs sample size only under MCAR: sim 0.518 vs analytic 0.527 (delta -2, SD 13, 15% dropout)
+[PASS] Ceiling/floor does not bias the mean difference > 0.3 letters: max |observed - true| 0.191
+[PASS] Seeded reproducibility: identical draws
+[PASS] Company claim reproduces: SD implied by ~90% at 4.0 gives > 90% at 4.5: implied SD 12.82 letters (true diff 0, 10% dropout, 95% CI, n=480); power at 4.5 = 0.954
+Overall: ALL PASS; 1080 grid rows; nsim 4000; seed 20261219; 25s

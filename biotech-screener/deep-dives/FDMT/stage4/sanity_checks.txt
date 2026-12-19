@@ -1,0 +1,9 @@
+[PASS] Low <= Base <= High at margin 4.5: 0.207 / 0.595 / 0.780
+[PASS] Base PoS falls as alpha tightens at margin 4.5: 0.05: 0.595 / 0.025: 0.540 / 0.005: 0.419
+[PASS] PoS by true difference is monotone at margin 4.5: ok
+[PASS] Low <= Base <= High at margin 4.0: 0.151 / 0.511 / 0.710
+[PASS] Base PoS falls as alpha tightens at margin 4.0: 0.05: 0.511 / 0.025: 0.452 / 0.005: 0.330
+[PASS] PoS by true difference is monotone at margin 4.0: ok
+[PASS] Wider FDA margin gives higher PoS than 4.0: all cases
+[PASS] Point mass at true diff = -margin gives about one-sided alpha (with ceiling): 0.0313
+Overall: ALL PASS

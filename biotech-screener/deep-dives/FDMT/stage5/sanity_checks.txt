@@ -1,0 +1,8 @@
+[PASS] Raise at fair price, no fee, leaves value per share unchanged: 13.4187 vs 13.4187
+[PASS] Discounted raise lowers value per share: 12.8624 < 13.4187
+[PASS] Success value per share rises with equity value: 6.11, 9.47, 12.82, 18.68, 24.46, 30.24, 36.02, 47.58, 59.14
+[PASS] Options out of the money at today's price ($9.96 < $12.15 lowest strike): no TSM shares today
+[PASS] Basic market cap incl. pre-funded = 72.38m x $9.96: $720.9m
+[PASS] Implied success value reproduces price: E = $1351m
+[PASS] Higher PoS needs lower implied success value: ok
+Overall: ALL PASS

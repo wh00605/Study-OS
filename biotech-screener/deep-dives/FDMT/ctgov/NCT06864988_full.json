@@ -1,0 +1,1308 @@
+{
+ "retrieved_at": "2026-12-19T22:50:51+00:00",
+ "api_version": "2.0.5",
+ "api_data_timestamp": "2026-12-18T10:00:05",
+ "study": {
+  "protocolSection": {
+   "identificationModule": {
+    "nctId": "NCT06864988",
+    "orgStudyIdInfo": {
+     "id": "4D-150-C003"
+    },
+    "organization": {
+     "fullName": "4D Molecular Therapeutics",
+     "class": "INDUSTRY"
+    },
+    "briefTitle": "4D-150 in Patients With Macular Neovascularization Secondary to Age-Related Macular Degeneration",
+    "officialTitle": "A Phase 3, Randomized, Double-Masked, Active-Controlled Trial of a Single Intravitreal Injection of 4D-150 in Adults With Macular Neovascularization Secondary to Age-Related Macular Degeneration"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-10",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2025-03-03",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2027-06",
+     "type": "ESTIMATED"
+    },
+    "completionDateStruct": {
+     "date": "2028-06",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2025-03-04",
+    "studyFirstSubmitQcDate": "2025-03-04",
+    "studyFirstPostDateStruct": {
+     "date": "2025-03-07",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-10-22",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-10-26",
+     "type": "ACTUAL"
+    }
+   },
+   "sponsorCollaboratorsModule": {
+    "responsibleParty": {
+     "type": "SPONSOR"
+    },
+    "leadSponsor": {
+     "name": "4D Molecular Therapeutics",
+     "class": "INDUSTRY"
+    }
+   },
+   "oversightModule": {
+    "oversightHasDmc": true,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false
+   },
+   "descriptionModule": {
+    "briefSummary": "A Phase 3, Randomized, Double-Masked, Active-Controlled Trial in Adults with Macular Neovascularization Secondary to Age-Related Macular Degeneration"
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Macular Neovascularization Secondary to Age-Related Macular Degeneration"
+    ],
+    "keywords": [
+     "Age-related macular degeneration",
+     "AMD",
+     "Exudative AMD",
+     "Neovascular AMD",
+     "Exudative age-related macular degeneration",
+     "Neovascular age-related macular degeneration",
+     "Wet age-related macular degeneration",
+     "Wet macular degeneration",
+     "Wet AMD",
+     "wAMD",
+     "Retinal gene therapy",
+     "Intravitreal gene therapy",
+     "Genetic Medicine",
+     "Ocular Gene Therapy",
+     "nAMD"
+    ]
+   },
+   "designModule": {
+    "studyType": "INTERVENTIONAL",
+    "phases": [
+     "PHASE3"
+    ],
+    "designInfo": {
+     "allocation": "RANDOMIZED",
+     "interventionModel": "PARALLEL",
+     "primaryPurpose": "TREATMENT",
+     "maskingInfo": {
+      "masking": "QUADRUPLE",
+      "whoMasked": [
+       "PARTICIPANT",
+       "CARE_PROVIDER",
+       "INVESTIGATOR",
+       "OUTCOMES_ASSESSOR"
+      ]
+     }
+    },
+    "enrollmentInfo": {
+     "count": 480,
+     "type": "ESTIMATED"
+    }
+   },
+   "armsInterventionsModule": {
+    "armGroups": [
+     {
+      "label": "4D-150 IVT (3E10 vg/eye)",
+      "type": "EXPERIMENTAL",
+      "interventionNames": [
+       "Biological: 4D-150 IVT (3E10 vg/eye)"
+      ]
+     },
+     {
+      "label": "Aflibercept (AFLB) 2 mg IVT",
+      "type": "ACTIVE_COMPARATOR",
+      "interventionNames": [
+       "Biological: EYLEA\u00ae (aflibercept) Injection 2 mg (0.05mL)"
+      ]
+     }
+    ],
+    "interventions": [
+     {
+      "type": "BIOLOGICAL",
+      "name": "4D-150 IVT (3E10 vg/eye)",
+      "description": "If randomized to the 4D-150 treatment arm, 4D-150 will be administered at the assigned dose level as a single dose IVT injection on Day 1",
+      "armGroupLabels": [
+       "4D-150 IVT (3E10 vg/eye)"
+      ]
+     },
+     {
+      "type": "BIOLOGICAL",
+      "name": "EYLEA\u00ae (aflibercept) Injection 2 mg (0.05mL)",
+      "description": "Eylea (aflibercept) will be administered at applicable visits",
+      "armGroupLabels": [
+       "Aflibercept (AFLB) 2 mg IVT"
+      ]
+     }
+    ]
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Mean change from baseline in BCVA ETDRS letter score at Week 52",
+      "timeFrame": "52 Weeks"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Mean annualized number of aflibercept injections after Week 4 through Weeks 52 and 104",
+      "timeFrame": "104 Weeks"
+     },
+     {
+      "measure": "Incidence and timing of aflibercept injections after Week 4 through Weeks 52 and 104",
+      "timeFrame": "104 Weeks"
+     },
+     {
+      "measure": "Proportion of subjects not requiring aflibercept injections after Week 4 through Weeks 52 and 104 in the 4D-150 arm",
+      "timeFrame": "104 Weeks"
+     },
+     {
+      "measure": "Mean change from baseline in CST over time through Weeks 52 and 104",
+      "timeFrame": "104 Weeks"
+     },
+     {
+      "measure": "Mean change from baseline in BCVA ETDRS letter score over time through Weeks 52 and 104",
+      "timeFrame": "104 Weeks"
+     }
+    ]
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "Inclusion Criteria:\n\n* \u226550 years of age at time of consent\n* Treatment na\u00efve MNV secondary to nAMD in the study eye\n* Active subfoveal MNV or juxtafoveal/ extrafoveal MNV with a subfoveal component (where activity is defined as evidence of SRF, IRF, subretinal hyperreflective material, or leakage) identified by fluorescein angiography (FA) or spectral domain optical coherence tomography (SD-OCT), in the study eye, at the Screening Visit confirmed by the Reading Center\n* Demonstrated clinical response to aflibercept and functional stability in the study eye as confirmed by the Reading Center\n* BCVA between 25 and 78 ETDRS letters, inclusive (20/320-20/32 Snellen equivalent) in the study eye at the Screening Visit\n* CST less than or equal to 500 microns in the study eye at screening visit, confirmed by the central reading center\n\nExclusion Criteria:\n\nOcular Conditions:\n\n* MNV due to causes other than nAMD in either eye (Fibrosis, atrophy, or subretinal hemorrhage in the foveal central subfield (1 mm diameter))\n* History of retinal detachment in the study eye\n* History of or presence of active inflammation in either eye\n* Glaucoma or intraocular hypertension requiring more than 2 topical medications for control\n\nSystemic Conditions and Considerations:\n\n* Major illness or major surgical procedure in the 28 days prior to the Screening Visit\n* Uncontrolled blood pressure\n* Acute coronary syndrome, myocardial infarction or coronary artery revascularization, cerebrovascular accident, transient ischemic attack within 6 months of the Screening Visit\n* History of autoimmune condition that may predispose to the development of uveitis",
+    "healthyVolunteers": false,
+    "sex": "ALL",
+    "minimumAge": "50 Years",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "contactsLocationsModule": {
+    "overallOfficials": [
+     {
+      "name": "Hersh Patel",
+      "affiliation": "4D Molecular Therapeutics",
+      "role": "STUDY_DIRECTOR"
+     }
+    ],
+    "locations": [
+     {
+      "facility": "Barnet Dulaney Perkins Eye Center",
+      "city": "Phoenix",
+      "state": "Arizona",
+      "zip": "85016",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 33.44838,
+       "lon": -112.07404
+      }
+     },
+     {
+      "facility": "Retinal Research Institute, LLC",
+      "city": "Scottsdale",
+      "state": "Arizona",
+      "zip": "85254",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 33.50921,
+       "lon": -111.89903
+      }
+     },
+     {
+      "facility": "Retina Partners of Northwest Arkansas",
+      "city": "Springdale",
+      "state": "Arkansas",
+      "zip": "72764",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 36.18674,
+       "lon": -94.12881
+      }
+     },
+     {
+      "facility": "California Retina Consultants",
+      "city": "Bakersfield",
+      "state": "California",
+      "zip": "93309",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 35.37329,
+       "lon": -119.01871
+      }
+     },
+     {
+      "facility": "Retina Vitreous Associates Medical Group",
+      "city": "Beverly Hills",
+      "state": "California",
+      "zip": "90211",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 34.07362,
+       "lon": -118.40036
+      }
+     },
+     {
+      "facility": "The Retina Partners",
+      "city": "Encino",
+      "state": "California",
+      "zip": "91436",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 34.15917,
+       "lon": -118.50119
+      }
+     },
+     {
+      "facility": "Retina Associates of Southern California",
+      "city": "Huntington Beach",
+      "state": "California",
+      "zip": "92647",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 33.6603,
+       "lon": -117.99923
+      }
+     },
+     {
+      "facility": "Northern California Retina Vitreous Associates",
+      "city": "Mountain View",
+      "state": "California",
+      "zip": "94040",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 37.38605,
+       "lon": -122.08385
+      }
+     },
+     {
+      "facility": "Retina Consultants of San Diego",
+      "city": "Poway",
+      "state": "California",
+      "zip": "92064",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 32.96282,
+       "lon": -117.03586
+      }
+     },
+     {
+      "facility": "Kaiser Permanente-Riverside Medical Center",
+      "city": "Riverside",
+      "state": "California",
+      "zip": "92505",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 33.95335,
+       "lon": -117.39616
+      }
+     },
+     {
+      "facility": "Retinal Consultants Medical Group Inc",
+      "city": "Sacramento",
+      "state": "California",
+      "zip": "95825",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 38.58157,
+       "lon": -121.4944
+      }
+     },
+     {
+      "facility": "Retinal Consultants Medical Group Inc",
+      "city": "Sacramento",
+      "state": "California",
+      "zip": "95840",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 38.58157,
+       "lon": -121.4944
+      }
+     },
+     {
+      "facility": "Orange County Retina Medical Group",
+      "city": "Santa Ana",
+      "state": "California",
+      "zip": "92705",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 33.74557,
+       "lon": -117.86783
+      }
+     },
+     {
+      "facility": "California Retina Consultants - Santa Barbara",
+      "city": "Santa Barbara",
+      "state": "California",
+      "zip": "93103",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 34.42083,
+       "lon": -119.69819
+      }
+     },
+     {
+      "facility": "Bay Area Retina Associates",
+      "city": "Walnut Creek",
+      "state": "California",
+      "zip": "94598",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 37.90631,
+       "lon": -122.06496
+      }
+     },
+     {
+      "facility": "University of Colorado, Denver",
+      "city": "Aurora",
+      "state": "Colorado",
+      "zip": "80045",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 39.72943,
+       "lon": -104.83192
+      }
+     },
+     {
+      "facility": "Retina Consultants of Southern Colorado",
+      "city": "Colorado Springs",
+      "state": "Colorado",
+      "zip": "80909",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 38.83388,
+       "lon": -104.82136
+      }
+     },
+     {
+      "facility": "RSC Research, LLC",
+      "city": "Denver",
+      "state": "Colorado",
+      "zip": "80210",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 39.73915,
+       "lon": -104.9847
+      }
+     },
+     {
+      "facility": "Connecticut Eye Consultants",
+      "city": "Danbury",
+      "state": "Connecticut",
+      "zip": "06810",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 41.39482,
+       "lon": -73.45401
+      }
+     },
+     {
+      "facility": "Retina Group of Florida",
+      "city": "Fort Lauderdale",
+      "state": "Florida",
+      "zip": "33308",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 26.12231,
+       "lon": -80.14338
+      }
+     },
+     {
+      "facility": "Vitreo Retinal Associates",
+      "city": "Gainesville",
+      "state": "Florida",
+      "zip": "34481",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 29.65163,
+       "lon": -82.32483
+      }
+     },
+     {
+      "facility": "Florida Retina Institute - Jacksonville",
+      "city": "Jacksonville",
+      "state": "Florida",
+      "zip": "32216",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 30.33218,
+       "lon": -81.65565
+      }
+     },
+     {
+      "facility": "Florida Retina Consultants",
+      "city": "Lakeland",
+      "state": "Florida",
+      "zip": "33805",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 28.03947,
+       "lon": -81.9498
+      }
+     },
+     {
+      "facility": "Florida Retina Institute",
+      "city": "Orlando",
+      "state": "Florida",
+      "zip": "32806",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 28.53834,
+       "lon": -81.37924
+      }
+     },
+     {
+      "facility": "Retina Specialty Institute",
+      "city": "Pensacola",
+      "state": "Florida",
+      "zip": "32503",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 30.42131,
+       "lon": -87.21691
+      }
+     },
+     {
+      "facility": "Retina Associates of Sarasota",
+      "city": "Sarasota",
+      "state": "Florida",
+      "zip": "34232",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 27.33643,
+       "lon": -82.53065
+      }
+     },
+     {
+      "facility": "Retina Vitreous Associates of Florida",
+      "city": "St. Petersburg",
+      "state": "Florida",
+      "zip": "33711",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 27.77086,
+       "lon": -82.67927
+      }
+     },
+     {
+      "facility": "East Florida Eye Institute",
+      "city": "Stuart",
+      "state": "Florida",
+      "zip": "34994",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 27.19755,
+       "lon": -80.25283
+      }
+     },
+     {
+      "facility": "Southeast Retina Center",
+      "city": "Augusta",
+      "state": "Georgia",
+      "zip": "30909",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 33.47097,
+       "lon": -81.97484
+      }
+     },
+     {
+      "facility": "Georgia Retina PC",
+      "city": "Marietta",
+      "state": "Georgia",
+      "zip": "30060",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 33.9526,
+       "lon": -84.54993
+      }
+     },
+     {
+      "facility": "Retina Consultants of Hawaii",
+      "city": "\u2018Aiea",
+      "state": "Hawaii",
+      "zip": "96701",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 21.38222,
+       "lon": -157.93361
+      }
+     },
+     {
+      "facility": "University of Chicago",
+      "city": "Chicago",
+      "state": "Illinois",
+      "zip": "60637",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 41.85003,
+       "lon": -87.65005
+      }
+     },
+     {
+      "facility": "Retina Associates - Elmhurst",
+      "city": "Elmhurst",
+      "state": "Illinois",
+      "zip": "60126",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 41.89947,
+       "lon": -87.94034
+      }
+     },
+     {
+      "facility": "University Retina and Macula Associates, PC",
+      "city": "Lemont",
+      "state": "Illinois",
+      "zip": "60439",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 41.67364,
+       "lon": -88.00173
+      }
+     },
+     {
+      "facility": "Illinois Retina Associates",
+      "city": "Oak Park",
+      "state": "Illinois",
+      "zip": "60304",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 41.88503,
+       "lon": -87.7845
+      }
+     },
+     {
+      "facility": "Springfield Clinic",
+      "city": "Springfield",
+      "state": "Illinois",
+      "zip": "62703",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 39.80172,
+       "lon": -89.64371
+      }
+     },
+     {
+      "facility": "Midwest Eye Institute",
+      "city": "Carmel",
+      "state": "Indiana",
+      "zip": "46290",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 39.97837,
+       "lon": -86.11804
+      }
+     },
+     {
+      "facility": "Retina Associates of Kentucky",
+      "city": "Lexington",
+      "state": "Kentucky",
+      "zip": "40509",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 37.98869,
+       "lon": -84.47772
+      }
+     },
+     {
+      "facility": "Maine Eye Center",
+      "city": "Portland",
+      "state": "Maine",
+      "zip": "04101",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 43.65737,
+       "lon": -70.2589
+      }
+     },
+     {
+      "facility": "Retina Group of Washington, Chevy Chase",
+      "city": "Chevy Chase",
+      "state": "Maryland",
+      "zip": "20815",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 39.00287,
+       "lon": -77.07115
+      }
+     },
+     {
+      "facility": "Cumberland Valley Retina Consultants PC",
+      "city": "Hagerstown",
+      "state": "Maryland",
+      "zip": "21740",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 39.64176,
+       "lon": -77.71999
+      }
+     },
+     {
+      "facility": "Mid Atlantic Retina Specialists - Hagerstown",
+      "city": "Hagerstown",
+      "state": "Maryland",
+      "zip": "21740",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 39.64176,
+       "lon": -77.71999
+      }
+     },
+     {
+      "facility": "MD Medical Research",
+      "city": "Waldorf",
+      "state": "Maryland",
+      "zip": "20745",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 38.62456,
+       "lon": -76.93914
+      }
+     },
+     {
+      "facility": "New England Retina Consultants",
+      "city": "Springfield",
+      "state": "Massachusetts",
+      "zip": "01107",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 42.10148,
+       "lon": -72.58981
+      }
+     },
+     {
+      "facility": "Mississippi Retina Associates",
+      "city": "Madison",
+      "state": "Mississippi",
+      "zip": "39110",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 32.46181,
+       "lon": -90.11536
+      }
+     },
+     {
+      "facility": "Deep Blue Retina Clinical Research",
+      "city": "Southaven",
+      "state": "Mississippi",
+      "zip": "38671",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 34.98898,
+       "lon": -90.01259
+      }
+     },
+     {
+      "facility": "The Retina Institute",
+      "city": "St Louis",
+      "state": "Missouri",
+      "zip": "63128",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 38.62727,
+       "lon": -90.19789
+      }
+     },
+     {
+      "facility": "Sierra Eye Associates",
+      "city": "Reno",
+      "state": "Nevada",
+      "zip": "89502",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 39.52963,
+       "lon": -119.8138
+      }
+     },
+     {
+      "facility": "Envision Ocular, LLC",
+      "city": "Bloomfield",
+      "state": "New Jersey",
+      "zip": "07003",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 40.80677,
+       "lon": -74.18542
+      }
+     },
+     {
+      "facility": "NJ Retina",
+      "city": "Edison",
+      "state": "New Jersey",
+      "zip": "08820",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 40.51872,
+       "lon": -74.4121
+      }
+     },
+     {
+      "facility": "NJ Retina",
+      "city": "Teaneck",
+      "state": "New Jersey",
+      "zip": "07666",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 40.8976,
+       "lon": -74.01597
+      }
+     },
+     {
+      "facility": "Eye Associates of New Mexico Vision Research Center",
+      "city": "Albuquerque",
+      "state": "New Mexico",
+      "zip": "87109",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 35.08449,
+       "lon": -106.65114
+      }
+     },
+     {
+      "facility": "Retina-Vitreous Surgeons of Central New York",
+      "city": "Liverpool",
+      "state": "New York",
+      "zip": "13088",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 43.10646,
+       "lon": -76.2177
+      }
+     },
+     {
+      "facility": "Vitreous Retina Macula Consultants of New York",
+      "city": "New York",
+      "state": "New York",
+      "zip": "10022",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 40.71427,
+       "lon": -74.00597
+      }
+     },
+     {
+      "facility": "Retina Associates of Western New York",
+      "city": "Rochester",
+      "state": "New York",
+      "zip": "14620",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 43.15478,
+       "lon": -77.61556
+      }
+     },
+     {
+      "facility": "Western Carolina Retinal Associate PA",
+      "city": "Asheville",
+      "state": "North Carolina",
+      "zip": "28803",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 35.60095,
+       "lon": -82.55402
+      }
+     },
+     {
+      "facility": "Duke Eye Center",
+      "city": "Durham",
+      "state": "North Carolina",
+      "zip": "27705",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 35.99403,
+       "lon": -78.89862
+      }
+     },
+     {
+      "facility": "North Carolina (NC) Retina Associates",
+      "city": "Wake Forest",
+      "state": "North Carolina",
+      "zip": "27587",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 35.97987,
+       "lon": -78.50972
+      }
+     },
+     {
+      "facility": "Piedmont Retina Specialists - Winston Salem Office",
+      "city": "Winston-Salem",
+      "state": "North Carolina",
+      "zip": "27157",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 36.09986,
+       "lon": -80.24422
+      }
+     },
+     {
+      "facility": "Retina Associates of Cleveland",
+      "city": "Cleveland",
+      "state": "Ohio",
+      "zip": "44122",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 41.4995,
+       "lon": -81.69541
+      }
+     },
+     {
+      "facility": "Retina Associates of Cleveland",
+      "city": "Cleveland",
+      "state": "Ohio",
+      "zip": "44130",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 41.4995,
+       "lon": -81.69541
+      }
+     },
+     {
+      "facility": "Cole Eye Institute",
+      "city": "Cleveland",
+      "state": "Ohio",
+      "zip": "44195",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 41.4995,
+       "lon": -81.69541
+      }
+     },
+     {
+      "facility": "Retina Vitreous Center",
+      "city": "Edmond",
+      "state": "Oklahoma",
+      "zip": "73013",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 35.65283,
+       "lon": -97.4781
+      }
+     },
+     {
+      "facility": "Verum Research, LLC",
+      "city": "Eugene",
+      "state": "Oregon",
+      "zip": "97401",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 44.05207,
+       "lon": -123.08675
+      }
+     },
+     {
+      "facility": "EyeHealth Northwest Peterkort",
+      "city": "Portland",
+      "state": "Oregon",
+      "zip": "97225",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 45.52345,
+       "lon": -122.67621
+      }
+     },
+     {
+      "facility": "Mid Atlantic Retina",
+      "city": "Bethlehem",
+      "state": "Pennsylvania",
+      "zip": "18017",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 40.62593,
+       "lon": -75.37046
+      }
+     },
+     {
+      "facility": "Erie Retina Research",
+      "city": "Erie",
+      "state": "Pennsylvania",
+      "zip": "16507",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 42.12922,
+       "lon": -80.08506
+      }
+     },
+     {
+      "facility": "The Scheie Eye Institute",
+      "city": "Philadelphia",
+      "state": "Pennsylvania",
+      "zip": "19104",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 39.95238,
+       "lon": -75.16362
+      }
+     },
+     {
+      "facility": "Charleston Neuroscience Center",
+      "city": "Charleston",
+      "state": "South Carolina",
+      "zip": "29414",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 32.77632,
+       "lon": -79.93275
+      }
+     },
+     {
+      "facility": "Charleston Neuroscience Institute",
+      "city": "Ladson",
+      "state": "South Carolina",
+      "zip": "29456",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 32.98573,
+       "lon": -80.10981
+      }
+     },
+     {
+      "facility": "Palmetto Retina Center",
+      "city": "West Columbia",
+      "state": "South Carolina",
+      "zip": "29169",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 33.99349,
+       "lon": -81.07398
+      }
+     },
+     {
+      "facility": "Black Hills Regional Eye Institute",
+      "city": "Rapid City",
+      "state": "South Dakota",
+      "zip": "57701",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 44.08054,
+       "lon": -103.23101
+      }
+     },
+     {
+      "facility": "Southeastern Retina Associates",
+      "city": "Knoxville",
+      "state": "Tennessee",
+      "zip": "37763",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 35.96064,
+       "lon": -83.92074
+      }
+     },
+     {
+      "facility": "Retina Research Institute of Texas",
+      "city": "Abilene",
+      "state": "Texas",
+      "zip": "79606",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 32.44874,
+       "lon": -99.73314
+      }
+     },
+     {
+      "facility": "Texas Retina Associates",
+      "city": "Arlington",
+      "state": "Texas",
+      "zip": "76012",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 32.73569,
+       "lon": -97.10807
+      }
+     },
+     {
+      "facility": "Austin Research Center for Retina",
+      "city": "Austin",
+      "state": "Texas",
+      "zip": "78705",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 30.26715,
+       "lon": -97.74306
+      }
+     },
+     {
+      "facility": "Austin Retina Associates",
+      "city": "Austin",
+      "state": "Texas",
+      "zip": "78705",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 30.26715,
+       "lon": -97.74306
+      }
+     },
+     {
+      "facility": "Austin Clinical Research",
+      "city": "Austin",
+      "state": "Texas",
+      "zip": "78750",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 30.26715,
+       "lon": -97.74306
+      }
+     },
+     {
+      "facility": "Retina & Vitreous of Texas, PLLC",
+      "city": "Bellaire",
+      "state": "Texas",
+      "zip": "77401",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 29.70579,
+       "lon": -95.45883
+      }
+     },
+     {
+      "facility": "Retina Consultants of Houston",
+      "city": "Bellaire",
+      "state": "Texas",
+      "zip": "77401",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 29.70579,
+       "lon": -95.45883
+      }
+     },
+     {
+      "facility": "Texas Retina Center",
+      "city": "Houston",
+      "state": "Texas",
+      "zip": "77043",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 29.76328,
+       "lon": -95.36327
+      }
+     },
+     {
+      "facility": "Retina Associates of South Texas PA",
+      "city": "San Antonio",
+      "state": "Texas",
+      "zip": "78240",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 29.42412,
+       "lon": -98.49363
+      }
+     },
+     {
+      "facility": "Retina Consultants of Texas San Antonio",
+      "city": "San Antonio",
+      "state": "Texas",
+      "zip": "78240",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 29.42412,
+       "lon": -98.49363
+      }
+     },
+     {
+      "facility": "RCTX - Westover Hills Retina Center",
+      "city": "San Antonio",
+      "state": "Texas",
+      "zip": "78251",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 29.42412,
+       "lon": -98.49363
+      }
+     },
+     {
+      "facility": "Retina Consultants of Texas",
+      "city": "The Woodlands",
+      "state": "Texas",
+      "zip": "77384",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 30.15799,
+       "lon": -95.48938
+      }
+     },
+     {
+      "facility": "Strategic Clinical Research Group, LLC",
+      "city": "Willow Park",
+      "state": "Texas",
+      "zip": "76087",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 32.76263,
+       "lon": -97.65058
+      }
+     },
+     {
+      "facility": "Retina Group of Washington, Fairfax",
+      "city": "Fairfax",
+      "state": "Virginia",
+      "zip": "22031",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 38.84622,
+       "lon": -77.30637
+      }
+     },
+     {
+      "facility": "Piedmont Eye Center",
+      "city": "Lynchburg",
+      "state": "Virginia",
+      "zip": "24502",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 37.41375,
+       "lon": -79.14225
+      }
+     },
+     {
+      "facility": "Retina Institute of Virginia",
+      "city": "Richmond",
+      "state": "Virginia",
+      "zip": "23235",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 37.55376,
+       "lon": -77.46026
+      }
+     },
+     {
+      "facility": "Eye Clinic of Wisconsin",
+      "city": "Wausau",
+      "state": "Wisconsin",
+      "zip": "54403",
+      "country": "United States",
+      "geoPoint": {
+       "lat": 44.95914,
+       "lon": -89.63012
+      }
+     },
+     {
+      "facility": "Calgary Retina Consultants",
+      "city": "Calgary",
+      "state": "Alberta",
+      "zip": "T2H 0C8",
+      "country": "Canada",
+      "geoPoint": {
+       "lat": 51.05011,
+       "lon": -114.08529
+      }
+     },
+     {
+      "facility": "Retina Surgical Associates",
+      "city": "New Westminster",
+      "state": "British Columbia",
+      "zip": "V3L 5H1",
+      "country": "Canada",
+      "geoPoint": {
+       "lat": 49.20678,
+       "lon": -122.91092
+      }
+     },
+     {
+      "facility": "St. Michaels Hospital",
+      "city": "North York",
+      "state": "Ontario",
+      "zip": "M5B 1W8",
+      "country": "Canada",
+      "geoPoint": {
+       "lat": 43.76156,
+       "lon": -79.41092
+      }
+     },
+     {
+      "facility": "Retina Institute of Ottawa, Inc.",
+      "city": "Ottawa",
+      "state": "Ontario",
+      "zip": "K2B 7E9",
+      "country": "Canada",
+      "geoPoint": {
+       "lat": 45.41117,
+       "lon": -75.69812
+      }
+     }
+    ]
+   },
+   "referencesModule": {
+    "seeAlsoLinks": [
+     {
+      "label": "Related Info",
+      "url": "https://4frontclinicalstudies.com"
+     }
+    ]
+   },
+   "ipdSharingStatementModule": {
+    "ipdSharing": "YES",
+    "description": "Data obtained through this study may be provided, after deidentification, to qualified researchers with academic interest in AMD in compliance with ICMJE policy. Data or samples shared will be coded, with no Protected Health Information included. Additionally, descriptions of the study protocol, Statistical Analysis Plan (SAP), informed consent and clinical study report may be shared publicly. Approval of the request and execution of all applicable agreements (i.e. a material transfer agreement) are prerequisites to the sharing of data with the requesting party. Data requests can be submitted starting after final Clinical Study Report and the data will be made accessible for a duration determined by the Sponsor, and in accordance with ICMJE policy. Access to trial IPD can be requested by qualified researchers engaging in independent scientific research, and will be provided following review and approval of a research proposal and SAP and execution of a Data Sharing Agreement (DSA)."
+   }
+  },
+  "derivedSection": {
+   "miscInfoModule": {
+    "versionHolder": "2026-12-18",
+    "removedCountries": [
+     "Puerto Rico"
+    ]
+   },
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D008268",
+      "term": "Macular Degeneration"
+     },
+     {
+      "id": "D057135",
+      "term": "Wet Macular Degeneration"
+     }
+    ],
+    "ancestors": [
+     {
+      "id": "D012162",
+      "term": "Retinal Degeneration"
+     },
+     {
+      "id": "D012164",
+      "term": "Retinal Diseases"
+     },
+     {
+      "id": "D005128",
+      "term": "Eye Diseases"
+     }
+    ]
+   },
+   "interventionBrowseModule": {
+    "meshes": [
+     {
+      "id": "C533178",
+      "term": "aflibercept"
+     },
+     {
+      "id": "D007267",
+      "term": "Injections"
+     }
+    ],
+    "ancestors": [
+     {
+      "id": "D004333",
+      "term": "Drug Administration Routes"
+     },
+     {
+      "id": "D004358",
+      "term": "Drug Therapy"
+     },
+     {
+      "id": "D013812",
+      "term": "Therapeutics"
+     }
+    ]
+   }
+  },
+  "hasResults": false
+ }
+}

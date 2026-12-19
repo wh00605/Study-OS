@@ -1,0 +1,303 @@
+{
+ "pos_stacks": [
+  {
+   "scenario": "Base (Stage 4)",
+   "pos_ni": 0.5951281249999996,
+   "pos_used": 0.5058589062499996,
+   "implied_E": 1593.4070535099236,
+   "ev_at_1500": 9.443185481071941,
+   "ev_at_2500": 14.976113664812733
+  },
+  {
+   "scenario": "Alpha 0.005",
+   "pos_ni": 0.4189783750000001,
+   "pos_used": 0.3561316187500001,
+   "implied_E": 2272.409022038365,
+   "ev_at_1500": 6.951268006604708,
+   "ev_at_2500": 10.84652545123551
+  },
+  {
+   "scenario": "Alpha 0.025",
+   "pos_ni": 0.5398508750000001,
+   "pos_used": 0.45887324375000005,
+   "implied_E": 1758.7757220533877,
+   "ev_at_1500": 8.661201145496712,
+   "ev_at_2500": 13.680214692041213
+  },
+  {
+   "scenario": "Low true-difference weights (mean -3.1 letters)",
+   "pos_ni": 0.3839676250000001,
+   "pos_used": 0.32637248125000007,
+   "implied_E": 2481.582339344879,
+   "ev_at_1500": 6.45598544322211,
+   "ev_at_2500": 10.025746650536108
+  },
+  {
+   "scenario": "SD high + mixture tail + 15% dropout",
+   "pos_ni": 0.5554188999999999,
+   "pos_used": 0.4721060649999999,
+   "implied_E": 1708.8723213527237,
+   "ev_at_1500": 8.881435540041366,
+   "ev_at_2500": 14.045185590658297
+  },
+  {
+   "scenario": "EMA/PMDA 4.0 margin as the binding bar",
+   "pos_ni": 0.5114123749999999,
+   "pos_used": 0.43470051874999993,
+   "implied_E": 1857.7797190828705,
+   "ev_at_1500": 8.258893477744488,
+   "ev_at_2500": 13.013513238239451
+  },
+  {
+   "scenario": "Low true difference + alpha 0.025",
+   "pos_ni": 0.3356681249999999,
+   "pos_used": 0.28531790624999986,
+   "implied_E": 2841.770148729809,
+   "ev_at_1500": 5.772712443640611,
+   "ev_at_2500": 8.893431413519453
+  },
+  {
+   "scenario": "Low true difference + alpha 0.005 + clean 75%",
+   "pos_ni": 0.241915625,
+   "pos_used": 0.18143671875,
+   "implied_E": 4481.199495459701,
+   "ev_at_1500": 4.043813518655694,
+   "ev_at_2500": 6.028312204621701
+  },
+  {
+   "scenario": "Full Stage 4 low case",
+   "pos_ni": 0.20676480000000003,
+   "pos_used": 0.15507360000000003,
+   "implied_E": 5246.69693887778,
+   "ev_at_1500": 3.605051036602581,
+   "ev_at_2500": 5.301198087476308
+  }
+ ],
+ "runway": {
+  "Q3 2026 OCF $56.7m": {
+   "months": 19.839167004637545,
+   "cash_zero": "2028-05-25",
+   "cash_at_readout": 214.79822381930182,
+   "months_after_readout": 11.36278096767656
+  },
+  "2026 mean $64.9m": {
+   "months": 17.323874047270767,
+   "cash_zero": "2028-03-10",
+   "cash_at_readout": 191.53336960985627,
+   "months_after_readout": 8.847488010309782
+  },
+  "Stress $75m": {
+   "months": 15.001319999999998,
+   "cash_zero": "2027-12-30",
+   "cash_at_readout": 163.12334907597534,
+   "months_after_readout": 6.524933963039013
+  },
+  "Q3 GAAP opex $85.4m, no add-backs (upper bound)": {
+   "months": 13.180171737169498,
+   "cash_zero": "2027-11-05",
+   "cash_at_readout": 133.84308624229976,
+   "months_after_readout": 4.703785700208513
+  }
+ },
+ "hercules_if_1b_drawn": {
+  "secured_obligations_m": 51.849999999999994,
+  "min_cash_m": 25.924999999999997,
+  "mcap_waiver_m": 362.94999999999993,
+  "waiver_price_per_share": 5.014205626528619
+ },
+ "hercules_now": {
+  "drawn_m": 20.0,
+  "covenant": "none (below $25m trigger)",
+  "amortization_from": "2028-12-01",
+  "monthly_principal_m_if_amortizing_30m_to_2031_06": 0.6666666666666666
+ },
+ "atm_300m": [
+  {
+   "price": 4.0,
+   "new_shares_m": 75.0,
+   "pct_of_fd": 0.5019053027961566
+  },
+  {
+   "price": 6.0,
+   "new_shares_m": 50.0,
+   "pct_of_fd": 0.4018304857361469
+  },
+  {
+   "price": 8.0,
+   "new_shares_m": 37.5,
+   "pct_of_fd": 0.3350290897717951
+  },
+  {
+   "price": 9.96,
+   "new_shares_m": 30.12048192771084,
+   "pct_of_fd": 0.28809350819057566
+  },
+  {
+   "price": 12.0,
+   "new_shares_m": 25.0,
+   "pct_of_fd": 0.251431704928521
+  }
+ ],
+ "otsuka_carveout": [
+  {
+   "apac_share": 0.1,
+   "royalty": 0.12,
+   "owned_margin": 0.6,
+   "share_of_global_value_given_up": 0.048
+  },
+  {
+   "apac_share": 0.1,
+   "royalty": 0.12,
+   "owned_margin": 0.8,
+   "share_of_global_value_given_up": 0.068
+  },
+  {
+   "apac_share": 0.1,
+   "royalty": 0.2,
+   "owned_margin": 0.6,
+   "share_of_global_value_given_up": 0.04
+  },
+  {
+   "apac_share": 0.1,
+   "royalty": 0.2,
+   "owned_margin": 0.8,
+   "share_of_global_value_given_up": 0.06000000000000001
+  },
+  {
+   "apac_share": 0.15,
+   "royalty": 0.12,
+   "owned_margin": 0.6,
+   "share_of_global_value_given_up": 0.072
+  },
+  {
+   "apac_share": 0.15,
+   "royalty": 0.12,
+   "owned_margin": 0.8,
+   "share_of_global_value_given_up": 0.10200000000000001
+  },
+  {
+   "apac_share": 0.15,
+   "royalty": 0.2,
+   "owned_margin": 0.6,
+   "share_of_global_value_given_up": 0.05999999999999999
+  },
+  {
+   "apac_share": 0.15,
+   "royalty": 0.2,
+   "owned_margin": 0.8,
+   "share_of_global_value_given_up": 0.09000000000000001
+  },
+  {
+   "apac_share": 0.2,
+   "royalty": 0.12,
+   "owned_margin": 0.6,
+   "share_of_global_value_given_up": 0.096
+  },
+  {
+   "apac_share": 0.2,
+   "royalty": 0.12,
+   "owned_margin": 0.8,
+   "share_of_global_value_given_up": 0.136
+  },
+  {
+   "apac_share": 0.2,
+   "royalty": 0.2,
+   "owned_margin": 0.6,
+   "share_of_global_value_given_up": 0.08
+  },
+  {
+   "apac_share": 0.2,
+   "royalty": 0.2,
+   "owned_margin": 0.8,
+   "share_of_global_value_given_up": 0.12000000000000002
+  }
+ ],
+ "otsuka_received_m": {
+  "upfront": 85.0,
+  "cost_share_9m_2026_revenue": 10.704,
+  "milestones_max": 335.5
+ },
+ "competition_grid": [
+  {
+   "E": 2500,
+   "pos_case": "base NI x clean",
+   "pos": 0.5058589062499996,
+   "ev": 14.976113664812733,
+   "vs_price": 0.5036258699611176
+  },
+  {
+   "E": 2500,
+   "pos_case": "low-diff stack",
+   "pos": 0.32637248125000007,
+   "ev": 10.025746650536108,
+   "vs_price": 0.006601069330934406
+  },
+  {
+   "E": 2000,
+   "pos_case": "base NI x clean",
+   "pos": 0.5058589062499996,
+   "ev": 12.209649572944457,
+   "vs_price": 0.22586843101851972
+  },
+  {
+   "E": 2000,
+   "pos_case": "low-diff stack",
+   "pos": 0.32637248125000007,
+   "ev": 8.240866046880477,
+   "vs_price": -0.17260381055416907
+  },
+  {
+   "E": 1500,
+   "pos_case": "base NI x clean",
+   "pos": 0.5058589062499996,
+   "ev": 9.443185481071941,
+   "vs_price": -0.051889007924504016
+  },
+  {
+   "E": 1500,
+   "pos_case": "low-diff stack",
+   "pos": 0.32637248125000007,
+   "ev": 6.45598544322211,
+   "vs_price": -0.3518086904395473
+  },
+  {
+   "E": 1000,
+   "pos_case": "base NI x clean",
+   "pos": 0.5058589062499996,
+   "ev": 6.641297518726367,
+   "vs_price": -0.3332030603688386
+  },
+  {
+   "E": 1000,
+   "pos_case": "low-diff stack",
+   "pos": 0.32637248125000007,
+   "ev": 4.648249896497745,
+   "vs_price": -0.5333082433235197
+  },
+  {
+   "E": 750,
+   "pos_case": "base NI x clean",
+   "pos": 0.5058589062499996,
+   "ev": 5.035882450332522,
+   "vs_price": -0.4943893122156102
+  },
+  {
+   "E": 750,
+   "pos_case": "low-diff stack",
+   "pos": 0.32637248125000007,
+   "ev": 3.6124604840071184,
+   "vs_price": -0.6373031642563134
+  }
+ ],
+ "failure_ps": {
+  "low_burn_low_mult": 0.5829648247877423,
+  "base_burn_low_mult": 0.8119837649780174,
+  "high_burn_low_mult": 0.9995264754232409,
+  "low_burn_base_mult": 0.777286433050323,
+  "base_burn_base_mult": 1.0826450199706898,
+  "high_burn_base_mult": 1.332701967230988,
+  "low_burn_high_mult": 0.9716080413129037,
+  "base_burn_high_mult": 1.3533062749633624,
+  "high_burn_high_mult": 1.665877459038735
+ }
+}

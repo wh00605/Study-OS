@@ -1,0 +1,4 @@
+[PASS] Every hostile stack has PoS <= base: ok
+[PASS] Hercules min cash is small vs liquidity: 25.9m
+[PASS] Failure value < $2 in every case: max $1.67
+Overall: ALL PASS
