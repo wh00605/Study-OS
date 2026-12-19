@@ -1,0 +1,17 @@
+{
+  "today": "2026-12-19",
+  "priced": 41,
+  "market_cap_fail_or_manual": 26,
+  "companies_reviewed": 15,
+  "trial_rows": 16,
+  "counts": {
+    "fail": 9,
+    "needs_manual_check": 3,
+    "pass": 4
+  },
+  "http_stats": {
+    "network": 0,
+    "cache_hits": 30,
+    "retries": 0
+  }
+}

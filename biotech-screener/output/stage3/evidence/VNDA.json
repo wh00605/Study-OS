@@ -1,0 +1,120 @@
+{
+ "ticker": "VNDA",
+ "cik": 1347178,
+ "sec_name": "Vanda Pharmaceuticals Inc.",
+ "docs": {
+  "periodic": {
+   "form": "10-Q",
+   "accession": "0001347178-26-000002",
+   "filing_date": "2026-10-29",
+   "report_date": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347178/000134717826000002/vnda-20260930.htm",
+   "text_path": "raw/stage3/text/1347178_0001347178-26-000002.txt"
+  },
+  "annual": {
+   "form": "10-K",
+   "accession": "0001628280-26-007460",
+   "filing_date": "2026-02-12",
+   "report_date": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026007460/vnda-20251231.htm",
+   "text_path": "raw/stage3/text/1347178_0001628280-26-007460.txt"
+  }
+ },
+ "facts_retrieved_at": "2026-12-19T21:53:44Z",
+ "burn": {
+  "balance_date": "2026-09-30",
+  "ocf_ytd": -109723000,
+  "ocf_ytd_period": "2026-01-01..2026-09-30",
+  "ocf_q": -28435000,
+  "ocf_q_how": "derived 2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30",
+  "ocf_q_accn": "0001347178-26-000002",
+  "ocf_ttm": -139140000,
+  "ttm_quarters": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "quarters": {
+   "2026-09-30": -28435000,
+   "2026-06-30": -31070000,
+   "2026-03-31": -50218000,
+   "2025-12-31": -29417000
+  }
+ },
+ "cash": {
+  "cash": 61933000,
+  "cash_tag": "CashAndCashEquivalentsAtCarryingValue",
+  "cash_accn": "0001347178-26-000002",
+  "sti": 78561000,
+  "sti_tag": "DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent",
+  "sti_all": {
+   "DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent": 78561000
+  }
+ },
+ "xbrl_in_text": {
+  "cash": true,
+  "sti": true,
+  "ocf_ytd": true
+ },
+ "trials": [
+  {
+   "nct_id": "NCT06138613",
+   "bucket": "industry-led",
+   "sponsor_raw": "Vanda Pharmaceuticals",
+   "primary_completion_date": "2027-09-30",
+   "primary_completion_type": "ESTIMATED",
+   "interventions": "Tradipitant",
+   "conditions": "Motion Sickness",
+   "flags_stage1": "",
+   "flags_stage2": ""
+  }
+ ],
+ "snippets": {
+  "liquidity": [
+   " year as well as discrete income tax expense of $0.9 million. Liquidity and Capital Resources As of September 30, 2026, our total cash and cash equivalents and marketable securities were $140.5 million compared to $263.8 million at December 31, 2025. Our cash and cash equivalents are deposits in operating accounts and highly liquid investments with an original maturity of 90 days or less at date of purchase and consist of investments in money market funds w"
+  ],
+  "going_concern": [],
+  "runway_statement": [],
+  "atm_shelf": [],
+  "warrants_converts": [],
+  "debt_covenants": [
+   "d Balance Sheets and Condensed Consolidated Statements of Cash Flows, cash equivalents represent highly-liquid investments with a maturity date of three months or less at the date of purchase. Cash and cash equivalents include investments in money market funds with commercial banks and financial institutions and commercial paper of high-quality corporate issuers. Restricted cash relates primarily to "
+  ],
+  "ownership": [
+   "er 2026, the Company and Alembic entered into a settlement agreement, pursuant to which the Company agreed to grant Alembic a non-exclusive license to manufacture and commercialize a generic version of Fanapt \u00ae in the U.S. beginning on November 2, 2027, the expiration date of the '610 patent. The Delaware District Court subsequently entered the parties' consent judgment and permanent injunction as to Ale",
+   "aims and other intellectual property rights; \u2022 our ability to maintain rights to develop and commercialize our products under our license agreements; \u2022 our ability to obtain and maintain regulatory approval of our products and the labeling for any approved products; \u2022 our expectations regarding the timing and success of preclinical studies and clinical trials; \u2022 the safety and efficacy of our products; \u2022",
+   "uit of further regulatory approvals for its currently approved products and payments due upon achievement of milestones under its license agreements, the Company believes that its cash, cash equivalents and marketable securities and cash received from product sales will be sufficient for at least the next 12 months as of the date the financial statements were issued. The Company's activities will necessi",
+   "(FDA) approved the New Drug Application (NDA) for HETLIOZ \u00ae . As a result of this approval, the Company met a milestone under its license agreement with Bristol-Myers Squibb (BMS) that required the Company to make a license payment of $ 8.0 million to BMS. In April 2018, the Company met its final milestone under its license agreement with BMS when cumulative worldwide sales of HETLIOZ \u00ae reached $ 250.0 m",
+   " . In December 2025, the FDA approved the NDA for NEREUS TM . As a result of this approval, the Company met a milestone under its license agreement with Eli Lilly and Company (Lilly) that required the Company to make a license payment of $ 10.0 million to Lilly, which was accrued in the Company's Consolidated Balance Sheets as of December 31, 2025 and represented a non-cash investing activity for the yea",
+   "nce lease liabilities 4,022 3,403 Royalties payable 2,556 2,057 Operating lease liabilities 655 2,152 Milestone obligations under license agreements \u2014 10,000 Accounts payable and other accrued liabilities 7,982 4,940 Total accounts payable and accrued liabilities $ 60,588 $ 68,297 8. Commitments and Contingencies Guarantees and Indemnifications The Company has entered into a number of standard intellectu"
+  ],
+  "timing": [
+   "NEREUS\u2122 for the prevention of vomiting associated with GLP-1 receptor agonist therapy. \u2022 In September 2026, we announced positive topline results from the pivotal Phase III study of HETLIOZ \u00ae in adults with Delayed Sleep-Wake Phase Disorder (DSWPD). We intend to discuss these data with the FDA and to submit an sNDA seeking approval of HETLIOZ \u00ae for DSWPD. If approved, HETLIOZ \u00ae would be the fir"
+  ],
+  "annual_ownership": [
+   " into a license agreement with MSN and Impax resolving the lawsuits against MSN. The license agreement grants MSN and Impax a non-exclusive license to manufacture and commercialize MSN's version of HETLIOZ \u00ae in the U.S. effective as of March 13, 2035, unless prior to that date we obtain pediatric exclusivity for HETLIOZ \u00ae , in which case the license will be effective as of July 27, 2035. The license agre",
+   "aims and other intellectual property rights; \u2022 our ability to maintain rights to develop and commercialize our products under our license agreements; \u2022 our ability to obtain and maintain regulatory approval of our products, and the labeling for any approved products; \u2022 our expectations regarding the timing and success of preclinical studies and clinical trials; \u2022 the safety and efficacy of our products; ",
+   "enia in adults. At that time, we had certain worldwide exclusive rights relating to Fanapt \u00ae , which we obtained pursuant to a sublicense agreement entered into with Novartis Pharma AG (Novartis) in June 2004. In October 2009, we amended and restated our sublicense agreement with Novartis pursuant to which Novartis retained exclusive commercialization rights to all formulations of Fanapt \u00ae in the U.S. an",
+   "hose websites is not incorporated by reference into this Annual Report or any other report or document that we file with the SEC. License Agreements Our rights to develop and commercialize certain of our products are subject to the terms and conditions of licenses granted to us by other pharmaceutical companies. Fanapt \u00ae Pursuant to the terms of a settlement agreement with Novartis, Novartis transferred ",
+   "er 2026. We may lose our rights to develop and commercialize Fanapt \u00ae if we fail to comply with certain requirements in the Titan license agreement regarding our financial condition, or if we fail to comply with certain diligence obligations regarding our development or commercialization activities. HETLIOZ \u00ae In February 2004, we entered into a license agreement with Bristol-Myers Squibb (BMS) under whic",
+   "ty on net sales decreased from 10% to 5% in December 2022. This U.S. royalty ended in April 2024. We are also obligated under the license agreement to pay BMS a percentage of any sublicense fees, upfront payments and milestone and other payments (excluding royalties) that we receive from a third party in connection with any sublicensing arrangement, at a rate which is in the mid-twenties. We are obligate"
+  ],
+  "annual_debt_covenants": [
+   "usiness plans. In our capital-raising efforts, we may seek to sell debt securities or additional equity securities, obtain a bank credit facility, or enter into partnerships or other collaboration agreements. The sale of additional equity or debt securities, if convertible, could result in dilution to our stockholders and may also result in a lower price for our common stock. The incurrence of indebted",
+   "onsolidated Balance Sheets and Consolidated Statements of Cash Flows, cash equivalents represent highly-liquid investments with a maturity date of three months or less at the date of purchase. Cash and cash equivalents include investments in money market funds with commercial banks and financial institutions, and commercial paper of high-quality corporate issuers. Restricted cash relates primarily to"
+  ],
+  "annual_atm_shelf": [
+   "tan Pharmaceuticals, Inc. and Novartis Pharma AG (filed as Exhibit 10.30 to Titan Pharmaceutical Inc.'s registration statement on Form S-3 (File No. 333-42367) on December 16, 1997 and incorporated herein by reference). 10.17 Amendment No. 1 to Sublicense Agreement by and between Titan Pharmaceuticals, Inc. and Novartis Pharma AG, dated November 30, 1998 (filed as Exhibit 10.58 to the registrant"
+  ],
+  "drug_mentions": [
+   "tain approval from the FDA for PONVORY \u00ae beyond the currently approved indications; \u2022 our ability to generate sales of NEREUS TM (tradipitant) capsules for the prevention of vomiting induced by motion in the U.S., including through direct-to-consumer sales with the nereus.us website; \u2022 our ability to obtain approval from the FDA for NEREUS TM for the prevention of vomiting induced by GLP-1 receptor",
+   "(RMS) including clinically isolated syndrome, relapsing-remitting disease and active secondary progressive disease and NEREUS TM (tradipitant) for the prevention of vomiting induced by motion (collectively, the Company's commercial products). In addition, the Company has a number of drugs and/or additional indications for current products in development, including: \u2022 Fanapt \u00ae long acting injectable",
+   "(RMS) including clinically isolated syndrome, relapsing-remitting disease and active secondary progressive disease and NEREUS TM (tradipitant) for the prevention of vomiting induced by motion (collectively, our commercial products). In addition, we have a number of drugs and/or additional indications for current products in development, including: \u2022 Fanapt \u00ae long acting injectable (LAI) formulation",
+   "o obtain approval from the FDA for PONVORY \u00ae beyond the currently approved indications; \u2022 our ability to commercialize NEREUS TM (tradipitant) capsules for the prevention of vomiting induced by motion; \u2022 our ability to obtain approval from the FDA for NEREUS TM for the prevention of vomiting induced by GLP-1 receptor agonists and the treatment of gastroparesis; \u2022 our ability to obtain approval from",
+   "disorder (DSPD) and pediatric Non-24; \u2022 PONVORY \u00ae (ponesimod) for the treatment of psoriasis and ulcerative colitis; \u2022 NEREUS TM (tradipitant) for the prevention of vomiting induced by GLP-1 receptor agonists, the treatment of gastroparesis and the treatment of atopic dermatitis; \u2022 Imsidolimab, an IL-36R antagonist, for the treatment of generalized pustular psoriasis (GPP); \u2022 VTR-297, a small molec",
+   "disorder (DSPD) and pediatric Non-24; \u2022 PONVORY \u00ae (ponesimod) for the treatment of psoriasis and ulcerative colitis; \u2022 NEREUS TM (tradipitant) for the prevention of vomiting induced by GLP-1 receptor agonists, the treatment of gastroparesis and the treatment of atopic dermatitis; \u2022 Imsidolimab, an IL-36R antagonist, for the treatment of generalized pustular psoriasis (GPP); \u2022 VTR-297, a small molec",
+   "disorder (DSPD) and pediatric Non-24; \u2022 PONVORY \u00ae (ponesimod) for the treatment of psoriasis and ulcerative colitis; \u2022 NEREUS TM (tradipitant) for the prevention of vomiting induced by GLP-1 receptor agonists, the treatment of gastroparesis and the treatment of atopic dermatitis; \u2022 Imsidolimab, an IL-36R antagonist, for the treatment of generalized pustular psoriasis (GPP); \u2022 VTR-297, a small molec"
+  ]
+ }
+}

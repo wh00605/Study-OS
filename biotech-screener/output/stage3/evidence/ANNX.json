@@ -1,0 +1,149 @@
+{
+ "ticker": "ANNX",
+ "cik": 1528115,
+ "sec_name": "Annexon, Inc.",
+ "docs": {
+  "periodic": {
+   "form": "10-Q",
+   "accession": "0001193125-26-453585",
+   "filing_date": "2026-11-09",
+   "report_date": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526453585/annx-20260930.htm",
+   "text_path": "raw/stage3/text/1528115_0001193125-26-453585.txt"
+  },
+  "annual": {
+   "form": "10-K",
+   "accession": "0001193125-26-131782",
+   "filing_date": "2026-03-30",
+   "report_date": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526131782/annx-20251231.htm",
+   "text_path": "raw/stage3/text/1528115_0001193125-26-131782.txt"
+  }
+ },
+ "facts_retrieved_at": "2026-12-19T21:50:26Z",
+ "burn": {
+  "balance_date": "2026-09-30",
+  "ocf_ytd": -143483000,
+  "ocf_ytd_period": "2026-01-01..2026-09-30",
+  "ocf_q": -48680000,
+  "ocf_q_how": "derived 2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30",
+  "ocf_q_accn": "0001193125-26-453585",
+  "ocf_ttm": -189409000,
+  "ttm_quarters": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "quarters": {
+   "2026-09-30": -48680000,
+   "2026-06-30": -48007000,
+   "2026-03-31": -46796000,
+   "2025-12-31": -45926000
+  }
+ },
+ "cash": {
+  "cash": 102389000,
+  "cash_tag": "CashAndCashEquivalentsAtCarryingValue",
+  "cash_accn": "0001193125-26-453585",
+  "sti": 110985000,
+  "sti_tag": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+  "sti_all": {
+   "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 110985000
+  }
+ },
+ "xbrl_in_text": {
+  "cash": true,
+  "sti": true,
+  "ocf_ytd": true
+ },
+ "trials": [
+  {
+   "nct_id": "NCT06510816",
+   "bucket": "industry-led",
+   "sponsor_raw": "Annexon, Inc.",
+   "primary_completion_date": "2027-07-31",
+   "primary_completion_type": "ESTIMATED",
+   "interventions": "Vonaprument | Sham Administration",
+   "conditions": "Geographic Atrophy",
+   "flags_stage1": "",
+   "flags_stage2": ""
+  }
+ ],
+ "snippets": {
+  "liquidity": [
+   "tember 30, 2026 and 2025, respectively. As of September 30, 2026, we had an accumulated deficit of approximately $1.1 billion and cash and cash equivalents and short-term investments of $213.4 million. Components of Operating Results Revenue Our product candidates are not approved for commercial sale. We have not generated any revenue from sales of our product candidates and do not expect to do so in the foreseeable future and until we complete clinical de",
+   "bject to specified milestones and other conditions, to support our ongoing operations. As of September 30, 2026, we had available cash and cash equivalents and short-term investments of $213.4 million and an accumulated deficit of approximately $1.1 billion. Historical Cash Flows Nine Months Ended September 30, 2026 2025 (in thousands) Net cash used in operating activities $ (143,483 ) $ (140,430 ) Net cash (used in) provided by investing activities (33,47",
+   "tion of our product candidates or any future product candidates. As of September 30, 2026, we had capital resources consisting of cash and cash equivalents and short-term investments of approximately $213.4 million. We expect our existing capital resources to fund planned operations into 2028. However, our operating plans may change as a result of many factors currently unknown to us, and we may need to seek additional funds sooner than planned through public or private"
+  ],
+  "going_concern": [],
+  "runway_statement": [],
+  "atm_shelf": [
+   "e of 120,677 shares of common stock upon the cashless exercise of pre-funded warrants to purchase 120,706 shares of common stock. At the Market (ATM) Program In March 2026, the Company entered into a sales agreement with TD Securities (USA) LLC, or TD Cowen, as sales agent, pursuant to which the Company may offer and sell, from time to time through TD Cowen, at its option, shares of its common stock ",
+   "e of 120,677 shares of common stock upon the cashless exercise of pre-funded warrants to purchase 120,706 shares of common stock. At the Market (ATM) Program In March 2026, we entered into a sales agreement with TD Securities (USA) LLC, or TD Cowen, as sales agent, pursuant to which we may offer and sell, from time to time through TD Cowen, at our option, shares of our common stock having an aggregat",
+   "ime through TD Cowen, at our option, shares of our common stock having an aggregate offering price of up to $150 million under an at-the-market offering program. In July 2026, we also incurred indebtedness of $50.0 million pursuant to a loan agreement with Oxford Finance LLC, as collateral agent, and certain other lenders from time to time. We will be required to seek additional funding in the future",
+   "ement with TD Cowen, as sales agent, pursuant to which we sold approximately $66.7 million of shares of our common stock under an at the market offering program as of the date of this Quarterly Report on Form 10-Q. In March 2026, we entered into a new sales agreement with TD Cowen, as sales agent, pursuant to which we may issue and sell shares of our common stock for an aggregate maximum offering pri",
+   " which we may issue and sell shares of our common stock for an aggregate maximum offering price of up to $150 million under a new at-the-market offering program. As of the filing date of this Quarterly Report on Form 10-Q, we had sold $37.5 million of common stock under the program. In addition, in December 2023, June 2024, and November 2025, we closed financings which included the sale of pre-funded",
+   " proceeds of approximately $ 2.7 million, after deducting commissions paid to TD Cowen. In March 2024, the Company entered into a sales agreement with TD Cowen, as sales agent, pursuant to which the Company was permitted to offer and sell shares of its common stock having an aggregate maximum offering price of up to $ 100.0 million, or 2024 AT M program . During the nine months ended September 30, 2026"
+  ],
+  "warrants_converts": [
+   "f November 5, 2026 was 190,763,984 . This number does not include 14,745,093 shares of Common Stock issuable upon the exercise of pre-funded warrants (which are immediately exercisable at an exercise price of $0.001 per share of Common Stock, subject to beneficial ownership limitations). See Note 7\u2014 Stockholders' Equity to the Registrant's unaudited condensed consolidated financial statements. Table of Con",
+   "d in the period 501,341 \u2014 \u2014 \u2014 \u2014 \u2014 Issuance of common stock, net of issuance costs $ 909 6,049,762 6 32,688 \u2014 \u2014 32,694 Exercise of pre-funded warrants 6,526,508 7 ( 7 ) \u2014 \u2014 \u2014 Stock-based compensation \u2014 \u2014 4,156 \u2014 \u2014 4,156 Other comprehensive loss \u2014 \u2014 \u2014 ( 52 ) \u2014 ( 52 ) Net loss \u2014 \u2014 \u2014 \u2014 ( 44,142 ) ( 44,142 ) Balances as of March 31, 2026 162,501,717 162 1,165,983 ( 81 ) ( 961,531 ) 204,533 Exercise of stock opt",
+   "k options 179,664 1 563 \u2014 \u2014 564 Issuance of common stock, net of issuance costs $ 1,150 5,734,361 6 31,007 \u2014 \u2014 31,013 Exercise of pre-funded warrants 5,998,871 6 ( 6 ) \u2014 \u2014 \u2014 Issuance of common stock per Employee Stock Purchase Plan purchase 189,585 \u2014 487 \u2014 \u2014 487 Stock-based compensation \u2014 \u2014 4,813 \u2014 \u2014 4,813 Other comprehensive loss \u2014 \u2014 \u2014 ( 1 ) \u2014 ( 1 ) Net loss \u2014 \u2014 \u2014 \u2014 ( 55,348 ) ( 55,348 ) Balances as of Ju",
+   "f stock options 105,137 \u2014 398 \u2014 \u2014 398 Issuance of common stock, net of issuance costs $ 103 485,754 \u2014 2,516 \u2014 \u2014 2,516 Exercise of pre-funded warrants 14,897,630 15 ( 15 ) \u2014 \u2014 \u2014 Stock-based compensation \u2014 \u2014 5,110 \u2014 \u2014 5,110 Other comprehensive loss \u2014 \u2014 \u2014 ( 72 ) \u2014 ( 72 ) Net loss \u2014 \u2014 \u2014 \u2014 ( 51,218 ) ( 51,218 ) Balances as of September 30, 2026 190,092,719 $ 190 $ 1,210,856 $ ( 154 ) $ ( 1,068,097 ) $ 142,795 S",
+   "r amounts included in the measurement of lease liability $ 3,909 $ 2,518 Non-cash investing and financing activities: Exercise of pre-funded warrants $ 28 $ \u2014 Debt issuance costs included in accounts payable and accrued liabilities $ 179 $ \u2014 Deemed dividend on modification of common stock warrants $ \u2014 $ 1,857 See accompanying notes to unaudited condensed consolidated financial statements. 6 ANNEXON, INC. N",
+   " and consequently has not recorded related liabilities. 7. Stockholders' Equity Pre-Funded and Common Warrants The Company issued pre-funded warrants in connection with public offerings of common stock in July 2022, December 2023, June 2024 and November 2025. Each pre-funded warrant has an exercise price of $ 0.001 per share, does not expire and is immediately exercisable subject to beneficial ownership li"
+  ],
+  "debt_covenants": [
+   " other current liabilities 18,512 24,791 Operating lease liabilities, current 3,238 2,908 Total current liabilities 37,660 42,630 Term loan, non-current 49,340 \u2014 Operating lease liabilities, non-current 20,613 23,293 Total liabilities 107,613 65,923 Commitments and contingencies (Note 6) Stockholders' equity: Common stock 190 149 Additional paid-in capital 1,210,856 1,128,917 Accumulated other co",
+   "oyee Stock Purchase Plan purchases 487 182 Proceeds from the issuance of common stock 68,385 14,189 Proceeds from the issuance of term loan, net of debt discount 49,387 \u2014 Payment of financing costs ( 2,155 ) ( 660 ) Net cash provided by financing activities 117,295 13,776 (Decrease) increase in cash, cash equivalents and restricted cash ( 59,663 ) 89,919 Effect of exchange rate changes on cash, c",
+   " September 30, 2026 and 2025, the Company recognized no material realized gains or losses on financial instruments. The Company's term loan is not measured at fair value on a recurring basis. As of September 30, 2026, the Company's term loan of $ 49.3 million approximates fair value using Level 2 inputs, as the debt bears interest at a floating interest rate. 4. Balance Sheet Components Cash, Cas",
+   " LLC, as collateral agent, and Oxford Finance Credit Fund IV, LP, or collectively, Oxford. The Oxford Loan Agreement provides for term loans of up to an aggregate principal amount of $ 200.0 million to be funded in multiple tranches. The tranches include (i) a $ 50.0 million Term A Loan funded on July 30, 2026, (ii) a Term B Loan of up to $ 25.0 million available through September 30, 2027 upon a",
+   "6,087 2031 17,717 Total 52,500 Less: unamortized debt discount, issuance costs and other debt related adjustments ( 3,160 ) Total term loan, non-current $ 49,340 All obligations under the Oxford Loan Agreement are secured by a first-priority perfected lien on, and security interest in, substantially all present and future assets of the Company. The Oxford Loan Agreement includes customary affirma",
+   "ncludes noncash amortization of the debt discount and debt issuance costs and accretion of the final payment over the life of the term loan at an effective interest rate of 9.6 % . During the three and nine months ended September 30, 2026, interest expense was $ 0.8 million. 6. Commitments and Contingencies Leases The Company leases its offices and laboratory in Brisbane, California, under a ten-"
+  ],
+  "ownership": [
+   "oduct candidates and technologies; \u2022 timing and amount of any milestone, royalty or other payments due under any collaboration or license agreement; \u2022 future accounting pronouncements or changes in our accounting policies; \u2022 the timing and success or failure of preclinical studies and clinical trials for our product candidates or competing product candidates, or any other change in the competitive landsc",
+   "tual property that are necessary or useful for our business, and we may enter into additional licenses in the future. Under these license agreements, we are or may become obligated to pay the licensor fees, which may include annual license fees, milestone payments, royalties, a percentage of revenues associated with the licensed technology and a percentage of sublicensing revenue. These fees may be signi",
+   "e products in those countries. We may license our trademarks and trade names to third parties, such as distributors. Though these license agreements may provide guidelines for how our trademarks and trade names may be used, a breach of these agreements or misuse of our trademarks and tradenames by our licensees may jeopardize our rights in or diminish the goodwill associated with our trademarks and trade",
+   "andidates; \u2022 failure or discontinuation of any of our research and development programs; \u2022 the termination of any of our existing license agreements; \u2022 announcements relating to any future licensing, collaboration or development agreements; \u2022 delays in the commercialization of our current or any future product candidates; \u2022 public misperception regarding the use of our product candidates; \u2022 acquisitions ",
+   " number and characteristics of any additional product candidates we develop or acquire; \u2022 the timing and amount of any milestone, royalty and/or other payments we are required to make pursuant to our current or any future license or collaboration agreements; \u2022 the cost of manufacturing our lead product candidates or any future product candidates and any products we successfully commercialize; \u2022",
+   "ng or other arrangements and the financial terms of any such agreements, including the timing and amount of any future milestone, royalty or other payments due under any such agreement; \u2022 any product liability or other lawsuits related to our products; \u2022 the expenses needed to attract, hire and retain skilled personnel; \u2022 the costs associated with operating as a public company; \u2022 the costs invo"
+  ],
+  "timing": [
+   "nsafe, our business, financial condition, results of operations and prospects may be materially and adversely affected. Interim, \"top-line\" and preliminary data from studies or trials that we announce or publish from time to time may change as more data become available and are subject to audit and verification procedures that could result in material changes in the final data. From time to time",
+   "erification procedures that could result in material changes in the final data. From time to time, we publicly disclose interim, \"top-line\" or preliminary data from preclinical studies or clinical trials. Interim data are subject to the risk that one or more of the outcomes may materially change as more data become available. We also make assumptions, estimations, calculations and conclusions as",
+   "ay not have received or had the opportunity to fully and carefully evaluate all data when we publish such data. As a result, the \"top-line\" results that we report may differ from future results of the same studies, or different conclusions or considerations may qualify such results once additional data have been received and fully evaluated. \"Top-line\" or preliminary data also remain subject to ",
+   "res that may result in the final data being materially different from the preliminary data we previously published. As a result, \"top-line\" and preliminary data should be viewed with caution until the final data are available. From time to time, we also disclose interim data from our clinical studies. Interim data from clinical trials that we may complete are subject to the risk that one or more",
+   "y materially change as patient enrollment continues and more patient data become available. Adverse differences between interim, \"top-line\" or preliminary data and final data could significantly harm our business prospects. 41 Further, others, including regulatory agencies, may not accept or agree with our assumptions, estimates, calculations, conclusions or analyses or may interpret or weigh th",
+   "o future decisions, conclusions, views, activities or otherwise regarding a particular product candidate or our business. If the \"top-line,\" preliminary or interim data that we report differ from final results, or if others, including regulatory authorities, disagree with the conclusions reached, our ability to obtain approval for, and commercialize, product candidates may be harmed, which could"
+  ],
+  "annual_ownership": [
+   "roinflammatory diseases of the body, brain and eye. We hold worldwide development and commercialization rights, including through exclusive licenses, to all of our product candidates, which allows us to strategically maximize value from our product portfolio over time. Our patent portfolio includes patent protection for our targeted immunotherapy platform and each of our product candidates. 2 Our Pipelin",
+   "ing the value of our product candidates . We currently hold worldwide development and commercialization rights, including through exclusive licenses, to all of our product candidates. We have secured broad intellectual property protection for our targeted immunotherapy platform and intend to leverage our intellectual property and know-how to protect and enhance our leading position in developing novel th",
+   "ocesses of making, formulation and dosing regimens. We hold worldwide development and commercialization rights, including through exclusive licenses, to all of our product candidates, which allows us to strategically maximize value from our product portfolio over time. Our patent portfolio includes patent protection for our targeted immunotherapy platform and each of our product candidates. As of March 1",
+   "rs\u2014Risks Related to Our Intellectual Property.\" Sales and Marketing We hold worldwide commercialization rights, including through exclusive licenses, to our product candidates. Given our stage of development, we have established a small commercial organization and have not established distribution capabilities. Should any of our product candidates be approved for commercialization, we intend to develop a",
+   "oduct candidates and technologies; \u2022 timing and amount of any milestone, royalty or other payments due under any collaboration or license agreement; \u2022 future accounting pronouncements or changes in our accounting policies; \u2022 the timing and success or failure of preclinical studies and clinical trials for our product candidates or competing product candidates, or any other change in the competitive landsc",
+   "tual property that are necessary or useful for our business, and we may enter into additional licenses in the future. Under these license agreements, we are or may become obligated to pay the licensor fees, which may include annual license fees, milestone payments, royalties, a percentage of revenues associated with the licensed technology and a percentage of sublicensing revenue. These fees may be signi"
+  ],
+  "annual_debt_covenants": [],
+  "annual_atm_shelf": [
+   "for additional financing and our ability to obtain additional capital; \u2022 the potential future sales of our common stock under our at-the-market offering program; \u2022 our future financial or operating performance; \u2022 developments and projections relating to our competitors and our industry, including competing products; and \u2022 our plans, objectives, expectations and initiations and any other statements th",
+   "ime through TD Cowen, at our option, shares of our common stock having an aggregate offering price of up to $150 million under an at-the-market offering program. We will be required to seek additional funding in the future and currently intend to do so through public or private equity offerings or debt financings, credit or loan facilities, collaborations or a combination of one or more of these fund",
+   "ement with TD Cowen, as sales agent, pursuant to which we sold approximately $66.7 million of shares of our common stock under an at the market offering program as of the date of this Annual Report on Form 10-K. In March 2026, we entered into a new sales agreement with TD Cowen, as sales agent, pursuant to which we may issue and sell shares of our common stock for an aggregate maximum offering price ",
+   " which we may issue and sell shares of our common stock for an aggregate maximum offering price of up to $150 million under a new at-the-market offering program. In addition, in December 2023, June 2024, and November 2025, we closed financings which included the sale of pre-funded warrants or common warrants to purchase shares of our common stock. Until exercised, the shares issuable upon the exercis",
+   "5 38,543,577 Issued \u2014 3,750,000 $ 0.001 Expired (1,226,993 ) \u2014 $ 5.807 Balances as of December 31, 2025 6,877,622 42,293,577 2026 At the Market (ATM) Program Pursuant to the 2026 Sales Agreement, we may offer and sell, from time to time through TD Cowen, at our option, shares of our common stock having an aggregate offering price of up to $150.0 million (the \"ATM Shares\"). The sales of the ATM Shares",
+   "p to $150.0 million (the \"ATM Shares\"). The sales of the ATM Shares will be made by any method permitted that is deemed to be an \"at-the-market\" equity offering as defined in Rule 415(a)(4) promulgated under the Securities Act, including sales made directly on or through the Nasdaq Global Select Market. We agreed to pay TD Cowen a commission of up to 3.0% of the aggregate gross proceeds from any ATM "
+  ],
+  "drug_mentions": [
+   " advancing two late-stage registrational programs, tanruprubart toward our first approval in Guillain-Barr\u00e9 Syndrome, or GBS, and vonaprument toward pivotal data in dry age-related macular degeneration, or AMD, with geographic atrophy, or GA, as well as developing ANX1502, a novel oral small molecule for autoimmune conditions. Tanruprubart Tanruprubart is an investigational targeted immunotherapy d",
+   "al of reaching alignment on our submission of a biologics license application, or BLA, anticipated in the fourth quarter of 2026. Vonaprument Vonaprument is an investigational neuroprotective inhibitor of C1q and the classical complement cascade delivered intravitreally 18 for GA, a leading cause of blindness affecting more than eight million people worldwide. There are no approved therapies for GA",
+   " affecting more than eight million people worldwide. There are no approved therapies for GA targeting the preservation of vision. Vonaprument is the only investigational therapy in GA to show significant vision preservation on assessments of best corrected visual acuity, or BCVA, and low luminance visual acuity, demonstrating significant protection from vision loss in both normal and low light cond",
+   ", as well as significant preservation of central retinal photoreceptors necessary for visual acuity. In the Phase 2 ARCHER trial, vonaprument also reduced risk of 15-letter vision loss by more than 70%. The global, sham-controlled, double-masked Phase 3 ARCHER II trial is ongoing in 659 patients with GA. ARCHER II is designed to demonstrate clinically meaningful vision protection at Months 15 and 2",
+   "r things, we believe longer follow-up provides greater potential for sustained treatment benefit and increased separation between vonaprument treatment and sham over time. ARCHER II enrolled a patient population similar to Phase 2, which showed consistent, dose-dependent vision protection across a broad spectrum of disease. Notably, ARCHER II is larger and longer in duration and better powered than",
+   "ed closely with projections. We have established a global registration path with the FDA and EMA, which supports the potential of vonaprument to be the first treatment approved in both Europe and the U.S. for the protection of vision in patients with GA. The ARCHER II single overall study will be analyzed for EU registration and allocated into two pre-defined sub-studies that will be analyzed for U",
+   "yses, is expected in the third quarter of 2027. Upon completion of Month 24, all patients will have the option to receive monthly vonaprument treatment in the open-label extension (OLE) study, designed to evaluate the longer-term profile of vonaprument for inclusion in the label. Vonaprument is the first and only therapeutic candidate for the treatment of GA to receive Priority Medicine, or PRIME, ",
+   "medicines that may offer a major therapeutic advantage over existing treatments or benefit to patients without treatment options. Vonaprument was also selected by the EMA for the Product Development Coordinator Pilot launched in July 2025 to help PRIME designation holders efficiently navigate regulatory interactions including expedited scientific advice, MAA submission readiness activities, and ad-"
+  ]
+ }
+}

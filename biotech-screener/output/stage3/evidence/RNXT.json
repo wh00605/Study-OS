@@ -1,0 +1,138 @@
+{
+ "ticker": "RNXT",
+ "cik": 1574094,
+ "sec_name": "RenovoRx, Inc.",
+ "docs": {
+  "periodic": {
+   "form": "10-Q",
+   "accession": "0001193125-26-449910",
+   "filing_date": "2026-11-05",
+   "report_date": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1574094/000119312526449910/rnxt-20260930.htm",
+   "text_path": "raw/stage3/text/1574094_0001193125-26-449910.txt"
+  },
+  "annual": {
+   "form": "10-K/A",
+   "accession": "0001193125-26-227256",
+   "filing_date": "2026-05-15",
+   "report_date": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1574094/000119312526227256/rnxt-20251231.htm",
+   "text_path": "raw/stage3/text/1574094_0001193125-26-227256.txt"
+  }
+ },
+ "facts_retrieved_at": "2026-12-19T21:53:40Z",
+ "burn": {
+  "balance_date": "2026-09-30",
+  "ocf_ytd": -9115000,
+  "ocf_ytd_period": "2026-01-01..2026-09-30",
+  "ocf_q": -2539000,
+  "ocf_q_how": "derived 2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30",
+  "ocf_q_accn": "0001193125-26-449910",
+  "ocf_ttm": -12135000,
+  "ttm_quarters": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "quarters": {
+   "2026-09-30": -2539000,
+   "2026-06-30": -2867000,
+   "2026-03-31": -3709000,
+   "2025-12-31": -3020000
+  }
+ },
+ "cash": {
+  "cash": 10404000,
+  "cash_tag": "CashAndCashEquivalentsAtCarryingValue",
+  "cash_accn": "0001193125-26-449910",
+  "sti": 0.0,
+  "sti_tag": "",
+  "sti_all": {}
+ },
+ "xbrl_in_text": {
+  "cash": true,
+  "sti": false,
+  "ocf_ytd": true
+ },
+ "trials": [
+  {
+   "nct_id": "NCT03257033",
+   "bucket": "industry-led",
+   "sponsor_raw": "RenovoRx",
+   "primary_completion_date": "2027-06",
+   "primary_completion_type": "ESTIMATED",
+   "interventions": "Gemcitabine | nab-paclitaxel | RenovoCath",
+   "conditions": "Locally Advanced Pancreatic Cancer",
+   "flags_stage1": "",
+   "flags_stage2": ""
+  }
+ ],
+ "snippets": {
+  "liquidity": [],
+  "going_concern": [
+   "The accompanying unaudited condensed interim financial statements have been prepared assuming that the Company will continue as a going concern and has reviewed the relevant conditions and events surrounding its ability to continue as a going concern including among others: historical losses, projected future results, negative cash flows from operations, including cash requirements for the upcoming y",
+   "nd adverse impact on our operations. Our condensed interim financial statements as of September 30, 2026, have been prepared on a going concern basis and do not include any adjustments that may result from the outcome of this uncertainty. Based on our operating plans, we expect that our current cash and cash equivalents as of the date of this Report will be sufficient to fund our operating, investing",
+   "uired to delay, limit, reduce or terminate development or future commercialization efforts, and we may be unable to continue as a going concern. If we are unable to continue as a going concern, we might have to liquidate our assets and the value we receive for our assets in liquidation or dissolution could be significantly lower than the values reflected in our condensed interim financial statements,",
+   "e accompanying unaudited condensed interim financial statements have been prepared assuming that we will continue to operate as a going concern, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. The accompanying unaudited condensed interim financial statements do not reflect any adjustments relating to the recoverability a",
+   "ng to the recoverability and reclassification of assets and liabilities that might be necessary if we are unable to continue as a going concern. Sources of Liquidity Since our inception, we have been primarily a clinical stage company working on the development of IAG, and our principal sources of liquidity have been for the financing transactions we have undertaken as described above. In 2024, we ma",
+   " efforts or collaboration efforts. Moreover, if we do not obtain adequate and timely funding, we may not be able to continue as a going concern. \u2022 We may consider strategic alternatives in order to maximize stockholder value, including financing, strategic alliances, and licensing arrangements. We may not be able to identify or consummate any suitable strategic alternatives and any consummated strate"
+  ],
+  "runway_statement": [
+   "his review and the Company's current financial condition, the Company has concluded its current cash and cash equivalents will be sufficient to fund its operations through at least the next 12 months from the issuance of these condensed interim financial statements. 2. Summary of Significant Accounting Policies Basis of Presentation and Unaudited Condensed Interim Financial Information The accompanying un",
+   "rtainty. Based on our operating plans, we expect that our current cash and cash equivalents as of the date of this Report will be sufficient to fund our operating, investing and financing cash flow needs at least the next 12 months from the date of issuance of this report (i.e., into the second half of 2027), assuming our commercial strategy and our development programs advance as currently contemplated. "
+  ],
+  "atm_shelf": [
+   "ded by other public reporting companies in which they hold equity interests. We are also a \"smaller reporting company,\" meaning that the market value of our stock held by non-affiliates plus the proposed aggregate amount of gross proceeds to us is less than $700.0 million and our annual revenue is less than $100.0 million during the most recently completed fiscal year. We may continue to be a smaller",
+   "r of 2026 being a record revenue quarter for us. We consider customer purchase orders, which in some cases are governed by master sales agreements or standard terms and conditions, to be the contracts with a customer. Our contracts with customers typically contain a single performance obligation, which is the delivery of the RenovoCath device. We recognize revenue from sales of products at the point in",
+   "2026, the Company filed on Form RW, requesting SEC consent to the withdrawal of the Company's universal Registration Statement on Form S-3 filed on November 14, 2025. Such Registration Statement was never declared effective, and no securities were sold in connection under such Registration Statement. The Company will reconsider filing a new universal Form S-3 to allow the Company to access capit"
+  ],
+  "warrants_converts": [
+   "ction with the March 2026 Offering, the Company sold to the Investors an aggregate of: (i) 8,438,790 shares of common stock, (ii) pre-funded warrants to purchase an aggregate of 2,200,000 shares of common stock and (iii) revenue milestone warrants (with an exercise price per share of $ 1.751 for the Institutional Investors and $ 1.9326 for the Insiders) to purchase an aggregate of 5,319,392 shares of commo",
+   "f December 31, 2025 24,991,784 $ 2.3900 2.47 $ 59,802 Issued in March 2026 to: Milestone Warrants 5,319,392 $ 1.7549 2.50 $ 9,335 Pre-funded Warrants 2,200,000 $ 0.0001 - - Exercise ( 3,350,532 ) $ 1.2157 - $ ( 4,073 ) Expired ( 6,968,177 ) $ 5.0448 - $ ( 35,153 ) Outstanding as of September 30, 2026 22,192,467 $ 1.3478 2.18 $ 29,911 10. Income Taxes The Company had no income tax expense for the nine month",
+   "nt offering to 15 accredited investors, of which 5 were insider investors, and issued 8,438,790 shares of common stock, 2,200,000 pre-funded warrants, and 5,319,392 revenue milestone warrants, representing 50% warrant coverage. The revenue milestone warrants have an exercise price equal to two times (2x) the purchase price paid for the shares of common stock in the offer, and they expire on the earlier of:",
+   "288 . During August and S eptember 2026, given a rise in the prevailing market prices for the Company's common stock, outstanding warrants to purchase an aggregate of 2,858,609 shares of the Company's common stock were exercised for cash by the holders thereof (excluding warrants to purchase 491,923 shares of the Company's common stock that were exercised on a cashless basis). As of September 30, 2026, thes",
+   "stock warrants exercises generated gross proceeds of approximately $ 3.5 million. In April 2026, the April 2024 two-year Series B warrants to purchase up to an aggregate of 3,956,182 shares of common stock expired. During July 2026, 225,000 performance-based warrants for Medical Murray expired. The initial warrants became exercisable over time in tranches and was contingent upon the achievement of specific ",
+   "duct candidates. We have historically financed our operations primarily through private and public sales of our equity (including warrants to purchase common stock). To raise additional capital, we may seek to sell additional equity and/or debt securities, obtain a credit facility or other loan or enter into collaborations, licenses or other similar arrangements, which we may not be able to do on favorable "
+  ],
+  "debt_covenants": [
+   "ts to purchase common stock). To raise additional capital, we may seek to sell additional equity and/or debt securities, obtain a credit facility or other loan or enter into collaborations, licenses or other similar arrangements, which we may not be able to do on favorable terms, or at all. Our ability to obtain additional financing will be subject to a number of factors, including market conditions, f",
+   " purchase warrants), debt financings and collaborations, licensing agreements or other similar arrangements. We currently have no credit facility or committed sources of capital. To the extent that we raise additional capital through equity or debt, the ownership interests of our stockholders will be diluted and the terms of these securities may include liquidation or other preferences that adversely a"
+  ],
+  "ownership": [
+   "e additional capital through debt financings, private or public equity financings, exercise of outstanding common stock warrants, license agreements, collaborative agreements or other arrangements with other companies, or other sources of financing. There can be no assurance that such financing will be available if and when needed or will be at terms acceptable to the Company. The inability to raise capi",
+   "ired capital as needed through debt financings, private or public equity financings, potential exercises of outstanding warrants, license agreements, collaborative agreements or other arrangements with other companies, or other sources of financing. There can be no assurance that such financing will be available as and when needed or will be at terms acceptable to us. Our inability to raise capital as an",
+   "l of IAG is not guaranteed and may never be obtained. We may also pursue other revenue-generating strategies such as licensing or collaboration agreements. No assurances can be made that we will pursue these strategies, and even if we do, there is a risk that we will be unable to generate revenue from such activities. We believe we will be able to continue to raise additional required capital as needed through"
+  ],
+  "timing": [
+   " tolerability compared to the standard of care, systemic (intravenous) chemotherapy gemcitabine + Abraxane. We anticipate initial top-line data from TIGeR-PaC in the second half of 2027, and expect the data readout to support and potentially expand current clinical adoption of TAMP by providing more rigorous evidence on tolerability and reduced side effects. The trial may also show whether TAMP "
+  ],
+  "annual_ownership": [
+   "ms of intellectual property infringement, misappropriation or other violations against us may require us to enter into royalty or license agreements with third parties that may not be available on acceptable terms, if at all. We may also be subject to injunctions against the further development and use of our technology, which could materially adversely affect our business, prospects and financial condit",
+   "advantages that we or our collaborators may have or attain; or \u2022 adversely affect the receipt of potential milestone payments and royalties from collaborators, if any, from the sale of our products or product revenues in the future. 12 Furthermore, any regulatory approvals, if granted, may later be withdrawn. If we or our collaborators fail to comply with applicable regulatory requirements at any",
+   "ticular product candidate, we may relinquish valuable rights to that product candidate through collaboration, licensing, or other royalty arrangements in cases in which it would have been more advantageous for us to retain sole development and commercialization rights to the product candidate. If the manufacturers upon whom we rely fail to produce our product candidates, in the volumes that we ",
+   " pursue any patent litigation to its conclusion because we currently do not generate revenues other than licensing, milestone and royalty income. We cannot rely solely on our current patents to be successful. The standards that the USPTO and foreign patent office's use to grant patents, and the standards that U.S. and foreign courts use to interpret patents, are not the same, are not always app",
+   "rty rights could seek either an injunction prohibiting our sales, or, with respect to our sales, an obligation on our part to pay royalties and/or other forms of compensation. Even if we are able to obtain a license, agreements we may enter into in the future, if any, may not provide exclusive rights to use certain intellectual property and technology retained by the collaborator in all relevant ",
+   "a variety of means, including through public or private equity, debt financings or other sources, including up-front payments and milestone payments from strategic collaborations. For example, we have filed an omnibus shelf registration statement on Form S-3 that provides for aggregate offerings of up to $50 million of our securities subject to various limitations, including limited sales in any twelve-mo"
+  ],
+  "annual_debt_covenants": [
+   "es as well as debt financing. To raise additional capital, we may seek to sell additional equity and/or debt securities, obtain a credit facility or other loan or enter into collaborations, licenses or other similar 6 arrangements, which we may not be able to do on favorable terms, or at all. For example, we have filed an omnibus shelf registration statement on Form S-3 that provides for aggregate offe"
+  ],
+  "annual_atm_shelf": [
+   "other similar 6 arrangements, which we may not be able to do on favorable terms, or at all. For example, we have filed an omnibus shelf registration statement on Form S-3 that provides for aggregate offerings of up to $50.0 million of our securities subject to various limitations, including limited sales in any twelve-month period while we are subject to the \"baby-shelf\" rules. We also have filed a regist",
+   "stock or other securities by us, our insiders or our other stockholders, including pursuant to the existing primary and secondary shelf registration statements that we have filed with the SEC; \u2022 expiration of market standoff or lock-up agreements; \u2022 trading volume of our common stock; \u2022 fluctuations in interest rates and inflation rates; \u2022 general economic, industry and market conditions; \u2022 health epidemi",
+   " sources, including up-front payments and milestone payments from strategic collaborations. For example, we have filed an omnibus shelf registration statement on Form S-3 that provides for aggregate offerings of up to $50 million of our securities subject to various limitations, including limited sales in any twelve-month period while we are subject to the \"baby-shelf\" rules. To the extent that we raise a",
+   "r common stock in the public markets, or the perception that such sales could occur as a result of our utilization of a universal shelf registration statement or otherwise could depress the market price of our common stock and impair our ability to raise capital through the sale of additional equity securities. Notably, we have registered for public resale in the very near term all of the shares of common"
+  ],
+  "drug_mentions": [
+   "address significant unmet medical needs, with a focus on difficult-to-treat tumors. The Company is also evaluating intra-arterial gemcitabine (known as \"IAG\") delivered via RenovoCath using RenovoRx's Trans-Arterial Micro-Perfusion (TAMP\u2122) platform as a novel drug-device product candidate for difficult-to-treat locally advanced pancreatic cancer (\"LAPC\"). The Company's patented TAMP platform, enabl",
+   " and investigator-initiated trials (\"IITs\") in borderline resectable and metastatic pancreatic cancer, use of other agents beyond gemcitabine (the chemotherapy being used in the TIGeR-PaC study), and use of TAMP in other solid tumors. In the second quarter of 2026, the Company began supporting a new IIT study for cholangiocarcinoma, or bile duct cancer, with institutional review board (\"IRB\") submi",
+   "gned to address significant unmet medical needs, with a focus on difficult-to-treat tumors. We are also evaluating intra-arterial gemcitabine (known as \"IAG\") delivered via RenovoCath using RenovoRx's Trans-Arterial Micro-Perfusion (TAMP\u2122) platform as a novel drug-device product candidate for difficult-to-treat locally advanced pancreatic cancer (\"LAPC\"). Our patented TAMP platform , utilizing Reno",
+   "study is overall survival. TIGeR-PaC is designed to evaluate whether our patented method of targeted delivery of the chemotherapy gemcitabine improves patient survival, safety, and tolerability compared to the standard of care, systemic (intravenous) chemotherapy gemcitabine + Abraxane. We anticipate initial top-line data from TIGeR-PaC in the second half of 2027, and expect the data readout to sup",
+   "hile potentially reducing systemic exposure. More specifically, TIGeR-PaC is studying the intra-arterial (\"IA\") administration of gemcitabine to treat LAPC following stereotactic body radiation therapy (\"SBRT\"). The study compares the treatment of LAPC using IA delivery of gemcitabine with RenovoCath versus systemic, standard of care, intravenous (i.e., systemic) administration of gemcitabine and n",
+   "tients treated with current standard of care. Patients also had greater than 65% reduction in adverse events with RenovoCath with gemcitabine vs. standard of care. In terms of our IIT's, in October 2026, the first patient was treated in PRISM-TAMP, an IIT led by researcher at the University of Vermont (UVM). The trial is evaluating gemcitabine delivered through the TAMP platform, enabled by RenovoC",
+   "product) are unproven, uncertain and involve a substantial degree of risk. Our first drug/device product candidate consists of IA gemcitabine in combination with RenovoCath (which we call IAG). The FDA has determined that IAG will be regulated as, and if approved we expect will be reimbursed as, a new oncology drug product. To date, we have not obtained marketing approval for IAG or any other drug/",
+   "candidates, we may never receive such designations. Our lead product candidate utilizes RenovoCath with the existing chemotherapy gemcitabine and received Orphan Drug Designation for pancreatic cancer and bile duct cancer, which provides 7 years of market exclusivity upon approval by the FDA. Under the Orphan Drug Act, the FDA may designate a drug product as an orphan drug if it is intended to trea"
+  ]
+ }
+}

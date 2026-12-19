@@ -1,0 +1,151 @@
+{
+ "ticker": "EYPT",
+ "cik": 1314102,
+ "sec_name": "EyePoint, Inc.",
+ "docs": {
+  "periodic": {
+   "form": "10-Q",
+   "accession": "0001193125-26-458319",
+   "filing_date": "2026-11-12",
+   "report_date": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526458319/eypt-20260930.htm",
+   "text_path": "raw/stage3/text/1314102_0001193125-26-458319.txt"
+  },
+  "annual": {
+   "form": "10-K",
+   "accession": "0001193125-26-093917",
+   "filing_date": "2026-03-05",
+   "report_date": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526093917/eypt-20251231.htm",
+   "text_path": "raw/stage3/text/1314102_0001193125-26-093917.txt"
+  }
+ },
+ "facts_retrieved_at": "2026-12-19T21:53:31Z",
+ "burn": {
+  "balance_date": "2026-09-30",
+  "ocf_ytd": -229713000,
+  "ocf_ytd_period": "2026-01-01..2026-09-30",
+  "ocf_q": -86816000,
+  "ocf_q_how": "derived 2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30",
+  "ocf_q_accn": "0001193125-26-458319",
+  "ocf_ttm": -294760000,
+  "ttm_quarters": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "quarters": {
+   "2026-09-30": -86816000,
+   "2026-06-30": -62348000,
+   "2026-03-31": -80549000,
+   "2025-12-31": -65047000
+  }
+ },
+ "cash": {
+  "cash": 83206000,
+  "cash_tag": "CashAndCashEquivalentsAtCarryingValue",
+  "cash_accn": "0001193125-26-458319",
+  "sti": 35007000,
+  "sti_tag": "MarketableSecuritiesCurrent",
+  "sti_all": {
+   "MarketableSecuritiesCurrent": 35007000
+  }
+ },
+ "xbrl_in_text": {
+  "cash": true,
+  "sti": true,
+  "ocf_ytd": true
+ },
+ "trials": [
+  {
+   "nct_id": "NCT07449923",
+   "bucket": "industry-led",
+   "sponsor_raw": "EyePoint Pharmaceuticals, Inc.",
+   "primary_completion_date": "2027-10",
+   "primary_completion_type": "ESTIMATED",
+   "interventions": "EYP-1901 | Aflibercept (2.0 mg)",
+   "conditions": "Diabetic Macular Edema | DME | Diabetic Macular Edema (DME)",
+   "flags_stage1": "",
+   "flags_stage2": ""
+  },
+  {
+   "nct_id": "NCT07449936",
+   "bucket": "industry-led",
+   "sponsor_raw": "EyePoint Pharmaceuticals, Inc.",
+   "primary_completion_date": "2027-10",
+   "primary_completion_type": "ESTIMATED",
+   "interventions": "EYP-1901 | Aflibercept (2.0 mg)",
+   "conditions": "Diabetic Macular Edema | DME | Diabetic Macular Edema (DME)",
+   "flags_stage1": "",
+   "flags_stage2": ""
+  }
+ ],
+ "snippets": {
+  "liquidity": [
+   " \u2022 our expectations regarding the timing and clinical development of our other pipeline product candidates; \u2022 our belief that our cash, cash equivalents, and investments in marketable securities of $118.2 million at September 30, 2026, coupled with the additional $10.1 million raised pursuant to the ATM Facility subsequent to September 30, 2026, and with anticipated operational adjustments, will enable us to fund operations into late Q3 2027, and our plans to continue",
+   "e issue costs, including sales agent commissions, totaled $0.3 million. Future Funding Requirements At September 30, 2026, we had cash, cash equivalents, and investments in marketable securities of $118.2 million. We expect that our cash, cash equivalents, and investments in marketable securities, coupled with the additional $10.1 million raised pursuant to the ATM Facility subsequent to September 30, 2026, and with anticipated operational adjustments, will enable us "
+  ],
+  "going_concern": [
+   " plan and accompanying reduction in force, and competing technological and market developments. These conditions and events raise substantial doubt about the Company's ability to continue as a going concern. In response to these conditions and events, the Company plans to seek additional funding through a combination of equity offerings, government or private-party grants, debt financings, or other capit",
+   " commercialization efforts, which could adversely affect its business prospects. Accordingly, management's plans do not alleviate substantial doubt about the Company's ability to continue as a going concern. The accompanying condensed consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classificati",
+   " plan and accompanying reduction in force, and competing technological and market developments. These conditions and events raise substantial doubt about the Company's ability to continue as a going concern. The amount of additional capital we will require will be influenced by many factors, including, but not limited to: 1. the scope, progress, results, and costs of clinical trials of DURAVYU for DME; 2",
+   " commercialization efforts, which could adversely affect our business prospects. Accordingly, management's plans do not alleviate substantial doubt about our ability to continue as a going concern. 28 Our condensed consolidated statements of historical cash flows are summarized as follows (in thousands): Nine Months Ended September 30, 2026 2025 Change Cash flows from operating activities: Net loss $ (27",
+   " FINANCING POSITION AND OUR CAPITAL RESOURCES There is uncertainty regarding our ability to raise additional capital and there is substantial doubt regarding our ability to continue as a going concern. Our unaudited financial statements have been prepared under the assumption that we will continue as a going concern. However, we have concluded that there is substantial doubt about our ability to continue",
+   ", Massachusetts and has a commercial manufacturing facility in Northbridge, Massachusetts. Liquidity and Ability to Continue as a Going Concern The accompanying condensed consolidated financial statements are prepared in accordance with generally accepted accounting principles applicable to a going concern, which contemplates the realization of assets and the satisfaction of liabilities in the normal"
+  ],
+  "runway_statement": [],
+  "atm_shelf": [
+   " Less imputed interest ( 19,767 ) Total $ 21,756 8. Stockholders' Equity ATM Facility In August 2020, the Company entered into an at-the-market facility (the ATM Facility) with Cantor Fitzgerald & Co (Cantor). Pursuant to the ATM Facility, the Company may, at its option, offer and sell shares of its common stock from time to time, through or to Cantor, acting as sales agent. The Company pays Cantor a",
+   "ents, royalty income and other fees received from collaboration partners. Financing Activities In August 2020, we entered into an at-the-market facility (the ATM Facility) with Cantor Fitzgerald & Co (Cantor). Pursuant to the ATM Facility, we may, at our option, offer and sell shares of its common stock from time to time, through or to Cantor, acting as sales agent. We will pay Cantor a commission of"
+  ],
+  "warrants_converts": [
+   "cluding sales agent commissions, totaled $ 0.3 million. Warrants to Purchase Common Shares The Company issued 3,272,727 shares of pre-funded warrants (PFWs) to purchase common stock, in connection with the November 2021 underwritten public offering. On April 18, 2024, 2,181,818 PFWs were exercised in full as a cashless exercise, resulting in a net issuance of 2,180,776 shares of common stock . The Company "
+  ],
+  "debt_covenants": [
+   "s to further finance our operating cash needs through a combination of some, or all, of the following: equity and debt offerings, loan agreements, collaborations, strategic alliances and/or other transactions. Any additional fundraising efforts may divert our management from their day-to-day activities, which may compromise our ability to develop and commercialize our product candidate. If we issue ad"
+  ],
+  "ownership": [
+   "lion during the three and nine months ended September 30, 2025, respectively. Ocumension Therapeutics The Company entered into an Exclusive License Agreement on November 2, 2018, as amended by a Memorandum of Understanding dated March 1, 2019, a Memorandum of Understanding dated August 18, 2020, a Supply and Quality Agreement on February 19, 2019 and a Memorandum of Understanding on August 26, 2024. Purs",
+   " August 26, 2024. Pursuant to the license agreement and Memorandum of Understanding signed with the Company, Ocumension has: \u2022 An exclusive license for the development and commercialization of its three-year micro insert using the Durasert \u00ae technology for the treatment of posterior segment uveitis of the eye (YUTIQ \u00ae in the U.S.) in Mainland China, Hong Kong, Macau, and Taiwan at its own cost and expens",
+   " expense in return for royalties based on sales with the Company supplying products for clinical trials and commercial sale; \u2022 An exclusive license for the development and commercialization in Mainland China, Hong Kong, Macau, and Taiwan of DEXYCU \u00ae for the treatment of post-operative inflammation following ocular surgery at its own cost and expense in return for royalties based on sales with the Company",
+   "2026 2025 2026 2025 Revenues: Product sales, net $ 528 $ 582 $ 995 $ 1,297 License and collaboration agreements 49 150 695 16,531 Royalty income 179 234 269 12,923 Total revenues 756 966 1,959 30,751 Operating expenses: Cost of sales 523 721 1,056 1,691 Research and development 81,670 47,754 237,427 161,825 Sales and marketing 31 26 65 96 General and administrative 15,409 14,490 44,894 40,228 T",
+   "erations have been financed primarily through sales of equity securities, issuance of debt, and license fees, milestone payments, royalty income, and other consideration received from collaboration partners. The Company anticipates that it will continue to incur losses as it researches and develops its product candidates and does not expect revenues to generate sufficient funding to sustain its",
+   "f adopting this ASU on its consolidated financial statements and disclosures. 3. Revenue License and Collaboration Agreements and Royalty Income ANI Product Rights Agreement (PRA) and Commercial Supply Agreement On May 17, 2023 , the Company entered into a PRA with ANI Pharmaceuticals, Inc. (ANI). Under the PRA, the Company granted to ANI an exclusive and sublicensable right and license (the Li"
+  ],
+  "timing": [
+   "mediated retinal diseases combining vorolanib, a selective and patent-protected tyrosine kinase inhibitor (TKI) with Durasert E\u2122. Topline data from the LUGANO and LUCIA clinical trials were announced on August 17, 2026 and October 19, 2026, respectively. Both trials did not meet the primary endpoint of non-inferiority change in best corrected visual acuity (BCVA) versus on-label aflibercept con",
+   "ricted stock units 1,530,078 1,478,038 Total 13,254,743 10,940,591 14. Subsequent Events On October 17, 2026, following review of topline results from LUCIA, the second pivotal Phase 3 clinical trial evaluating DURAVYU\u2122 for the treatment of wet AMD, the Board of Directors of the Company approved a strategic prioritization plan designed to reduce operating expenses and focus resources on the Com",
+   " patients enrolled, the initial data readout for the DME program in both studies is expected early in the fourth quarter of 2027. Topline data from the LUGANO and LUCIA trials for DURAVYU in wet AMD were announced in August 2026 and October 2026, respectively, where the primary endpoint of statistical non-inferiority in mean change in best corrected visual acuity (BCVA) versus on-label 2 mg afl",
+   " reviewing key learnings from the prior Phase 2 studies DAVIO 2 in wet AMD and VERONA in DME. \u2022 On October 19, 2026, we announced topline results from LUCIA, the second pivotal Phase 3 clinical trial of DURAVYU for the potential treatment of wet AMD. o In LUCIA, despite demonstrating visual improvement, DURAVYU did not achieve the primary endpoint of statistical non-inferiority in mean change i",
+   " 3 datasets to further assess next steps for DURAVYU as a potential treatment for wet AMD. \u2022 In October 2026, following review of topline results from LUCIA, the second pivotal Phase 3 clinical trial evaluating DURAVYU\u2122 for the treatment of wet AMD, the Board of Directors approved a strategic prioritization plan (the \"Prioritization\") designed to reduce operating expenses and focus resources on",
+   "ring the fourth quarter of 2026 and to be completed during the first half of 2027. R&D Updates \u2022 On August 17, 2026, we announced topline data for LUGANO, our first pivotal Phase 3 clinical trial evaluating DURAVYU for wet AMD. o Despite demonstrating visual acuity improvements for a majority of patients, LUGANO did not meet the primary endpoint in its full dataset; an ad hoc analysis excluding"
+  ],
+  "annual_ownership": [
+   "eyes free of supplemental aflibercept injections, and anatomical stability. DURAVYU Licenses In February 2020, we entered into an Exclusive License Agreement (Equinox License Agreement) with Equinox Science, LLC (Equinox), relating to vorolanib, the active ingredient in DURAVYU. Pursuant to this agreement, Equinox granted us an exclusive, sublicensable, royalty-bearing right and license to certain patent",
+   "here is no valid patent claim that covers a licensed product in a particular country. On May 2, 2022, the Company entered into an Exclusive License Agreement (the Betta License Agreement) with Betta Pharmaceuticals Co., Ltd. (Betta), an affiliate of Equinox. Under the Betta License Agreement, the Company granted to Betta an exclusive, sublicensable, royalty-bearing license under certain of the Company's ",
+   "between GRE Riverworks, LLC and EyePoint, Inc. 10-Q 05/08/25 10.1 Material Contracts - License and Collaboration Agreements 10.33 Exclusive License Agreement between EyePoint, Inc. and Equinox Science, LLC 10-K 03/16/20 10.32 10.34 Amendment #1 to Exclusive License Agreement, dated May 2, 2022, by and between EyePoint, Inc. and Equinox Sciences, LLC 10-Q 08/05/22 10.1 10.35 Exclusive License Agreement, d",
+   "orward. As a result, the Company terminated the RPA effective March 18, 2025. Ocumension Therapeutics The Company entered into an Exclusive License Agreement on November 2, 2018, as amended by a Memorandum of Understanding dated March 1, 2019, a Memorandum of Understanding dated August 18, 2020, a Supply and Quality Agreement on February 19, 2019 and a Memorandum of Understanding on August 26, 2024. Purs",
+   " August 26, 2024. Pursuant to the license agreement and Memorandum of Understanding signed with the Company, Ocumension has: \u2022 An exclusive license for the development and commercialization of its three-year micro insert using the Durasert \u00ae technology for the treatment of posterior segment uveitis of the eye (YUTIQ \u00ae in the U.S.) in Mainland China, Hong Kong, Macau, and Taiwan at its own cost and expens",
+   " expense in return for royalties based on sales with the Company supplying products for clinical trials and commercial sale; \u2022 An exclusive license for the development and commercialization in Mainland China, Hong Kong, Macau, and Taiwan of DEXYCU \u00ae for the treatment of post-operative inflammation following ocular surgery at its own cost and expense in return for royalties based on sales with the Company"
+  ],
+  "annual_debt_covenants": [
+   "e costs, including sales agent commissions, totaled approximately $ 0.4 million. Warrants to Purchase Common Shares Pursuant to a credit agreement, the Company issued a warrant to SWK to purchase (i) 40,910 shares of the Company's common stock on March 28, 2018, at an exercise price of $ 11.00 per share with a seven-year term and (ii) 7,773 shares of the Company's common stock on June 26, 2018, at an ex"
+  ],
+  "annual_atm_shelf": [
+   "ther commercial agreements may not be available on favorable terms, or at all. If we seek to sell our equity securities under our at-the-market (ATM) program or in another offering, we do not know whether and to what extent we will be able to do so, or on what terms. Further, the rules and regulations of the Nasdaq Stock Market LLC, (Nasdaq), require us to obtain stockholder approval for sales of our",
+   "ssions and other share issue costs totaled approximately $ 10.2 million. ATM Facility In August 2020, the Company entered into an at-the-market facility (the ATM Facility) with Cantor Fitzgerald & Co (Cantor). Pursuant to the ATM Facility, the Company may, at its option, offer and sell shares of its common stock from time to time, through or to Cantor, acting as sales agent. The Company will pay Cant",
+   "Sub, Inc., Icon Bioscience, Inc. and Shareholder Representative Services LLC 8-K 03/29/18 10.5 10.40 Controlled Equity OfferingSM Sales Agreement, dated August 5, 2020, by and between EyePoint, Inc. and Cantor Fitzgerald & Co . 8-K 08/05/20 1.1 19.1(a) Insider Trading Policy 21.1(a) Subsidiaries of EyePoint, Inc. 23.1(a) Consent of Independent Registered Public Accounting Firm, Deloitte & Touche LLP 31"
+  ],
+  "drug_mentions": [
+   "sert E\u2122 technology (Durasert E\u2122) for sustained intraocular drug delivery. The Company's lead product candidate, DURAVYU\u2122 1 (a/k/a EYP-1901), is an investigational sustained delivery treatment for vascular endothelial growth factor (VEGF) mediated retinal diseases combining vorolanib, a selective and patent-protected tyrosine kinase inhibitor (TKI) with Durasert E\u2122. Topline data from the LUGANO a",
+   " to sustain its operations in the near term. 8 1. DURAVYU\u2122 has been conditionally accepted by the FDA as the proprietary name for EYP-1901. DURAVYU is an investigational product candidate; it has not been approved by the FDA. FDA approval and the timeline for potential approval is uncertain. Based on current operating plans and excluding future external financing, the Company will not have suffi",
+   "erodible Durasert E\u2122 technology (Durasert E\u2122) for sustained intraocular drug delivery. Our lead product candidate, DURAVYU (a/k/a EYP-1901), is an investigational sustained delivery treatment for vascular endothelial growth factor (VEGF) mediated retinal diseases combining vorolanib, a selective and patent-protected tyrosine kinase inhibitor (TKI) with Durasert E\u2122. EyePoint is headquartered in W",
+   "e serious retinal diseases. This was the first conference where LUGANO data was presented to the retinal community. o Bioerodible EYP-1901 (vorolanib intravitreal insert) for Sustained Release of a Tyrosine Kinase Inhibitor for Retinal Exudative Disease o LUGANO Phase 3 Trial of Bioerodible EYP-1901 (vorolanib intravitreal insert) vs Aflibercept in Patients with Neovascular Age-Related Macular D",
+   " with Neovascular Age-Related Macular Degeneration: First-Time Vision and Anatomic Outcomes o LUGANO Phase 3 Trial of Bioerodible EYP-1901 (vorolanib intravitreal insert) vs Aflibercept in Patients with Neovascular Age-Related Macular Degeneration: First-Time Safety and Treatment Burden Outcomes o Association Between Central Subfield Thickness Fluctuation and Visual Acuity Outcomes in Patients w",
+   "or the Year 2 safety data only, once complete. 1. DURAVYU\u2122 has been conditionally accepted by the FDA as the proprietary name for EYP-1901. DURAVYU is an investigational product; it has not been approved by the FDA. FDA approval and the timeline for potential approval is uncertain. 5 In DME, DURAVYU is currently being evaluated in global Phase 3 clinical trials (COMO and CAPRI). We initiated the",
+   "y. Both trials did not meet the primary endpoint of non-inferiority change in best corrected visual acuity (BCVA) versus on-label aflibercept control despite demonstrating visual acuity improvements for a majority of patients and achieving key secondary endpoints including a continued favorable safety profile with redosing, reduction in treatment burden and percentage of patients supplement-free th",
+   "re the primary endpoint of statistical non-inferiority in mean change in best corrected visual acuity (BCVA) versus on-label 2 mg aflibercept control was not achieved despite visual acuity improvements for a majority of patients treated with DURAVYU. The Company announced plans to conclude the pivotal Phase 3 wet AMD trials early, without full completion of the second year of each trial, while also"
+  ]
+ }
+}

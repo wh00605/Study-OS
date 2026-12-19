@@ -1,0 +1,150 @@
+{
+ "ticker": "AURA",
+ "cik": 1501796,
+ "sec_name": "Aura Biosciences, Inc.",
+ "docs": {
+  "periodic": {
+   "form": "10-Q",
+   "accession": "0001193125-26-452636",
+   "filing_date": "2026-11-09",
+   "report_date": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452636/aura-20260930.htm",
+   "text_path": "raw/stage3/text/1501796_0001193125-26-452636.txt"
+  },
+  "annual": {
+   "form": "10-K",
+   "accession": "0001193125-26-130401",
+   "filing_date": "2026-03-30",
+   "report_date": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526130401/aura-20251231.htm",
+   "text_path": "raw/stage3/text/1501796_0001193125-26-130401.txt"
+  }
+ },
+ "facts_retrieved_at": "2026-12-19T21:53:28Z",
+ "burn": {
+  "balance_date": "2026-09-30",
+  "ocf_ytd": -88834000,
+  "ocf_ytd_period": "2026-01-01..2026-09-30",
+  "ocf_q": -26440000,
+  "ocf_q_how": "derived 2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30",
+  "ocf_q_accn": "0001193125-26-452636",
+  "ocf_ttm": -109303000,
+  "ttm_quarters": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "quarters": {
+   "2026-09-30": -26440000,
+   "2026-06-30": -32501000,
+   "2026-03-31": -29893000,
+   "2025-12-31": -20469000
+  }
+ },
+ "cash": {
+  "cash": 41669000,
+  "cash_tag": "CashAndCashEquivalentsAtCarryingValue",
+  "cash_accn": "0001193125-26-452636",
+  "sti": 0.0,
+  "sti_tag": "",
+  "sti_all": {}
+ },
+ "xbrl_in_text": {
+  "cash": true,
+  "sti": false,
+  "ocf_ytd": true
+ },
+ "trials": [
+  {
+   "nct_id": "NCT06007690",
+   "bucket": "industry-led",
+   "sponsor_raw": "Aura Biosciences",
+   "primary_completion_date": "2027-11-15",
+   "primary_completion_type": "ESTIMATED",
+   "interventions": "Bel-sar | Suprachoroidal Microinjector | Infrared Laser | Sham Infrared Laser | Sham Microinjector",
+   "conditions": "Choroidal Melanoma | Indeterminate Lesions | Uveal Melanoma | Ocular Melanoma",
+   "flags_stage1": "",
+   "flags_stage2": ""
+  }
+ ],
+ "snippets": {
+  "liquidity": [
+   "o continue our operations at planned levels and be forced to reduce or terminate our operations. As of September 30, 2026, we had cash and cash equivalents and marketable securities of $297.2 million. We believe that our existing cash and cash equivalents and marketable securities will enable us to fund our operations into the first half of 2029. We have based this estimate on assumptions that may prove to be wrong, and we could exhaust our available capi",
+   "ficant change in the costs and timing associated with the development of that product candidate. As of September 30, 2026, we had cash and cash equivalents and marketable securities of $297.2 million. Based on our current operating plan, we believe that our existing cash and cash equivalents and marketable securities are sufficient to fund our operations into the first half of 2029. We have based this estimate on assumptions that may prove to be wrong, an"
+  ],
+  "going_concern": [],
+  "runway_statement": [
+   "d nine months ended September 30, 2026 , the Company expects that its cash and cash equivalents and marketable securities will be sufficient to fund its operating expenses and capital expenditure requirements through at least 12 months from the issuance of these unaudited condensed consolidated financial statements. The future viability of the Company beyond that point is dependent on its ability to raise",
+   "illion. Based on our current operating plan, we believe that our existing cash and cash equivalents and marketable securities are sufficient to fund our operations into the first half of 2029. We have based this estimate on assumptions that may prove to be wrong, and we could exhaust our available capital resources sooner than we expect. Until such time as we can generate significant revenue from product ",
+   "ations. Based on our current operating plan, we believe that our existing cash and cash equivalents and marketable securities are sufficient to fund our operations into the first half of 2029. Advancing the development of bel-sar and other research programs will require a significant amount of capital. Our existing cash and cash equivalents and marketable securities may not be sufficient to fund bel-sar t",
+   " securities of $297.2 million. We believe that our existing cash and cash equivalents and marketable securities will enable us to fund our operations into the first half of 2029. We have based this estimate on assumptions that may prove to be wrong, and we could exhaust our available capital resources sooner than we expect. See \"Liquidity and Capital Resources \" below. Components of Our Results of Operations Re"
+  ],
+  "atm_shelf": [
+   " closings of its convertible preferred stock financings, and through its initial public offering, or IPO, follow-on offerings and at-the-market offerings, or ATM. On May 5, 2026, the Company issued and sold (i) 46,099,650 shares of common stock, which includes 6,508,650 shares sold upon the underwriters' exercise in full of their option to purchase additional shares of common stock, and (ii) in lieu ",
+   "rovide for the offering, issuance and sale by us of up to an aggregate of $75.0 million of our common stock from time to time in \"at-the-market\" offerings, or the ATM, under the 2022 Shelf and subject to the limitations thereof. During the year ended December 31, 2023, we issued a total of 261,807 shares of common stock at a weighted average price of $12.49 for aggregate gross proceeds of $3.3 millio",
+   "r ending after the fifth anniversary of our initial public offering, or IPO. We are also a \"smaller reporting company,\" meaning that the market value of our stock held by non-affiliates is less than $700 million and our annual revenue was less than $100 million during the most recently completed fiscal year. We may continue to be a smaller reporting company if either (i) the market value of our stock",
+   " affects no more than five in 10,000 persons in the EU when the application is made; or (ii) without incentives, it is unlikely that the marketing of the product would generate sufficient return in the EU to justify the necessary investment in its development; and (3) there exists no satisfactory method of diagnosis, prevention or treatment of such condition that has been authorized in the EU, or if ",
+   "and the date on which we will adopt the recently issued accounting standard. We are also a \"smaller reporting company,\" meaning that the market value of our stock held by non-affiliates is less than $700.0 million and our annual revenue is less than $100.0 million during the most recently completed fiscal year. We may continue to be a \"smaller reporting company\" if either (i) the market value of our ",
+   "nd units or any combination thereof. The Company also simultaneously entered into the Open Market Sale Agreement SM , or the 2022 Sales Agreement, with Jefferies LLC, or the Sales Agent, to provide for the offering, issuance and sale by the Company of up to an aggregate of $ 75.0 million of common stock from time to time in the ATM under the 2022 Shelf and subject to the limitations thereof. On March 2"
+  ],
+  "warrants_converts": [
+   "uance of common stock through follow-on offering, net of issuance costs of $ 618 46,099,650 1 259,383 \u2014 \u2014 \u2014 \u2014 259,384 Issuance of pre-funded warrants through follow-on offering, net of issuance costs of $ 51 \u2014 \u2014 21,381 \u2014 \u2014 \u2014 \u2014 21,381 Repurchase of common stock, including transaction costs of $ 48 ( 6,922,870 ) \u2014 \u2014 6,922,870 ( 39,093 ) \u2014 \u2014 ( 39,093 ) Currency translation adjustment \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 ( 173 ) ( 173",
+   "ssuance of common stock through follow-on offering, net of issuance costs of $ 384 11,735,565 \u2014 46,517 \u2014 \u2014 \u2014 \u2014 46,517 Issuance of pre-funded warrants through follow-on offering, net of issuance costs of $ 117 \u2014 \u2014 14,156 \u2014 \u2014 \u2014 \u2014 14,156 Issuance of common stock warrants through follow-on offering, net of issuance costs of $ 76 \u2014 \u2014 9,254 \u2014 \u2014 \u2014 \u2014 9,254 Currency translation adjustment \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 8 8 Net loss \u2014",
+   " \u2014 Proceeds from issuance of common stock from follow-on offering, net of issuance costs 259,384 46,517 Proceeds from issuance of pre-funded warrants from follow-on offering, net of issuance costs 21,381 14,156 Proceeds from issuance of common stock warrants from follow-on offering, net of issuance costs \u2014 9,254 Proceeds from issuance of common stock under ATM facility, net of issuance costs \u2014 3,287 Repurc",
+   "ise in full of their option to purchase additional shares of common stock, and (ii) in lieu of common stock to certain investors, pre-funded warrants to purchase an aggregate of up to 3,800,000 shares of its common stock, or the 2026 Follow-On Offering. Each such share of common stock was sold at a price to the public of $ 6.00 per share and each such pre-funded warrant was offered and sold at a price to t",
+   " 5.64 , on May 7, 2026, or the Matrix Repurchase. On May 16, 2025, the Company issued and sold 11,735,565 shares of common stock, pre-funded warrants to purchase up to 3,571,435 shares of common stock, and accompanying warrants to purchase an aggregate of 3,826,750 shares of common stock, or the 2025 Follow-On Offering. The common stock and pre-funded warrants were sold in the 2025 Follow-On Offering in co",
+   "their option to purchase additional shares of common stock on May 4, 2026, and (ii) in lieu of common stock to certain investors, pre-funded warrants to purchase an aggregate of up to 3,800,000 shares of its common stock in the 2026 Follow-On Offering. Each such share of common stock was sold at a price to the public of $ 6.00 per share and each such pre-funded warrant was offered and sold at a price to th"
+  ],
+  "debt_covenants": [
+   "ness operations could be significantly impaired by factors that affect our company, the financial institutions with which we have credit agreements or arrangements directly, or the financial services industry or economy in general. These factors could include, among others, events such as liquidity constraints or failures, the ability to perform obligations under various types of financial, credit or li",
+   "us to maintain letters of credit or other credit support arrangements; \u25aa potential or actual breach of financial covenants in our credit agreements or credit arrangements; \u25aa potential or actual cross-defaults in other credit agreements, credit arrangements or operating or financing agreements; or \u25aa termination of cash management arrangements and/or delays in accessing or actual loss of funds subject to "
+  ],
+  "ownership": [
+   "ied by this assignment and assumption and remain in effect. 2014 Exclusive Agreement In January 2014, the Company entered into an Exclusive License and Supply Agreement, or the 2014 Exclusive Agreement, with LI-COR for the license of IRDye 700DX and related licensed patent (now expired) for the treatment and diagnosis of ocular cancers in humans, as amended in January 2016, July 2017, April 2018 and Apri",
+   "hs ended September 30, 2026 and 2025, respectively. 2014 Non-Exclusive Agreement In December 2014, the Company entered into a Non-Exclusive License Agreement, or the 2014 Non-Exclusive Agreement, with LI-COR for the supply of IRDye 700DX to the Company for the treatment and diagnosis of non-ocular solid tumor cancers in humans. Under the 2014 Non-Exclusive Agreement, the Company paid a license issue fee ",
+   " Research and Development Agreement, or CRADA, with Dr. John Schiller at the NIH, for a period of two years with the rights to an exclusive license to all technology generated within the collaboration. Under this agreement, the Company is required to make annual payments of $ 0.03 million to fund the research activities, the first payment of which was paid within 30 days of the effective date. Subsequent",
+   "-Exclusive Patent License Agreement In September 2013, the Company entered into an exclusive patent license agreement, or the NIH Exclusive License Agreement, with the NIH, that required the Company to pay a license issue royalty of $ 0.1 million and reimburse the NIH for any patent expenses incurred. Under the agreement, the Company is required to make low single-digit percentage royalty payments based ",
+   "tones in the nine months ended September 30, 2026 and 2025. Clearside License Agreement In July 2019, the Company entered into an exclusive license agreement, as amended, or the Clearside License Agreement, with Clearside Biomedical, Inc., or Clearside Biomedical, for the license of Clearside Biomedical's Suprachoroidal Microneedle Technology for use in the treatment of indeterminate lesions and choroida",
+   " at September 30, 2026 16,169 Less: current portion of lease liabilities 3,316 Lease liabilities, net of current portion $ 12,853 License Agreements The Company has entered into the following key agreements that relate to the core technology under development: Rakuten License and Supply Agreement In May 2024, the Company received notice from LI-COR, Inc., or LI-COR, that as of April 16, 2024, LI-COR assi"
+  ],
+  "timing": [
+   "e revenue will be materially impaired. \u2022 We have completed enrollment in our pivotal Phase 3 clinical trial, but we do not expect topline data until the second half of 2027, and we have not yet completed such trial nor commercialized any pharmaceutical products, which may make it difficult to evaluate our future prospects. \u2022 If we fail to develop additional product candidates, or obtain additio",
+   "icipants have completed their treatment regimen and are in the 24-month follow-up period as of the date of this report. We expect topline data from the trial's 15-month primary endpoint in the second half of 2027. NMIBC Program Update In August 2026, we announced interim data from the ongoing Phase 1b/2 dose-escalation study of bel-sar in non-muscle invasive bladder cancer (NMIBC), which demons",
+   "te revenues will be materially impaired. We have completed enrollment in our pivotal Phase 3 clinical trial, but we do not expect topline data until the second half of 2027, and we have not yet completed such trial nor commercialized any pharmaceutical products, which may make it difficult to evaluate our future prospects. We will need to successfully complete pivotal clinical trials in order t",
+   " leads to approval of bel-sar or future product candidates. Although we have completed enrollment in this trial, we do not expect topline data until the second half of 2027, and the final results, once unblinded and analyzed, may be negative, inconclusive or otherwise insufficient to support marketing approval. We also incurred greater costs than we originally anticipated in completing enrollme",
+   "tory authorities to require additional testing before approving such product candidate or any other product candidates. Interim, \"top-line,\" and preliminary or early data from our clinical trials that we announce or publish from time to time may change as more patient data become available and are subject to audit and verification procedures that could result in material changes in the final dat",
+   "at could result in material changes in the final data. From time to time, we may publicly disclose preliminary, early, interim or top-line data from our clinical trials. These interim updates are based on a preliminary analysis of then-available data, and the results and related findings and conclusions are subject to change following a more comprehensive review of the data related to the partic"
+  ],
+  "annual_ownership": [
+   "Agreement were not otherwise modified by this assignment and assumption and remain in effect. In January 2014, we entered into an Exclusive License and Supply Agreement, or the 2014 Exclusive Agreement, with LI-COR for the license of IRDye 700DX and a related licensed patent (now expired) for the treatment and diagnosis of ocular cancers, ocular pre-cancer and indeterminate lesions in humans, as amended ",
+   "g patent applications that are owned by us, co-owned by us or licensed by us from third parties. As of March 30, 2025, we have an exclusive license (with regard to ocular cancers) and a non-exclusive license (with regard to solid tumors in humans for a specific indication) from Rakuten under one United States patent, which expired December 19, 2023; an exclusive license from NIH under four issued United ",
+   "red December 19, 2023; an exclusive license from NIH under four issued United States patents and three issued foreign patents; an exclusive license from INSERM-TRANSFERT, or Inserm, under three issued United States patents, and six granted foreign patents; and exclusive rights under a Cooperative Research and Development Agreement, or CRADA, with the United States Department of Health and Human Services,",
+   "e to Exhibit 10.11 of the Registrant's Registration Statement on Form S-1 (File No. 333-260156) filed on October 8, 2021). 10.11\u2020 Exclusive License and Supply Agreement with Rakuten Medical, Inc. (successor-in-interest to LI-COR, Inc.), dated January 31, 2014, as amended (incorporated by reference to Exhibit 10.12 of the Registrant's Registration Statement on Form S-1 (File No. 333-260156) filed on Octob",
+   "ied by this assignment and assumption and remain in effect. 2014 Exclusive Agreement In January 2014, the Company entered into an Exclusive License and Supply Agreement, or the 2014 Exclusive Agreement, with LI-COR for the license of IRDye 700DX and related licensed patent (now expired) for the treatment and diagnosis of ocular cancers in humans, as amended in January 2016, July 2017, April 2018 and Apri",
+   "ars ended December 31, 2025 and 2024, respectively. 2014 Non-Exclusive Agreement In December 2014, the Company entered into a Non-Exclusive License Agreement, or the 2014 Non-Exclusive Agreement, with LI-COR for the supply of IRDye 700DX to the Company for the treatment and diagnosis of non-ocular solid tumor cancers in humans. Under the 2014 Non-Exclusive Agreement, the Company paid a license issue fee "
+  ],
+  "annual_debt_covenants": [
+   "ness operations could be significantly impaired by factors that affect our company, the financial institutions with which we have credit agreements or arrangements directly, or the financial services industry or economy in general. These factors could include, among others, events such as liquidity constraints or failures, the ability to perform obligations under various types of financial, credit or li",
+   "us to maintain letters of credit or other credit support arrangements; \u25aa potential or actual breach of financial covenants in our credit agreements or credit arrangements; \u25aa potential or actual cross-defaults in other credit agreements, credit arrangements or operating or financing agreements; or \u25aa termination of cash management arrangements and/or delays in accessing or actual loss of funds subject to "
+  ],
+  "annual_atm_shelf": [
+   "ion affects no more than 5 in 10,000 persons in the EU when the application is made, or (ii) without incentives, it is unlikely that the marketing of the medicine would generate sufficient return in the EU to justify the necessary investment in its development. In each case, there must be no satisfactory method of diagnosis, prevention or treatment of the condition which has been authorized (or, if s",
+   " affects no more than five in 10,000 persons in the EU when the application is made; or (ii) without incentives, it is unlikely that the marketing of the product would generate sufficient return in the EU to justify the necessary investment in its development; and (3) there exists no satisfactory method of diagnosis, prevention or treatment of such condition that has been authorized in the EU, or if ",
+   "urities, warrants and units or any combination thereof. Concurrently with the filing of such registration statement, we filed an \"at-the-market\" offering prospectus supplement, which provides for the offering, issuance and sale by us of shares of our common stock from time to time for aggregate gross proceeds of up to $75 million in sales deemed to be \"at-the-market offerings\" as defined by the Secur",
+   "and the date on which we will adopt the recently issued accounting standard. We are also a \"smaller reporting company,\" meaning that the market value of our stock held by non-affiliates is less than $700.0 million and our annual revenue is less than $100.0 million during the most recently completed fiscal year. We may continue to be a \"smaller reporting company\" until (i) the market value of our stoc",
+   "rovide for the offering, issuance and sale by us of up to an aggregate of $75.0 million of its common stock from time to time in \"at-the-market\" offerings, or the ATM, under the 2022 Shelf and subject to the limitations thereof. In connection with the 2023 Follow-On Offering, on November 6, 2023, we delivered written notice to Jefferies that we were suspending and terminating the prospectus related t",
+   "r ending after the fifth anniversary of our initial public offering, or IPO. We are also a \"smaller reporting company,\" meaning that the market value of our stock held by non-affiliates is less than $700 million and our annual revenue was less than $100 million during the most recently completed fiscal year. We may continue to be a smaller reporting company if either (i) the market value of our stock"
+  ],
+  "drug_mentions": [
+   "approval and commercialization of our product candidates. \u2022 We are heavily dependent on the success of belzupacap sarotalocan, or bel-sar, our only product candidate to date. \u2022 If we are not able to obtain, or if there are delays in obtaining, required regulatory approvals for bel-sar, we will not be able to commercialize, or will be delayed in commercializing, our product candidates, and our a",
+   " Drug Administration's agreement to a Special Protocol Assessment with respect to the study design of our global Phase 3 trial of bel-sar for the treatment of early choroidal melanoma does not guarantee any particular outcome from regulatory review, including ultimate approval, and may not lead to a successful review or approval process. \u2022 We rely on third parties to conduct our clinical trials",
+   "ntly rely on third-party contract development and manufacturing organizations, or CDMOs, for the production of clinical supply of bel-sar and may continue to rely on CDMOs for the production of commercial supply of bel-sar, if approved. This reliance on CDMOs increases the risk that we will not have sufficient quantities of such materials, product candidates, or any therapies that we may develo",
+   "e available to us at an acceptable cost, which could delay, prevent, or impair our development or commercialization efforts. \u2022 If bel-sar or any future product candidates do not achieve broad market acceptance, the revenue that we generate from their sales may be limited, and we may never become profitable. \u2022 If the market opportunity for bel-sar is smaller than we estimate or if any regulatory",
+   " local targeted therapies may enable early intervention. The Company is evaluating the safety and efficacy of its lead candidate, bel-sar, as a potential vision-preserving therapy in its ongoing global Phase 3 CoMpass trial for the first-line treatment of adult patients with small choroidal melanoma and/or indeterminate lesions, or early choroidal melanoma. Bel-sar is also in clinical developme",
+   " ongoing Phase 1 proof-of-concept trial for cancers of the ocular surface. The Company envisions the potential for development of bel-sar in additional therapeutic areas. Aura's headquarters are located in Boston, Massachusetts. The Company's operations to date have consisted primarily of conducting research and development and raising capital. The Company is subject to risks common to companie",
+   "ion titled \"Special Note Regarding Forward-Looking Statements.\" Overview We are a clinical-stage biotechnology company developing bel-sar, a potentially transformative, first-in-class front-line vision-preserving therapy for patients living with ocular cancers. Our lead candidate bel-sar is in late-stage clinical development for the treatment of patients with early choroidal melanoma (defined a",
+   "ma, in which patients lose all vision without the possibility of vision restoration. We are evaluating the safety and efficacy of bel-sar as a potential vision-sparing therapy in our ongoing global Phase 3 CoMpass trial for the first-line treatment of adult patients with early choroidal melanoma. Moreover, we intend to assess the safety and efficacy of bel-sar in treating a range of other solid"
+  ]
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "ticker": "FDMT",
+ "cik": 1650648,
+ "sec_name": "4D Molecular Therapeutics, Inc.",
+ "docs": {
+  "periodic": {
+   "form": "10-Q",
+   "accession": "0001193125-26-458477",
+   "filing_date": "2026-11-12",
+   "report_date": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm",
+   "text_path": "raw/stage3/text/1650648_0001193125-26-458477.txt"
+  },
+  "annual": {
+   "form": "10-K",
+   "accession": "0001193125-26-114075",
+   "filing_date": "2026-03-18",
+   "report_date": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm",
+   "text_path": "raw/stage3/text/1650648_0001193125-26-114075.txt"
+  }
+ },
+ "facts_retrieved_at": "2026-12-19T21:50:26Z",
+ "burn": {
+  "balance_date": "2026-09-30",
+  "ocf_ytd": -194835000,
+  "ocf_ytd_period": "2026-01-01..2026-09-30",
+  "ocf_q": -56711000,
+  "ocf_q_how": "derived 2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30",
+  "ocf_q_accn": "0001193125-26-458477",
+  "ocf_ttm": -166284000,
+  "ttm_quarters": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "quarters": {
+   "2026-09-30": -56711000,
+   "2026-06-30": -69999000,
+   "2026-03-31": -68125000,
+   "2025-12-31": 28551000
+  }
+ },
+ "cash": {
+  "cash": 39104000,
+  "cash_tag": "CashAndCashEquivalentsAtCarryingValue",
+  "cash_accn": "0001193125-26-458477",
+  "sti": 267885000,
+  "sti_tag": "MarketableSecuritiesCurrent",
+  "sti_all": {
+   "MarketableSecuritiesCurrent": 267885000
+  }
+ },
+ "xbrl_in_text": {
+  "cash": true,
+  "sti": true,
+  "ocf_ytd": true
+ },
+ "trials": [
+  {
+   "nct_id": "NCT06864988",
+   "bucket": "industry-led",
+   "sponsor_raw": "4D Molecular Therapeutics",
+   "primary_completion_date": "2027-06",
+   "primary_completion_type": "ESTIMATED",
+   "interventions": "4D-150 IVT (3E10 vg/eye) | EYLEA\u00ae (aflibercept) Injection 2 mg (0.05mL)",
+   "conditions": "Macular Neovascularization Secondary to Age-Related Macular Degeneration",
+   "flags_stage1": "",
+   "flags_stage2": ""
+  }
+ ],
+ "snippets": {
+  "liquidity": [
+   "o with Hercules Capital, Inc. in June 2026. Liquidity and Capital Resources Sources of Liquidity As of September 30, 2026, we had cash, cash equivalents and marketable securities of $375.0 million. We have funded our operations primarily through the sale and issuance of our equity securities, including Follow-on Offerings and our \"at-the-market\" offering program, from borrowings under our Loan and Security Agreement and, to a lesser extent, from cash r",
+   "financial position represents the potential loss arising from adverse changes in interest rates. As of September 30, 2026, we had cash, cash equivalents and marketable securities of $375.0 million, consisting of bank deposits, interest-bearing money market funds, and marketable securities, for which the fair value would be affected by changes in the general level of U.S. interest rates. However, due to the short to medium-term maturities of our cash eq"
+  ],
+  "going_concern": [],
+  "runway_statement": [],
+  "atm_shelf": [
+   "ons primarily through the sale and issuance of equity securities, including primary follow-on offerings and use of the Company's \"at-the-market\" offering program, from borrowings under the Company's $ 200.0 million loan facility (the \"Loan and Security Agreement\") with Hercules Capital, Inc. (\"Hercules\") (see Note 9, Long-Term Debt) and, to a lesser extent, from cash received pursuant to its collabor",
+   "ion Statement on Form S-3 that the Company filed with the SEC in February 2024, and subsequently amended in February 2025, as an \"at-the-market\" offering under the Securities Act. For the year ended December 31, 2025, 1,175,000 shares of the Company's common stock were sold pursuant to the Leerink Sales Agreement for net proceeds to the Company of $ 9.6 million, after deducting issuance costs. For th",
+   "ve funded our operations primarily through the sale and issuance of our equity securities, including Follow-on Offerings and our \"at-the-market\" offering program, from borrowings under our Loan and Security Agreement and, to a lesser extent, from cash received pursuant to our collaboration and license agreements. Our recent sources of liquidity include the following transactions: 40 Follow-on Offerin",
+   "ffering were approximately $93.3 million, after deducting the underwriting discounts and commissions and other offering expenses. At-the-Market Offering Program In June 2024, we entered into a Sales Agreement (the \"Leerink Sales Agreement\") with Leerink Partners LLC (\"Leerink\") as sales agent to sell shares of our common stock, from time to time, with aggregate gross sales proceeds of up to $250.0 mi",
+   "Registration Statement on Form S-3 that we filed with the SEC in February 2024, and subsequently amended in February 2025, as an \"at-the-market\" offering under the Securities Act. For the year ended December 31, 2025, 1,175,000 shares of our common stock were sold pursuant to the Leerink Sales Agreement for net proceeds to us of $9.6 million, after deducting issuance costs. For the nine months ended ",
+   "e Company. This agreement between the Company and CFF entered into in October 2025 does not modify the prior agreements with CFF. Sales Agreement with Leerink Partners LLC (\"Leerink\") \u2014 In June 2024, the Company entered into a Sales Agreement (the \"Leerink Sales Agreement\") with Leerink as sales agent to sell shares of the Company's common stock, from time to time, with aggregate gross sales proceeds o"
+  ],
+  "warrants_converts": [
+   "s, Inc. 's common stock outstanding. This number does not include 16,004,945 shares of common stock issuable upon the exercise of pre-funded warrants outstanding as of November 9, 2026 (which are immediately exercisable at an exercise price of $0.0001 per share of common stock, subject to beneficial ownership limitations). e Table of Contents Page PART I. FINANCIAL INFORMATION 5 Item 1. Condensed Financial",
+   " 1,674 Issuance of common stock upon ATM offering, net of issuance costs 1,012,145 \u2014 9,712 \u2014 \u2014 9,712 Exchange of common stock for pre-funded warrants ( 6,600,000 ) ( 1 ) 1 \u2014 \u2014 \u2014 Stock-based compensation expense \u2014 \u2014 4,453 \u2014 \u2014 4,453 Net unrealized loss on marketable securities \u2014 \u2014 \u2014 ( 907 ) \u2014 ( 907 ) Net loss \u2014 \u2014 \u2014 \u2014 ( 68,760 ) ( 68,760 ) Balances at March 31, 2026 52,271,648 $ 5 $ 1,237,075 $ ( 180 ) $ ( 78",
+   "ting of RSUs 229,710 \u2014 642 \u2014 \u2014 642 Stock-based compensation expense \u2014 \u2014 8,257 \u2014 \u2014 8,257 Issuance of common stock upon exercise of pre-funded warrants 930,712 \u2014 \u2014 \u2014 \u2014 \u2014 Net unrealized loss on marketable securities \u2014 \u2014 \u2014 ( 559 ) \u2014 ( 559 ) Net loss \u2014 \u2014 \u2014 \u2014 ( 78,056 ) ( 78,056 ) Balances at September 30, 2026 56,374,519 $ 6 $ 1,274,998 $ ( 1,005 ) $ ( 936,056 ) $ 337,943 Continued on next page. The accompanyin",
+   "ffering\") in which 8,385,809 shares of the Company's common stock were sold at an offering price of $ 10.51 per share, as well as pre-funded warrants to purchase 1,128,949 shares of the Company's common stock at an offering price of $ 10.5099 per underlying share pursuant to an effective Registration Statement on Form S-3. The net proceeds from the 2025 Offering were approximately $ 93.3 million, after ded",
+   "reserved common stock, on an as-converted basis, for future issuance as follows: September 30, 2026 December 31, 2025 Exercise of pre-funded warrants 16,004,945 10,335,665 Exercise of stock options issued and outstanding and future vesting of restricted stock units 13,389,300 10,157,578 Issuance of common stock under the 2020 Equity Incentive Award Plan and 2025 Employment Inducement Award Plan 2,519,067 2",
+   "ecognized no expense related to the above warrant shares during the three and nine months ended September 30, 2026 and 2025 . 14. Pre-funded Warrants In February 2024, the Company completed an underwritten public follow-on offering which included the sale of pre-funded warrants to purchase 3,583,476 shares of the Company's common stock at an offering price of $ 29.4999 per underlying share (the \"February 2"
+  ],
+  "debt_covenants": [
+   "an and Security Agreement (the \"Loan and Security Agreement\") with Hercules Capital, Inc., providing for up to $ 200.0 million in term loan borrowings. At the closing on June 24, 2026, the Company had access to a $ 50.0 million tranche, of which it borrowed $ 20.0 million. The remaining $ 30.0 million is available, at the Company's option, through June 15, 2027. The Company may draw up to an addi",
+   "oan and Security Agreement (the \"Loan and Security Agreement\") with Hercules Capital, Inc., providing for up to $200.0 million in term loan borrowings. At the closing on June 24, 2026, we had access to a $50.0 million tranche, of which we borrowed $20.0 million. The remaining $30.0 million is available, at our option, through June 15, 2027. We may draw up to an additional $100.0 million in three ",
+   "ave a material adverse effect on our business. In June 2026, we entered into the Loan Agreement with Hercules, which provides for term loans in an aggregate principal amount of up to $200.0 million, of which $20.0 million was funded at closing. The term loans bear interest at floating rates based on the prime rate, subject to specified floors, payable monthly in arrears, and mature on June 1, 203",
+   "ld foreclose on the collateral, including intellectual property that is critical to our business. Any voluntary prepayment of the term loans is also subject to prepayment and end of term fees, which could make it more costly for us to refinance the facility. In addition, because our assets, including our intellectual property, are pledged to Hercules, our ability to obtain additional debt or othe",
+   "on of public and private equity offerings, debt financings, strategic partnerships and alliances, licensing arrangements, and the term loans under our Loan Agreement with Hercules. We, and indirectly, our stockholders, will bear the cost of issuing and servicing such securities. Because our decision to issue debt or equity securities in any future offering will depend on market conditions and oth",
+   "nding necessary to develop and commercialize our product candidates; \u2022 our ability to comply with restrictive covenants under our loan and security agreement (the \"Loan and Security Agreement\") with Hercules Capital, Inc.; \u2022 our ability to satisfy interest and principal payments under the Loan and Security Agreement; \u2022 the rate and degree of market acceptance of our product candidates, if approved; \u2022 the success o"
+  ],
+  "ownership": [
+   " scope of ASC 606. The Company identified the following promised goods and services that represent performance obligations: \u2022 the exclusive license to its intellectual property to develop, manufacture and commercialize 4D-150 in the Otsuka Territory, \u2022 performance of separate global phase 3 trials for wet AMD and DME, local clinical trials in the Otsuka Territory as required by the local regulatory autho",
+   " are developed with government funding, the government generally obtains certain rights in any resulting patents, including a non-exclusive license authorizing the government to use the invention for non-commercial purposes. These rights may permit the government to disclose our confidential information to third parties and to exercise march-in rights to use or allow third parties to use our licensed tec",
+   "cessary to the development of our technology, including technology related to our product candidates. For example, we rely on our exclusive license agreements with (i) U.C. Berkeley for certain rights with respect to the intellectual property covering certain compositions of matter and methods of use of certain AAV variants related to our 4D-710 and 4D-725 product candidates, and (ii) University of Penns",
+   "d be seriously harmed if the prevailing party does not offer us a license on commercially reasonable terms or at all, or if a non-exclusive license is offered and our competitors gain access to the same technology. Our defense of litigation or interference proceedings may fail and, even if successful, may result in substantial costs and distract our management and other employees. In addition, the uncert",
+   "tal, Inc. (\"Hercules\") (see Note 9, Long-Term Debt) and, to a lesser extent, from cash received pursuant to its collaboration and license agreements. To date, none of the Company's product candidates have been approved for sale, and therefore, the Company has not generated any revenue from product sales. Management expects operating losses and negative cash flows from operations to continue for the fores",
+   "nd cash equivalents. Such deposits may, at times, exceed federally insured limits. 12 The Company's partners in collaboration and license agreements who represent 10% or more of the Company's total revenue are as follows: Three Months Ended Nine Months Ended September 30, September 30, 2026 2025 2026 2025 Otsuka Pharmaceutical Co., Ltd. 98 % 0 % 98 % 0 % Cystic Fibrosis Foundation * 100 % * 100 % Total 9"
+  ],
+  "timing": [
+   "linical trial overenrolled and 523 patients randomized, reflecting strong interest from investigators and patients. We anticipate topline data for 4FRONT-1 in the second quarter of 2027. Additionally, in June 2025, we initiated 4FRONT-2, our second Phase 3 trial of 4D-150 in wet AMD. 4FRONT-2 is a global clinical trial and enrolled both treatment-na\u00efve and recently diagnosed, treatment-experien",
+   "ed, treatment-experienced patients. We completed enrollment for 4FRONT-2 in June 2026 with 531 patients randomized. We anticipate topline data for 4FRONT-2 in the second half of 2027. In November 2025 and July 2026, we announced positive long-term results from the ongoing 4D-150 PRISM Phase 1/2 clinical trial in wet AMD. 4D-150 demonstrated consistent and durable benefit across all three patien",
+   " requirements by us and our third-party service providers, such as CROs, may impact our development plans in the EU. 63 Interim, \"top-line\" and preliminary data from studies or trials that we announce or publish from time to time may change as more data become available and are subject to audit and verification procedures that could result in material changes in the final data. From time to time",
+   "udit and verification procedures that could result in material changes in the final data. From time to time, we publicly disclose top-line or preliminary data from preclinical studies and clinical trials, which are based on a preliminary analysis of then-available data, and the results and related findings and conclusions are subject to change following a more comprehensive review of the data re",
+   " analyses of data, and we may not have received or had the opportunity to fully and carefully evaluate all data. As a result, the top-line or preliminary results that we report may differ from future results of the same studies, or different conclusions or considerations may qualify such results, once additional data have been received and fully evaluated. Preliminary or \"top-line\" data also rem",
+   "ures that may result in the final data being materially different from the preliminary data we previously published. As a result, top-line and preliminary data should be viewed with caution until the final data are available. From time to time, we also disclose interim data from our preclinical studies and clinical trials. Interim data from clinical trials that we may complete are subject to the"
+  ],
+  "annual_ownership": [
+   " are developed with government funding, the government generally obtains certain rights in any resulting patents, including a non-exclusive license authorizing the government to use the invention for non-commercial purposes. These rights may permit the government to disclose our confidential information to third parties and to exercise march-in rights to use or allow third parties to use our licensed tec",
+   "cessary to the development of our technology, including technology related to our product candidates. For example, we rely on our exclusive license agreements with (i) U.C. Berkeley for certain rights with respect to the intellectual property covering certain compositions of matter and methods of use of certain AAV variants related to our 4D-710 and 4D-725 product candidates, and (ii) University of Penns",
+   "d be seriously harmed if the prevailing party does not offer us a license on commercially reasonable terms or at all, or if a non-exclusive license is offered and our competitors gain access to the same technology. Our defense of litigation or interference proceedings may fail and, even if successful, may result in substantial costs and distract our management and other employees. In addition, 78 the unc",
+   "ock Purchase Plan. S-8 12/15/20 99.3 10.4\u2020 Form of Indemnification Agreement for directors and officers. S-1/A 12/7/20 10.4 10.5\u2020 Exclusive License and Bailment Agreement, dated December 19, 2013, between the Registrant and The Regents of the University of California. S-1/A 12/7/20 10.8 10.6\u2020 Exclusive License and Bailment Agreement, dated December 19, 2013, between the Registrant and The Regents of the ",
+   "ivity Clause and transferring other rights back to the Company. Under the Amended uniQure Agreement, uniQure continues to have an exclusive license to select AAV capsid variants (the \"Selected Variants\") in the uniQure Field. uniQure continues to be solely responsible, at its cost, to develop and commercialize the compounds and products containing the Selected Variants. The amended uniQure Agreement elim",
+   "iQure Field. The Company is solely responsible, at its cost, for the research of the New Variants. The Company granted uniQure an exclusive license to a certain number of the New Variants (the \"uniQure New Variants\") that affect the uniQure Targets. uniQure is solely responsible, at its cost, to develop and commercialize the compounds and products containing the uniQure New Variants that affect the uniQu"
+  ],
+  "annual_debt_covenants": [],
+  "annual_atm_shelf": [
+   "ve funded our operations primarily through the sale and issuance of our equity securities, including Follow-on Offerings and our \"at-the-market\" offering program, and to a lesser extent from cash received pursuant to our collaboration and license agreements. Our recent sources of liquidity include the following transactions: Follow-on Offerings In November 2025, we completed an underwritten offering ",
+   "proceeds from the 2023 Offering were $129.2 million after deducting underwriting discounts and commissions and offering expenses. At-the-Market Offering Program In June 2024, we entered into a Sales Agreement (the \"Leerink Sales Agreement\") with Leerink Partners LLC (\"Leerink\") as sales agent to sell shares of our common stock, from time to time, with aggregate gross sales proceeds of up to $250.0 mi",
+   "ceeds of up to $250.0 million pursuant to a Registration Statement on Form S-3 that we filed with the SEC in February 2024 as an \"at-the-market\" offering under the Securities Act. For the year ended December 31, 2025, 1,175,000 shares of the Company's common stock were sold pursuant to the Leerink Sales Agreement for net proceeds to the Company of $9.6 million, after deducting issuance costs. 103 In ",
+   " from time to time, with aggregate gross sales proceeds of up to $100.0 million pursuant to the S-3 Registration Statement as an \"at-the-market\" offering under the Securities Act (the \"2022 ATM Offering Program\"). On May 31, 2024, we terminated the Sales Agreement and the 2022 ATM Offering Program pursuant to the terms of the Sales Agreement. At termination, 1,684,550 shares of our common stock had b",
+   "from time to time, with aggregate gross sales proceeds of up to $ 100.0 million pursuant to the S-3 Registration Statement as an \"at-the-market\" (\"ATM\") offering under the Securities Act (the \"2022 ATM Offering Program\"). During the year ended December 31, 2024, 535,938 shares of the Company's common stock had been sold pursuant to the Jefferies Sales Agreement for net proceeds to the Company of $ 15",
+   " pursuant to the terms of the Sales Agreement. At termination, 1,684,550 shares of our common stock had been sold pursuant to the Sales Agreement for net proceeds to us of $34.4 million, after deducting issuance costs. Collaboration and License Agreements In October 2025, we entered into a Collaboration and License Agreement with Otsuka where we granted Otsuka exclusive rights to develop and commercial"
+  ],
+  "drug_mentions": []
+ }
+}

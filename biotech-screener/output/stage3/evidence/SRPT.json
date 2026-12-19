@@ -1,0 +1,145 @@
+{
+ "ticker": "SRPT",
+ "cik": 873303,
+ "sec_name": "Sarepta Therapeutics, Inc.",
+ "docs": {
+  "periodic": {
+   "form": "10-Q",
+   "accession": "0001193125-26-449721",
+   "filing_date": "2026-11-05",
+   "report_date": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526449721/srpt-20260930.htm",
+   "text_path": "raw/stage3/text/873303_0001193125-26-449721.txt"
+  },
+  "annual": {
+   "form": "10-K",
+   "accession": "0001193125-26-084144",
+   "filing_date": "2026-03-02",
+   "report_date": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526084144/srpt-20251231.htm",
+   "text_path": "raw/stage3/text/873303_0001193125-26-084144.txt"
+  }
+ },
+ "facts_retrieved_at": "2026-12-19T21:53:43Z",
+ "burn": {
+  "balance_date": "2026-09-30",
+  "ocf_ytd": 54353000,
+  "ocf_ytd_period": "2026-01-01..2026-09-30",
+  "ocf_q": 59966000,
+  "ocf_q_how": "derived 2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30",
+  "ocf_q_accn": "0001193125-26-449721",
+  "ocf_ttm": 185559000,
+  "ttm_quarters": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "quarters": {
+   "2026-09-30": 59966000,
+   "2026-06-30": 197070000,
+   "2026-03-31": -202683000,
+   "2025-12-31": 131206000
+  }
+ },
+ "cash": {
+  "cash": 472760000,
+  "cash_tag": "CashAndCashEquivalentsAtCarryingValue",
+  "cash_accn": "0001193125-26-449721",
+  "sti": 406016000,
+  "sti_tag": "ShortTermInvestments",
+  "sti_all": {
+   "ShortTermInvestments": 406016000
+  }
+ },
+ "xbrl_in_text": {
+  "cash": true,
+  "sti": true,
+  "ocf_ytd": true
+ },
+ "trials": [
+  {
+   "nct_id": "NCT05881408",
+   "bucket": "industry-led",
+   "sponsor_raw": "Sarepta Therapeutics, Inc.",
+   "primary_completion_date": "2027-05-31",
+   "primary_completion_type": "ESTIMATED",
+   "interventions": "delandistrogene moxeparvovec | placebo",
+   "conditions": "Duchenne Muscular Dystrophy",
+   "flags_stage1": "",
+   "flags_stage2": ""
+  }
+ ],
+ "snippets": {
+  "liquidity": [
+   "siness considerations. Cash, Cash Equivalents, Restricted Cash and Investments As of September 30, 2026, we had $998.7 million of cash, cash equivalents, restricted cash and investments, consisting of $472.8 million of cash and cash equivalents, $514.8 million of investments and $11.1 million of non-current restricted cash and investments. We believe that our balance of cash, cash equivalents and investments, along with cash inflows from operations and availability under",
+   "ted in and invested through highly rated financial institutions in the U.S. As of 45 September 30, 2026, we had $998.7 million of cash, cash equivalents, restricted cash and investments, comprised of $472.8 million of cash and cash equivalents, $514.8 million of investments and $11.1 million non-current restricted cash and investments. Our debt securities are classified as available-for-sale. We also hold bank time deposits. The fair value of cash equivalents and invest"
+  ],
+  "going_concern": [],
+  "runway_statement": [
+   "ty under the Company's Revolving Credit Facility (please refer to Note 13, Revolving Credit Facility for further information) i s sufficient to fund its current operational plan for at least the next twelve months, though it may pursue additional cash resources through public or private debt and equity financings, seek funded research and development arrangements and additional government contracts and/or",
+   "and investments, along with cash inflows from operations and availability under our Revolving Credit Facility (defined below), is sufficient to fund our current operational plan for at least the next twelve months. Critical Accounting Policies and Estimates The discussion and analysis of our financial condition and results of operations is based upon our unaudited condensed consolidated financial statemen",
+   "ts and investments, along with future cash generated from operations and availability under our Revolving Credit Facility will be sufficient to fund these requirements and the capital requirements of our operations for the next 12 months. Additional information regarding our Revolving Credit Facility is provided in Note 13, Revolving Credit Facility to the unaudited condensed consolidated financial statem"
+  ],
+  "atm_shelf": [],
+  "warrants_converts": [
+   "td in connection with the entry into the collaboration agreement with Roche. The issuance of additional shares of common stock or warrants to purchase common stock and the perception that such issuances may occur or exercise of outstanding warrants or stock options may have a dilutive impact on other stockholders and could have a material negative effect on the market price of our common stock. Future sales",
+   "r 31, 2025, the Company recorded an immaterial error correction associated with the accounting for its partial refinancing of its convertible senior notes due on September 15, 2027 (the \"2027 Notes\") that was completed on August 28, 2025 (the \"August 2025 Exchange\"). The Company concluded that the error related to the August 2025 Exchange was not material to any previously issued financial statements and the un",
+   "ot material during the nine months ended September 30, 2026 and 2025. The fair values of the 2027 Notes and the Company's 4.875 % convertible senior notes due September 1, 2030 (the \"2030 Notes\") are based on open market trades and are classified as Level 1 in the fair value hierarchy. As of September 30, 2026 , the carrying value of the 2027 Notes was classified within current liabilities on the unaudited cond",
+   "45 1. For the nine months ended September 30, 2026 , the interest expense, net of tax, and potential share settlement of the 2030 Convertible Notes were excluded from diluted net income and diluted weighted-average common stock outstanding, respectively, as the inclusion of such shares was anti-dilutive during the period . 2. For the three and nine months ended September 30, 2026, the anti-dilutive commo",
+   "y consists of the unrealized gain or loss from our investments in our strategic equity investments, interest expense on our 1.25% convertible senior notes due September 15, 2027 (the \"2027 Notes\") and our 4.875% convertible senior notes due September 1, 2030 (the \"2030 Notes\"), interest income on our cash, cash equivalents and investments and accretion of investment discount. Our cash equivalents and investment",
+   "ould impair our ability to raise capital through the sale of additional equity or equity-related securities. Risks Related to Our Convertible Senior Notes Servicing our 2027 Notes and 2030 Notes requires a significant amount of cash, and we may not have sufficient cash flow to pay our debt. In September 2022, we issued $1,150.0 million aggregate principal amount of 2027 Notes, pursuant to that certain indenture"
+  ],
+  "debt_covenants": [
+   "k options and purchase of stock under the Employee Stock Purchase Program 241 18,395 Proceeds from borrowings under the Revolving Credit Facility 425,000 \u2014 Repayments of borrowings under the Revolving Credit Facility ( 425,000 ) \u2014 Repayment of 2027 Notes \u2014 ( 123,333 ) Debt issuance costs for the August 2025 Exchange \u2014 ( 12,787 ) Proceeds from issuance of common stock \u2014 20,000 Common stock issuance cost",
+   "\u2014 20,000 Common stock issuance costs \u2014 ( 2,276 ) Repurchases of common stock \u2014 ( 25,013 ) Payments related to obtaining Revolving Credit Facility \u2014 ( 4,122 ) Net cash provided by (used in) financing activities 241 ( 129,136 ) Decrease in cash, cash equivalents and restricted cash ( 331,522 ) ( 492,387 ) Cash, cash equivalents and restricted cash: Beginning of period 814,407 1,118,589 End of period $ 48",
+   "ate of the issuance of this report, along with future cash inflows from operations and availability under the Company's Revolving Credit Facility (please refer to Note 13, Revolving Credit Facility for further information) i s sufficient to fund its current operational plan for at least the next twelve months, though it may pursue additional cash resources through public or private debt and equity fina",
+   "nefit) recorded on the quarter to date loss which offsets tax expense recorded on profits in prior interim periods. 13. REVOLVING CREDIT FACILITY The Company entered into a credit agreement (the \"Credit Agreement\") on February 13, 2025, which was subsequently amended on December 18, 2025, with JPMorgan Chase Bank, N.A., as administrative agent (the \"Administrative Agent\") and as collateral agent and th",
+   "Chase Bank, N.A., as administrative agent (the \"Administrative Agent\") and as collateral agent and the lenders party thereto. The Credit Agreement provides for a five-year, $ 600.0 million senior secured revolving credit facility (the \"Revolving Credit Facility\"). The Company's obligations under the Credit Agreement are secured by substantially all of the Company's assets and the assets of certain wholl",
+   "in wholly-owned material subsidiaries, subject to certain customary exceptions and exclusions. Interest rates under the Revolving Credit Facility are variable and equal to the Secured Overnight Financing Rate plus a credit spread adjustment of 0.10 % per annum (\"Adjusted SOFR\"), plus a margin of 1.125 % to 1.75 % per annum, or, at the Company's option, at a base reference rate equal to the highest of ("
+  ],
+  "ownership": [
+   "ry 7, 2025 (the \"Arrowhead Collaboration Agreement Effective Date\"). The Arrowhead Collaboration Agreement granted the Company an exclusive license under certain of Arrowhead's intellectual property rights to develop, manufacture and commercialize the lead candidate (and all backup candidates) for the programs listed below. The following table summarizes the current development stage of each program: Dev",
+   "ies from infringing on our proprietary rights. We currently directly hold various issued patents and patent applications, or have exclusive license or option rights to issued patents and patent applications, in each case in the U.S. as well as other countries that protect our products, product candidates and platform technologies. We anticipate filing additional patent applications both in the U.S. and i",
+   " $ 12.0 billion of future development, regulatory, commercial and up-front royalty payments associated with its collaboration and license agreements. 4. FAIR VALUE MEASUREMENTS The Company has certain financial assets and liabilities that are recorded at fair value which have been classified as Level 1, 2 or 3 within the fair value hierarchy as described in the accounting standards for fair value measure",
+   "to selectively pursue opportunities to access certain intellectual property rights that complement our internal portfolio through license agreements or other arrangements; \u2022 our expectation regarding the potential benefits of the partnership, licensing and/or collaboration arrangements and other strategic arrangements and transactions we have entered into or may enter into in the future; \u2022 our plans and ",
+   "ed to Roche; and \u2022 $10.0 million increase in license revenue related to the grant of intellectual property rights under a certain license agreement executed during the nine months ended September 30, 2026, with no similar activity during the same period in 2025. Cost of sales (excluding amortization of in-licensed rights) Our cost of sales (excluding amortization of in-licensed rights) consists of invent",
+   " Form 10-K for the year ended December 31, 2025. Furthermore, upon commercialization, the Company will be required to make tiered royalty payments based on net sales. F. Hoffmann-La Roche Ltd. For the nine months ended September 30, 2026 and 2025, the Company recogniz ed $ 365.0 million and $ 175.5 million, respectively, of collaboration revenue associated with the license, collaboration and op"
+  ],
+  "timing": [
+   "keting FDA requirements/commitments to verify and describe the clinical benefit of these products. In November 2025, we announced topline results from our ESSENCE trial, a confirmatory trial intended to verify the clinical benefits of two of our PMO Products: AMONDYS 45 and VYONDYS 53. The topline results did not show statistical significance on the study's primary endpoint. We submitted sNDAs ",
+   "anges to our drug labels or revocation of accelerated approvals and directives to remove products from the market relating to the topline results of our ESSENCE trial that failed to meet statistical significance on its primary endpoint; \u2022 the timing of payments related to our future inventory commitments and manufacturing obligations; \u2022 the timing and costs associated with our existing lease ob",
+   "o commercialize our product candidates, and to commercialize our products in markets outside of the U.S., including following the topline results of our ESSENCE trial, a confirmatory trial to verify the clinical benefits of AMONDYS 45 and VYONDYS 53, and any future results from our MIS51ON trial; and \u2022 the process leading to a patient's first infusion of our products and any future commercial p",
+   "if a sponsor fails to conduct any required post-approval study with due diligence. For example, on November 3, 2025, we announced topline results from our ESSENCE trial, a confirmatory trial intended to verify the clinical benefits of VYONDYS 53 and AMONDYS 45, which primary endpoint did not meet statistical significance. We submitted sNDAs related to these products in April 2026, which the FDA",
+   "which it could adversely impact our business, is uncertain and difficult to predict. Additionally, in November 2025, we announced topline results from our ESSENCE trial, a confirmatory trial intended to verify the clinical benefits of VYONDYS 53 and AMONDYS 45, which primary endpoint did not meet statistical significance. We submitted sNDAs related to these products in April 2026, which the FDA",
+   "s of the trial results, not permit us to resume shipments to non-ambulatory patients. In addition, in November 2025, we announced topline results from our ESSENCE trial, a confirmatory trial intended to verify the clinical benefits of VYONDYS 53 and AMONDYS 45, which primary endpoint did not meet statistical significance. We submitted sNDAs related to these products in April 2026, which the FDA"
+  ],
+  "annual_ownership": [
+   "e filed as exhibits to this Annual Report. Arrowhead Pharmaceuticals, Inc. On November 25, 2024, we and Arrowhead entered into an Exclusive License and Collaboration Agreement (the \"Arrowhead Collaboration Agreement\") pursuant to which Arrowhead granted us an exclusive license under certain of Arrowhead's intellectual property rights to develop, manufacture, commercialize, and otherwise exploit the lead ",
+   "tion agreement (the \"Roche Collaboration Agreement\") with F. Hoffman-La Roche Ltd (\"Roche\") pursuant to which we granted Roche an exclusive license under certain of our intellectual property rights to develop, manufacture, and commercialize ELEVIDYS (SRP-9001) in all countries outside of the U.S. We retained all rights to ELEVIDYS in the U.S. The transaction closed on February 4, 2020. We have subsequent",
+   "e Options and Negotiation Rights Pursuant to the Roche Collaboration Agreement, we granted Roche an exclusive option to obtain an exclusive license to develop, manufacture and commercialize the following products outside of the U.S.: (i) certain exon-skipping products that target the dystrophin gene to induce exon skipping, including eteplirsen, golodirsen, casimersen (and previously our SRP-5051 program",
+   "he Licensed Patents. University of Western Australia In April 2013, we entered into an agreement with UWA under which an existing exclusive license agreement between the two parties was amended and restated and, in June 2016, we entered into the first amendment to the license agreement (the \"UWA License Agreement\"). The UWA License Agreement grants us specific rights to compounds for the treatment of Duc",
+   " basis. See \"Risk Factors\u2014 Risks Related to Manufacturing.\" Nationwide Children's Hospital On October 8, 2018, we entered into an exclusive license agreement (as amended on May 19, 2019 and July 11, 2023, the \"Nationwide License Agreement\") with Nationwide Children's Hospital (\"Nationwide\") pursuant to which we acquired an exclusive license under certain intellectual property rights to develop, manufactu",
+   "ies from infringing on our proprietary rights. We currently directly hold various issued patents and patent applications, or have exclusive license or option rights to issued patents and patent applications, in each case in the U.S. as well as other countries that protect our products, product candidates and platform technologies. We anticipate filing additional patent applications both in the U.S. and i"
+  ],
+  "annual_debt_covenants": [
+   "ental laws and regulations on our business; \u2022 our expectation regarding our ability to satisfy the conditions to borrow under our Credit Agreement; and \u2022 our beliefs and expectations regarding milestone, royalty or other payments that could be due to third parties under existing agreements. We undertake no obligation to update any of the forward-looking statements contained in this Annual Report on Form",
+   "lents and investments, along with cash inflows from operations and availability under our $600.0 million senior secured revolving credit facility (the \"Revolving Credit Facility\"), is sufficient to fund our current operational plan for at least the next twelve months. In addition to pursuing additional cash resources through public or private financings, we may also seek to enter into contracts, includ",
+   "ness could adversely affect our ability to operate our business. On February 13, 2025, we entered into a $600.0 million revolving credit agreement with JPMorgan Chase Bank, N.A., as administrative agent and as collateral agent, the lenders party thereto, and Sarepta Therapeutics Investments, Inc., a Delaware corporation and wholly owned subsidiary (the \"Credit Agreement\"). To the extent we draw amounts ",
+   "ments, Inc., a Delaware corporation and wholly owned subsidiary (the \"Credit Agreement\"). To the extent we draw amounts under the Credit Agreement in the future, our payment obligations under the Credit Agreement may reduce cash available to fund working capital, capital expenditures, research and development and general corporate needs. In addition, indebtedness incurred under the Credit Agreement bear",
+   "nterest rates. If interest rates increase, we would be required to pay additional interest on any indebtedness incurred under the Credit Agreement, which would further reduce cash available for our other business needs. We may not have sufficient funds, and may be unable to arrange for additional financing, to pay the amounts due under or refinance any indebtedness outstanding under the Credit Agreement",
+   "y be unable to arrange for additional financing, to pay the amounts due under or refinance any indebtedness outstanding under the Credit Agreement, which is repayable on the maturity date, February 13, 2030. Our obligations under the Credit Agreement are secured by substantially all of our assets and the assets of certain wholly owned material subsidiaries, subject to certain customary exceptions and ex"
+  ],
+  "annual_atm_shelf": [],
+  "drug_mentions": [
+   "romote the production of an internally truncated but functional dystrophin protein. The Company's gene therapy product, ELEVIDYS (delandistrogene moxeparvovec-rokl), an adeno-associated virus-(\"AAV\") based gene therapy, was initially granted accelerated approval by the FDA in June 2023 for the treatment of ambulatory patients aged four through five years with Duchenne with a confirmed mutation in the Duchenne gene.",
+   "9,051,542 (the \"'542 Patent\") and 7,704,721 (the \"'721 Patent\") arising from Sarepta's alleged manufacture and sale of ELEVIDYS\u00ae (delandistrogene moxeparvovec-rokl). In its complaint, Genzyme seeks, inter alia, damages for the alleged infringement, including treble damages, together with prejudgment and post-judgment interest and costs. Following a partial motion to dismiss by Sarepta, Genzyme filed its First Amend",
+   "n 45 skipping. AMONDYS 45 uses our PMO chemistry and exon-skipping technology to skip exon 45 of the dystrophin gene. \u2022 ELEVIDYS (delandistrogene moxeparvovec-rokl), an adeno-associated virus-(\"AAV\") based gene therapy, received traditional approval by the FDA in June 2024 for the treatment of ambulatory patients at least four years old with Duchenne with a confirmed mutation in the Duchenne gene. ELEVIDYS was also",
+   "ion, patent term adjustment, supplemental protection certificate or pediatric extensions that may be available. Approved Products Delandistrogene moxeparvovec-rokl Patent Number Country/Region Patent Type Expiration Owner/Licensor 11,723,986 United States Composition of Matter 2037 Nationwide EP 3 442 602 B1 Europe Composition of Matter & Methods of Use 2037 Nationwide EP 3 596 222 B1 Europe Composition of Matter &",
+   "sition of Matter & Methods of Use 2038 Nationwide In connection with its FDA approval on June 22, 2023, the FDA granted ELEVIDYS (delandistrogene moxeparvovec-rokl) data exclusivity until 2035, and Orphan Drug Exclusivity until 2030. Eteplirsen Patent Number Country/Region Patent Type Expiration Owner/Licensor U.S. RE48,468 United States Methods of Use 2028 BioMarin/AZL U.S. RE47,769 United States Composition of Ma",
+   "C refused marketing authorization under Regulation (EC) No 726/2004 of the European Parliament and of the Council for \"Elevidys \u2013 delandistrogene moxeparvovec\") for ambulatory individuals aged three to seven years with Duchenne. We also announced in June 2025 that we paused our ENVISION study and such study remains paused. In order to market any product in a country outside of the U.S., we must comply with numerous",
+   "gene. Exon skipping is intended to promote the production of an internally truncated but functional dystrophin protein. ELEVIDYS (delandistrogene moxeparvovec-rokl), an adeno-associated virus-(\"AAV\") based gene therapy, was approved by the FDA in June 2024 for the treatment of ambulatory patients at least four years old with Duchenne with a confirmed mutation in the Duchenne gene, as well as for non-ambulatory pati",
+   "9,051,542 (the \"'542 Patent\") and 7,704,721 (the \"'721 Patent\") arising from Sarepta's alleged manufacture and sale of ELEVIDYS\u00ae (delandistrogene moxeparvovec-rokl). In its complaint, Genzyme seeks, inter alia, damages for the alleged infringement, including treble damages, together with prejudgment and post-judgment interest and costs. Following a partial motion to dismiss by Sarepta, Genzyme filed its First Amend"
+  ]
+ }
+}

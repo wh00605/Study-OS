@@ -1,0 +1,427 @@
+{
+ "note": "Stage 3 review by Claude from filing text, 2026-12-19. Every quote is checked verbatim against the cited filing by stage3.check_quotes. 'periodic' = latest 10-Q/10-K, 'annual' = latest 10-K.",
+ "companies": {
+  "ANNX": {
+   "ownership": "worldwide rights held, including through exclusive licenses; licence terms may include milestones and royalties (amounts not stated)",
+   "stated_timing": "ARCHER II: DMC Month 15 look Q4 2026; sub-study results expected Q1 2027; completion incl. Month 24 expected Q3 2027",
+   "dilution": "$150m ATM with TD Cowen (March 2026); 14,745,093 pre-funded warrants",
+   "debt_due_before_readout": 0,
+   "covenant_min_cash": 0,
+   "unclear": [
+    "Oxford loan minimum cash covenant: amount and the dates it applies are not stated"
+   ],
+   "flags": [
+    "Oxford term loan $50.0m: interest-only until 2029-09-01, matures 2031-07-01"
+   ],
+   "quotes": {
+    "cash": {
+     "doc": "periodic",
+     "text": "cash and cash equivalents and short-term investments of $213.4 million"
+    },
+    "ownership": {
+     "doc": "annual",
+     "text": "We hold worldwide development and commercialization rights, including through exclusive licenses, to all of our product candidates"
+    },
+    "timing": {
+     "doc": "periodic",
+     "text": "ARCHER II completion, including Month 24 analyses, is expected in the third quarter of 2027"
+    },
+    "timing2": {
+     "doc": "periodic",
+     "text": "with results expected in the first quarter of 2027"
+    },
+    "atm": {
+     "doc": "periodic",
+     "text": "shares of our common stock having an aggregate offering price of up to $150 million under an at-the-market offering program"
+    },
+    "debt": {
+     "doc": "periodic",
+     "text": "required to make monthly interest-only payments until September 1, 2029, or the Amortization Date"
+    },
+    "covenant": {
+     "doc": "periodic",
+     "text": "The Oxford Loan Agreement also includes minimum cash and minimum revenue covenants that become applicable upon specified dates or triggering events"
+    },
+    "warrants": {
+     "doc": "periodic",
+     "text": "This number does not include 14,745,093 shares of Common Stock issuable upon the exercise of pre-funded warrants"
+    }
+   },
+   "going_concern": false
+  },
+  "ANVS": {
+   "going_concern": true,
+   "ownership": "not assessed (fails on going concern)",
+   "stated_timing": "not assessed",
+   "quotes": {
+    "going_concern": {
+     "doc": "periodic",
+     "text": "Management has concluded that substantial doubt exists about the Company's ability to continue as a going concern"
+    },
+    "cash": {
+     "doc": "periodic",
+     "text": "our principal source of liquidity was our cash and cash equivalents, which totaled $2.8 million"
+    }
+   }
+  },
+  "AURA": {
+   "sti_override": {
+    "value": 255564000,
+    "why": "'Marketable securities 255,564' listed under Current assets"
+   },
+   "ownership": "bel-sar, sole product candidate; in-licensed IP (LI-COR/Rakuten dye licence, NIH, Inserm) with low single-digit royalties",
+   "stated_timing": "topline data from the 15-month primary endpoint in 2H 2027",
+   "dilution": "$200m 2026 Sales Agreement (ATM); pre-funded warrants issued in 2026 follow-on",
+   "debt_due_before_readout": 0,
+   "covenant_min_cash": 0,
+   "quotes": {
+    "sti": {
+     "doc": "periodic",
+     "text": "Current assets: Cash and cash equivalents $ 41,669 $ 59,515 Marketable securities 255,564 84,726"
+    },
+    "cash": {
+     "doc": "periodic",
+     "text": "we had cash and cash equivalents and marketable securities of $297.2 million"
+    },
+    "timing": {
+     "doc": "periodic",
+     "text": "We expect topline data from the trial's 15-month primary endpoint in the second half of 2027"
+    },
+    "ownership": {
+     "doc": "periodic",
+     "text": "The Company is also required to pay Rakuten low-single digit royalties on net sales"
+    },
+    "ownership2": {
+     "doc": "periodic",
+     "text": "the Company is required to make low single-digit percentage royalty payments"
+    },
+    "sole_candidate": {
+     "doc": "periodic",
+     "text": "We are heavily dependent on the success of belzupacap sarotalocan, or bel-sar, our only product candidate to date"
+    },
+    "atm": {
+     "doc": "periodic",
+     "text": "a prospectus supplement for the sale of up to $ 200.0 million of common stock under the 2026 Sales Agreement"
+    },
+    "runway_statement": {
+     "doc": "periodic",
+     "text": "we believe that our existing cash and cash equivalents and marketable securities are sufficient to fund our operations into the first half of 2029"
+    }
+   },
+   "going_concern": false
+  },
+  "BBNX": {
+   "ownership": "iLet is the company's own FDA-cleared commercial device; the registry trial is academic-led with Beta Bionics as industry collaborator",
+   "stated_timing": "not stated: the trial is not mentioned in the 10-Q; the 10-K lists cystic fibrosis-related diabetes only as a possible future indication",
+   "dilution": "",
+   "debt_due_before_readout": 0,
+   "covenant_min_cash": 0,
+   "unclear": [
+    "company's role in this collaborator-led cystic fibrosis-related diabetes trial is not described in its filings"
+   ],
+   "quotes": {
+    "ownership": {
+     "doc": "periodic",
+     "text": "The Company's commercially available product, the iLet, was cleared by the U.S. Food and Drug Administration (the \"FDA\") in May 2023"
+    },
+    "indication": {
+     "doc": "annual",
+     "text": "we may also seek future marketing authorizations or clearances for the use of our iLet in the treatment of a number of related conditions including gestational diabetes, monogenic diabetes, cystic fibrosis-related diabetes"
+    },
+    "runway_statement": {
+     "doc": "periodic",
+     "text": "will be sufficient to fund our projected operating expenses and capital expenditure requirements for the foreseeable future"
+    }
+   },
+   "going_concern": false
+  },
+  "EYPT": {
+   "going_concern": true,
+   "ownership": "not assessed (fails on going concern)",
+   "stated_timing": "COMO and CAPRI DME topline anticipated early Q4 2027",
+   "flags": [
+    "8-K 0001193125-26-485186 (2026-12-02): Nasdaq minimum bid price deficiency letter",
+    "8-K 0001193125-26-498454 (2026-12-16): further ~59% workforce reduction",
+    "no reverse split or offering in 8-Ks filed since the 10-Q; cover share count matches price source"
+   ],
+   "quotes": {
+    "going_concern": {
+     "doc": "periodic",
+     "text": "management's plans do not alleviate substantial doubt about the Company's ability to continue as a going concern"
+    },
+    "timing": {
+     "doc": "periodic",
+     "text": "Topline data for both DME trials are anticipated early in the fourth quarter of 2027"
+    }
+   }
+  },
+  "FDMT": {
+   "ownership": "retains 4D-150 rights outside the Otsuka Territory (incl. US, Europe, Latin America); Otsuka holds an exclusive royalty-bearing licence in Japan, Korea, China, Australia and other APAC",
+   "stated_timing": "4FRONT-1 topline anticipated Q2 2027 (NCT06864988 assumed to be 4FRONT-1 from registry title and date; the filing does not give NCT IDs)",
+   "dilution": "ATM program; 16,004,945 pre-funded warrants; Hercules facility up to $200m ($20m funded)",
+   "debt_due_before_readout": 0,
+   "covenant_min_cash": 0,
+   "one_offs": "Q4 2025 operating cash inflow of $28.6m lengthens the trailing-four-quarter runway",
+   "flags": [
+    "Hercules loan $20.0m funded, interest-only period 29 months from June 2026, matures 2031-06-01",
+    "minimum cash covenant can apply no earlier than 2028-01-01, after readout + 6 months; not deducted",
+    "price source share count excludes 16.0m pre-funded warrants"
+   ],
+   "quotes": {
+    "cash": {
+     "doc": "periodic",
+     "text": "we had cash, cash equivalents and marketable securities of $375.0 million"
+    },
+    "shares": {
+     "doc": "periodic",
+     "text": "there were 56,379,402 shares of 4D Molecular Therapeutics, Inc. 's common stock outstanding"
+    },
+    "warrants": {
+     "doc": "periodic",
+     "text": "This number does not include 16,004,945 shares of common stock issuable upon the exercise of pre-funded warrants"
+    },
+    "ownership": {
+     "doc": "periodic",
+     "text": "The Company retains full development and commercialization rights for 4D-150 outside the Otsuka Territory, including the United States, Latin America, and Europe"
+    },
+    "timing": {
+     "doc": "periodic",
+     "text": "We anticipate topline data for 4FRONT-1 in the second quarter of 2027"
+    },
+    "debt": {
+     "doc": "periodic",
+     "text": "The Loan and Security Agreement matures on June 1, 2031"
+    },
+    "covenant": {
+     "doc": "periodic",
+     "text": "beginning no earlier than January 1, 2028, the Company may become subject to minimum cash and performance-based financial covenants"
+    },
+    "atm": {
+     "doc": "periodic",
+     "text": "use of the Company's \"at-the-market\" offering program"
+    }
+   },
+   "going_concern": false
+  },
+  "HUMA": {
+   "going_concern": true,
+   "ownership": "not assessed (fails on going concern)",
+   "stated_timing": "not assessed",
+   "quotes": {
+    "going_concern": {
+     "doc": "periodic",
+     "text": "These factors raise substantial doubt about the Company's ability to continue as a going concern"
+    }
+   }
+  },
+  "MGTX": {
+   "ownership": "RPGR product reacquired from Janssen: full ownership; $50m contingent milestone and royalties to Janssen on net sales from 2029-07-01",
+   "stated_timing": "not stated: the Japanese RPGR study is not mentioned in the 10-Q or 10-K",
+   "dilution": "ATM sales in 2026; Oberland Royalty Note Purchase Agreement",
+   "debt_due_before_readout": 0,
+   "covenant_min_cash": 0,
+   "one_offs": "operating cash inflows of $46.6m (Q4 2025) and $17.8m (Q1 2026) make trailing four quarters cash-positive",
+   "unclear": [
+    "Oberland Royalty Notes: repayment schedule and any maturity not confirmed from filing text"
+   ],
+   "flags": [
+    "Notes Purchase Agreement principal of $75.0m repaid"
+   ],
+   "quotes": {
+    "ownership": {
+     "doc": "periodic",
+     "text": "regaining full ownership and control of the RPGR Product and all associated future development and commercialization rights"
+    },
+    "royalty": {
+     "doc": "periodic",
+     "text": "net sales of RPGR Products beginning on or after July 1, 2029"
+    },
+    "notes_repaid": {
+     "doc": "periodic",
+     "text": "payment of the $75.0 million outstanding principal under the Notes Purchase Agreement"
+    },
+    "runway_statement": {
+     "doc": "periodic",
+     "text": "sufficient to enable us to fund our operating expenses and capital expenditure requirements into the second half of 2028"
+    }
+   },
+   "going_concern": false
+  },
+  "NTLA": {
+   "ownership": "Intellia leads the ATTR program; Regeneron shares ~25% of worldwide development costs and commercial profits",
+   "stated_timing": "not stated for MAGNITUDE-2 topline; enrollment completed Q3 2026; FDA lifted the clinical hold in January 2026",
+   "dilution": "ATM sales in 2026; OrbiMed credit facility",
+   "debt_due_before_readout": 0,
+   "covenant_min_cash": 50000000,
+   "flags": [
+    "OrbiMed credit facility matures 2031-09-04",
+    "covenant: $50m minimum liquidity deducted from cash"
+   ],
+   "quotes": {
+    "covenant": {
+     "doc": "periodic",
+     "text": "maintain liquidity of at least $ 50 million in controlled accounts"
+    },
+    "debt": {
+     "doc": "periodic",
+     "text": "The OrbiMed Credit Facility matures on September 4, 2031"
+    },
+    "ownership": {
+     "doc": "periodic",
+     "text": "Regeneron shares in approximately 25% of worldwide development costs and commercial profits for the ATTR program"
+    },
+    "hold": {
+     "doc": "periodic",
+     "text": "In January 2026, we announced that the FDA lifted the clinical hold on the IND for MAGNITUDE-2 for patients with ATTRv-PN"
+    }
+   },
+   "going_concern": false
+  },
+  "OTLK": {
+   "going_concern": true,
+   "ownership": "not assessed (fails on going concern)",
+   "stated_timing": "not assessed",
+   "quotes": {
+    "going_concern": {
+     "doc": "periodic",
+     "text": "There is substantial doubt about our ability to continue as a going concern"
+    }
+   }
+  },
+  "RNXT": {
+   "ownership": "not assessed (fails on runway)",
+   "stated_timing": "initial top-line TIGeR-PaC data 2H 2027",
+   "dilution": "pre-funded warrants and revenue milestone warrants from 2026 offering",
+   "flags": [
+    "10-Q prepared on a going-concern basis with an 'uncertainty' note but no substantial-doubt conclusion"
+   ],
+   "quotes": {
+    "timing": {
+     "doc": "periodic",
+     "text": "We anticipate initial top-line data from TIGeR-PaC in the second half of 2027"
+    },
+    "runway_statement": {
+     "doc": "periodic",
+     "text": "sufficient to fund our operating, investing and financing cash flow needs at least the next 12 months from the date of issuance of this report (i.e., into the second half of 2027)"
+    },
+    "gc_basis": {
+     "doc": "periodic",
+     "text": "have been prepared on a going concern basis and do not include any adjustments that may result from the outcome of this uncertainty"
+    }
+   },
+   "going_concern": false
+  },
+  "SRPT": {
+   "ownership": "commercial-stage; Roche holds options on ex-US rights to certain future Duchenne programs",
+   "stated_timing": "not stated for this study in the 10-Q",
+   "dilution": "convertible notes due 2027 and 2030",
+   "debt_due_before_readout": 0,
+   "covenant_min_cash": 0,
+   "one_offs": "$325.0m Roche collaboration revenue recognized Feb 2026; both burn figures are cash-positive",
+   "unclear": [
+    "ex-US rights to delandistrogene moxeparvovec not confirmed from 10-Q text"
+   ],
+   "flags": [
+    "$158.6m 2027 convertible notes due September 2027, within 12 months after readout (2027-05-31)"
+   ],
+   "quotes": {
+    "debt": {
+     "doc": "periodic",
+     "text": "the repayment of the remaining $158.6 million aggregate principal amount of the 2027 Notes due September 2027"
+    },
+    "roche": {
+     "doc": "periodic",
+     "text": "the Company granted Roche options to acquire ex-U.S. rights to certain future Duchenne development programs"
+    }
+   },
+   "going_concern": false
+  },
+  "VNDA": {
+   "ownership": "not assessed (fails on runway)",
+   "stated_timing": "not stated; tradipitant motion sickness NDA approved December 2025, so this registry study is an open-label safety study",
+   "quotes": {
+    "cash": {
+     "doc": "periodic",
+     "text": "our total cash and cash equivalents and marketable securities were $140.5 million"
+    },
+    "approved": {
+     "doc": "periodic",
+     "text": "the FDA approved the motion sickness NDA in December 2025"
+    }
+   },
+   "going_concern": false
+  },
+  "VOR": {
+   "ownership": "in-licensed from RemeGen: exclusive rights outside Greater China; up to $330m regulatory and $3.775bn sales milestones plus tiered royalties",
+   "stated_timing": "not stated in the 10-Q for UPSTREAM MG",
+   "dilution": "$150m 2026 ATM facility",
+   "debt_due_before_readout": 0,
+   "covenant_min_cash": 0,
+   "quotes": {
+    "cash": {
+     "doc": "periodic",
+     "text": "we had cash, cash equivalents and marketable securities of $481.6 million"
+    },
+    "ownership": {
+     "doc": "periodic",
+     "text": "granting the Company exclusive rights to develop and commercialize RemeGen's proprietary fusion protein compound, telitacicept (the \"Licensed Compound\"), outside of the People's Republic of China, Hong Kong, Macau and Taiwan"
+    },
+    "milestones": {
+     "doc": "periodic",
+     "text": "RemeGen is eligible to receive up to $ 330 million in regulatory milestone payments and up to $ 3.775 billion in sales milestone payments"
+    },
+    "royalty": {
+     "doc": "periodic",
+     "text": "RemeGen is entitled to receive tiered royalties on net sales of the Licensed Products"
+    },
+    "trial": {
+     "doc": "periodic",
+     "text": "Telitacicept is currently being evaluated for the treatment of gMG in a global Phase 3 clinical trial, UPSTREAM MG, for which we have assumed responsibility from RemeGen"
+    },
+    "atm": {
+     "doc": "periodic",
+     "text": "offer and sell shares of its common stock having an aggregate value of up to $150.0 million"
+    },
+    "runway_statement": {
+     "doc": "periodic",
+     "text": "will enable us to fund our operating expenses and capital expenditure requirements into early 2029"
+    }
+   },
+   "going_concern": false
+  },
+  "VTVT": {
+   "ownership": "vTv runs cadisegliatin trials outside the G42 Partner Territory at its own cost; G42 holds development and commercialization rights in the Partner Territory",
+   "stated_timing": "CATT1 topline mid-2027 (NCT06334133 matched to CATT1 by registry title)",
+   "dilution": "Common Warrants outstanding",
+   "debt_due_before_readout": 0,
+   "covenant_min_cash": 0,
+   "one_offs": "Q1 2026 operating cash inflow of $9.2m lengthens the trailing-four-quarter runway",
+   "flags": [
+    "cover page: 4,011,465 Class A and 92 Class B shares; matches price source"
+   ],
+   "quotes": {
+    "cash": {
+     "doc": "periodic",
+     "text": "As of September 30, 2026, we had cash and cash equivalents of $77.2 million"
+    },
+    "shares": {
+     "doc": "periodic",
+     "text": "Class A common stock, par value $0.01 per share 4,011,465 Class B common stock, par value $0.01 per share 92"
+    },
+    "timing": {
+     "doc": "periodic",
+     "text": "we expect to report topline results in mid-2027"
+    },
+    "ownership": {
+     "doc": "periodic",
+     "text": "G42 has the right to develop and commercialize cadisegliatin in the Partner Territory at its own cost"
+    },
+    "ownership2": {
+     "doc": "periodic",
+     "text": "the Company will conduct its clinical trials for cadisegliatin outside of the Partner Territory at its own cost"
+    }
+   },
+   "going_concern": false
+  }
+ }
+}

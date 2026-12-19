@@ -1,0 +1,149 @@
+{
+ "ticker": "VOR",
+ "cik": 1817229,
+ "sec_name": "Vor Biopharma Inc.",
+ "docs": {
+  "periodic": {
+   "form": "10-Q",
+   "accession": "0001193125-26-439905",
+   "filing_date": "2026-10-30",
+   "report_date": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817229/000119312526439905/vor-20260930.htm",
+   "text_path": "raw/stage3/text/1817229_0001193125-26-439905.txt"
+  },
+  "annual": {
+   "form": "10-K",
+   "accession": "0001193125-26-130451",
+   "filing_date": "2026-03-30",
+   "report_date": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817229/000119312526130451/vor-20251231.htm",
+   "text_path": "raw/stage3/text/1817229_0001193125-26-130451.txt"
+  }
+ },
+ "facts_retrieved_at": "2026-12-19T21:53:46Z",
+ "burn": {
+  "balance_date": "2026-09-30",
+  "ocf_ytd": -96370000,
+  "ocf_ytd_period": "2026-01-01..2026-09-30",
+  "ocf_q": -32746000,
+  "ocf_q_how": "derived 2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30",
+  "ocf_q_accn": "0001193125-26-439905",
+  "ocf_ttm": -119171000,
+  "ttm_quarters": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "quarters": {
+   "2026-09-30": -32746000,
+   "2026-06-30": -25378000,
+   "2026-03-31": -38246000,
+   "2025-12-31": -22801000
+  }
+ },
+ "cash": {
+  "cash": 78977000,
+  "cash_tag": "CashAndCashEquivalentsAtCarryingValue",
+  "cash_accn": "0001193125-26-439905",
+  "sti": 402574000,
+  "sti_tag": "MarketableSecuritiesCurrent",
+  "sti_all": {
+   "MarketableSecuritiesCurrent": 402574000
+  }
+ },
+ "xbrl_in_text": {
+  "cash": true,
+  "sti": true,
+  "ocf_ytd": true
+ },
+ "trials": [
+  {
+   "nct_id": "NCT06456580",
+   "bucket": "industry-led",
+   "sponsor_raw": "Vor Biopharma",
+   "primary_completion_date": "2027-03",
+   "primary_completion_type": "ESTIMATED",
+   "interventions": "Telitacicept | Placebo",
+   "conditions": "Generalized Myasthenia Gravis",
+   "flags_stage1": "month-precision date 2027-03 straddles window edge",
+   "flags_stage2": ""
+  }
+ ],
+ "snippets": {
+  "liquidity": [
+   "2025, respectively. As of September 30, 2026, we had an accumulated deficit of $1,522.1 million. As of September 30, 2026, we had cash, cash equivalents and marketable securities of $481.6 million. Based on our current operating plan, we expect that our cash, cash equivalents and marketable securities will enable us to fund our operating expenses and capital expenditure requirements into early 2029. Critical Accounting Estimates Our management's discus",
+   "fering expenses payable by us. The private placement closed on March 30, 2026. Cash Requirements As of September 30, 2026, we had cash, cash equivalents and marketable securities of $481.6 million. We will need to raise additional capital in the future to fund our planned future operations. 20 We expect that our existing cash, cash equivalents and marketable securities will enable us to fund our operating expenses and capital expenditure requirements i",
+   "uce or eliminate our research and product development programs or future commercialization efforts. As of September 30, 2026, our cash, cash equivalents and marketable securities were $481.6 million. We expect that our existing cash, cash equivalents and marketable securities as of September 30, 2026, will enable us to fund our operating expenses and capital expenditure requirements into early 2029. However, our operating plan may change as a result of f"
+  ],
+  "going_concern": [],
+  "runway_statement": [
+   "to fund our operations; \u2022 the period over which we estimate our existing cash, cash equivalents and marketable securities will be sufficient to fund our future operating expenses and capital expenditure requirements; \u2022 our competitive position and the development of and projections relating to our competition or our industry; \u2022 the impact of laws and regulations; and ii \u2022 our expectations regarding the ti"
+  ],
+  "atm_shelf": [
+   "net of shares withheld for taxes, exercise of stock options and ESPP purchases 65,639 \u2014 254 \u2014 \u2014 254 Issuance of common stock from at-the-market sales agreement, net of commissions 2,558,569 \u2014 48,396 \u2014 \u2014 48,396 Stock-based compensation expense \u2014 \u2014 9,942 \u2014 \u2014 9,942 Issuance of common stock from exercise of pre-funded warrants 4,349,596 1 92,081 \u2014 \u2014 92,082 Other comprehensive loss \u2014 \u2014 \u2014 ( 923 ) \u2014 ( 923 )",
+   "g of RSUs, net of shares withheld for taxes, and exercise of stock options 58,210 \u2014 1,935 \u2014 \u2014 1,935 Issuance of common stock from at-the-market sales agreement, net of commissions 540,750 1 20,256 \u2014 \u2014 20,257 Stock-based compensation expense \u2014 \u2014 8,029 \u2014 \u2014 8,029 Issuance of common stock from exercise of pre-funded warrants 2,145,673 1 62,677 \u2014 \u2014 62,678 Other comprehensive income \u2014 \u2014 \u2014 ( 2 ) \u2014 ( 2 ) Net",
+   "for tax withholdings upon vesting of restricted stock unit awards ( 197 ) ( 106 ) Proceeds from the issuance of common stock from at-the-market sales agreement, net of commissions 48,396 20,257 Proceeds from issuance of common stock in private placement 74,999 \u2014 Net cash provided by financing activities 123,414 196,008 Net (decrease) increase in cash, cash equivalents and restricted cash equivalents ",
+   "9 million after deducting offering expenses (the \"March 2026 Private Placement\"). The private placement closed on March 30, 2026. At-the-Market Sales During the three months ended September 30, 2026, the Company sold 2,558,569 shares of common stock under the existing at-the-market sales agreement with Stifel, Nicolaus & Company, Incorporated as the agent (the \"Stifel ATM Facility\"). The shares were ",
+   "to its representation on the Company's board of directors. 14. Subsequent Events On October 30, 2026, the Company entered into an at-the-market sales agreement with William Blair & Company, L.L.C. and RBC Capital Markets, LLC (collectively, the \"Agents\"), as sales agents (the \"2026 ATM Facility\"). Pursuant to the 2026 ATM Facility, the Company may, from time to time, offer and sell shares of its comm",
+   "ferings of an indeterminate amount of common stock, preferred stock, debt securities, warrants, units or any combination thereof. At-the-Market Sales Agreements In December 2022, we entered into a Sales Agreement with Stifel, Nicolaus & Company, Incorporated (\"Stifel\") as the agent (the \"Stifel ATM Facility\"). Pursuant to the Stifel ATM Facility, we offered and sold shares of common stock with an agg"
+  ],
+  "warrants_converts": [
+   "osts 5,338,078 \u2014 74,906 \u2014 \u2014 74,906 Stock-based compensation expense \u2014 \u2014 8,870 \u2014 \u2014 8,870 Issuance of common stock from exercise of pre-funded warrants 10,126,956 1 150,445 150,446 Other comprehensive loss \u2014 \u2014 \u2014 ( 747 ) \u2014 ( 747 ) Net loss \u2014 \u2014 \u2014 \u2014 ( 219,582 ) ( 219,582 ) Balance at March 31, 2026 54,185,582 $ 19 $ 1,222,823 $ ( 706 ) $ ( 1,372,557 ) $ ( 150,421 ) Issuance of common stock upon vesting of RSUs,",
+   "te placement \u2014 \u2014 ( 14 ) \u2014 \u2014 ( 14 ) Stock-based compensation expense \u2014 \u2014 9,399 \u2014 \u2014 9,399 Issuance of common stock from exercise of pre-funded warrants 269,874 \u2014 3,867 \u2014 \u2014 3,867 Other comprehensive loss \u2014 \u2014 \u2014 ( 216 ) \u2014 ( 216 ) Net loss \u2014 \u2014 \u2014 \u2014 ( 62,810 ) ( 62,810 ) Balance at June 30, 2026 54,455,751 $ 19 $ 1,236,073 $ ( 922 ) $ ( 1,435,367 ) $ ( 200,197 ) Issuance of common stock upon vesting of RSUs, net o",
+   "ions 2,558,569 \u2014 48,396 \u2014 \u2014 48,396 Stock-based compensation expense \u2014 \u2014 9,942 \u2014 \u2014 9,942 Issuance of common stock from exercise of pre-funded warrants 4,349,596 1 92,081 \u2014 \u2014 92,082 Other comprehensive loss \u2014 \u2014 \u2014 ( 923 ) \u2014 ( 923 ) Net loss \u2014 \u2014 \u2014 \u2014 ( 86,727 ) ( 86,727 ) Balance at September 30, 2026 61,429,555 $ 20 $ 1,386,746 $ ( 1,845 ) $ ( 1,522,094 ) $ ( 137,173 ) Common Stock Additional Paid-In Accumulat",
+   "ssions 540,750 1 20,256 \u2014 \u2014 20,257 Stock-based compensation expense \u2014 \u2014 8,029 \u2014 \u2014 8,029 Issuance of common stock from exercise of pre-funded warrants 2,145,673 1 62,677 \u2014 \u2014 62,678 Other comprehensive income \u2014 \u2014 \u2014 ( 2 ) \u2014 ( 2 ) Net loss \u2014 \u2014 \u2014 \u2014 ( 812,684 ) ( 812,684 ) Balance at September 30, 2025 9,026,922 $ 15 $ 650,319 $ 12 $ ( 2,875,833 ) $ ( 2,225,487 ) The accompanying notes are an integral part of th",
+   "ation expense 103 2,864 Non-cash lease expense 329 5,540 Stock-based compensation 28,211 11,806 Transaction costs for issuance of pre-funded warrants \u2014 643 Change in fair value of warrant liabilities 240,549 2,090,379 Interest amortization on marketable securities ( 1,378 ) ( 33 ) Loss on sale of property and equipment \u2014 3,303 Acquisition of in-process research and development \u2014 177,377 Changes in operatin",
+   "from financing activities Payment of issuance costs related to private placements ( 234 ) ( 1,194 ) Proceeds from the issuance of pre-funded warrants \u2014 175,000 Proceeds from exercise of pre-funded warrants 3 \u2014 Proceeds from stock option exercises and the issuance of shares under ESPP 447 2,051 Repurchases of shares for tax withholdings upon vesting of restricted stock unit awards ( 197 ) ( 106 ) Proceeds f"
+  ],
+  "debt_covenants": [
+   "eeable future. Instead, we plan to retain any earnings to maintain and expand our existing 64 operations. In addition, any future credit facility that we enter into may contain terms prohibiting or limiting the amount of dividends that may be declared or paid on our common stock. As a result, capital appreciation, if any, of our common stock will be stockholders' sole source of gain for the foreseeable"
+  ],
+  "ownership": [
+   "censed Compound in all territories other than Greater China, with the right to grant sublicenses. The Company also received a non-exclusive license to manufacture the Licensed Compound and any resulting licensed products (\"Licensed Products\") worldwide solely for use in the licensed territory. The Company is responsible for all development, regulatory and commercialization activities and costs in the lic",
+   "e in-licensed telitacicept from RemeGen Co., Ltd. (\"RemeGen\"). Pursuant to our license agreement with RemeGen, we were granted an exclusive license to develop and commercialize telitacicept outside of the Greater China region, which includes mainland China, Hong Kong, Macau and Taiwan. RemeGen retains development and commercialization rights in Greater China. Telitacicept is approved in China for the tre",
+   "evelop and commercialize telitacicept in all territories other than Greater China, with the right to grant sublicenses, and a non-exclusive license to manufacture the telitacicept worldwide for use in the licensed territory. We are dependent on the patents, know-how and proprietary technology licensed from RemeGen for the development and, if approved, commercialization of telitacicept. Any termination of",
+   "ions may be, and some of our future owned and licensed patents may be, co-owned with third parties. If we are unable to obtain an exclusive license to any such third-party co-owners' interest in such patents or patent applications, such co-owners may be able to license their rights to other third parties, including our competitors, and our competitors could market competing products and technology. In ad",
+   "overnmental purpose. In addition, the U.S. government has the right to require us to grant exclusive, partially exclusive, or non-exclusive licenses to any such intellectual property rights to a third party if it determines that: (i) adequate steps have not been taken to commercialize the invention; (ii) government action is necessary to meet public health or safety needs; or (iii) government action is n",
+   " issued a warrant to purchase up to 16,000,000 shares of the Company's common stock as partial consideration for the Telitacicept License Agreement (as defined below) to a subsidiary of RemeGen Co., Ltd. (\"RemeGen Warrant\"). Refer to Note 10 for additional information on the license arrangement. The 2025 PIPE Warrants and RemeGen Warrant are collectively referred to as the 2025 Warrants. The 2025 Warrant"
+  ],
+  "timing": [
+   "and any future product candidates for any indication; \u2022 the anticipated timing and availability of clinical trial data, including topline data; \u2022 our ability to identify patients with the diseases treated by our product candidate and any future product candidates, and to enroll patients in clinical trials; \u2022 our expectations regarding the market acceptance and opportunity for and clinical utili",
+   "in the United States, Europe, Japan and other countries. In September 2026, we announced completion of enrollment in UPSTREAM MG. Topline data from the trial is anticipated in the first half of 2027. Telitacicept was evaluated by RemeGen in a Phase 3 clinical trial in patients with gMG in China. In October 2025, the 48-week data from Part B of the Phase 3 trial were presented at the American As",
+   "o patients; and \u2022 our reputation and physician or patient acceptance of our product candidates, if approved, may suffer. Interim, topline and preliminary data from our clinical trials that we announce or publish from time to time may change as more subject data become available and are subject to audit and verification procedures that could result in material changes in the final data. From tim",
+   "fication procedures that could result in material changes in the final data. From time to time, we may publicly disclose interim, topline or preliminary data from our clinical trials, which are based on a preliminary analysis of then-available data, and the results and related findings and conclusions are subject to change following a full analysis of all data related to the particular trial. W",
+   "In addition, we may 30 report preliminary analyses of only certain endpoints rather than all endpoints. As a result, the interim, topline or preliminary results that we report may differ from future results of the same trials, or different conclusions or considerations may qualify such results, once additional data have been received and fully evaluated. Topline data also remain subject to audi",
+   " may result in the final data being materially different from the preliminary data we previously published. As a result, interim, topline and preliminary data should be viewed with caution until the final data are available. We may also disclose interim data from our clinical trials. Interim data from clinical trials that we may complete are subject to the risk that one or more of the clinical "
+  ],
+  "annual_ownership": [
+   "e in-licensed telitacicept from RemeGen Co., Ltd. (\"RemeGen\"). Pursuant to our license agreement with RemeGen, we were granted an exclusive license to develop and commercialize telitacicept outside of the Greater China region, which includes mainland China, Hong Kong, Macau and Taiwan. RemeGen retains development and commercialization rights in Greater China. Telitacicept is approved in China for the tre",
+   "m-cel, VCAR33 and VADC45 and assigned certain license agreements related to these product candidates to the buyers, including the exclusive license agreement with The Trustees of Columbia University in the City of New York and patent license agreement with the U.S. Department of Health and Human Services, as represented by National Cancer Institute of the National Institutes of Health. Recent Events On M",
+   "ept and related products in all territories other than Greater China, with the right to grant sublicenses. We also received a non-exclusive license to manufacture the licensed products worldwide solely for use in the licensed territory. In exchange, RemeGen received an exclusive, perpetual and irrevocable license under our intellectual property to exploit and manufacture the licensed products in Greater ",
+   "lop and commercialize telitacicept in all 50 territories other than Greater China, with the right to grant sublicenses, and a non-exclusive license to manufacture the telitacicept worldwide for use in the licensed territory. We are dependent on the patents, know-how and proprietary technology licensed from RemeGen for the development and, if approved, commercialization of telitacicept. Any termination of",
+   "ions may be, and some of our future owned and licensed patents may be, co-owned with third parties. If we are unable to obtain an exclusive license to any such third-party co-owners' interest in such patents or patent applications, such co-owners may be able to license their rights to other third parties, including our competitors, and our competitors could market competing products and technology. In ad",
+   "overnmental purpose. In addition, the U.S. government has the right to require us to grant exclusive, partially exclusive, or non-exclusive licenses to any such intellectual property rights to a third party if it determines that: (i) adequate steps have not been taken to commercialize the invention; (ii) government action is necessary to meet public health or safety needs; or (iii) government action is n"
+  ],
+  "annual_debt_covenants": [
+   "reseeable future. Instead, we plan to retain any earnings to maintain and expand our existing operations. In addition, any future credit facility that we enter into may contain terms prohibiting or limiting the amount of dividends that may be declared or paid on our common stock. As a result, capital appreciation, if any, of our common stock will be stockholders' sole source of gain for the foreseeable",
+   "ote 15 for more information. Cash and Cash Equivalents The Company considers highly-liquid investments purchased with an original maturity date of ninety days or less from the date of purchase to be cash equivalents. Cash and cash equivalents include cash held in banks and amounts held in money market funds. Cash equivalents are stated at cost, which approximates market value. Marketable Securities I"
+  ],
+  "annual_atm_shelf": [
+   "tent that we raise additional capital through the sale of equity or convertible debt securities, including through the use of our at-the-market facility, our stockholders' ownership interest will be diluted, and the terms of these securities may include liquidation or other preferences that adversely affect rights of our common stockholders. Debt financing and preferred equity financing, if available",
+   "common stock in the December 2025 Private Placement (as defined below), the 2026 Private Placement and sales made pursuant to our at-the-market facility. In addition, in December 2024, we issued and sold to certain institutional investors an aggregate of (i) 2,793,562 shares of common stock and (ii) warrants to purchase up to 3,491,953 shares of common stock (the \"2024 Warrants\"). In June 2025, we is",
+   "December 31, 2025, $164.2 million remained available under the shelf registration statement, including $48.9 million reserved for at-the market offerings discussed below. At-the-Market Sales Agreements In December 2022, we entered into a Sales Agreement with Stifel, Nicolaus & Company, Incorporated (\"Stifel\") as the agent (the \"Stifel ATM Facility\"). Pursuant to the Stifel ATM Facility, we may offer ",
+   "axes, exercise of stock options, and issuance of common stock under ESPP 37,711 \u2014 ( 56 ) \u2014 \u2014 ( 56 ) Issuance of common stock from at-the-market sales agreement 12,454 \u2014 302 \u2014 \u2014 302 Stock-based compensation expense \u2014 \u2014 9,847 \u2014 \u2014 9,847 Issuance of common stock from private placement, net of issuance costs 2,793,562 6 52,656 52,662 Other comprehensive income, net of tax \u2014 \u2014 \u2014 99 \u2014 99 Net loss \u2014 \u2014 \u2014 \u2014 ( ",
+   "taxes, exercise of stock options, and issuance of common stock under ESPP 115,297 \u2014 1,926 \u2014 \u2014 1,926 Issuance of common stock from at-the-market sales agreement 1,910,861 1 70,105 \u2014 \u2014 70,106 Stock-based compensation expense \u2014 \u2014 18,912 \u2014 \u2014 18,912 Issuance of common stock from private placement, net of issuance costs 13,876,032 2 149,883 \u2014 \u2014 149,885 Issuance of common stock from exercise of pre-funded w",
+   "elated to underwritten public offering and private placements ( 1,325 ) ( 2,325 ) Proceeds from the issuance of common stock from at-the-market sales agreement, net of issuance costs 70,106 275 Payment for tax withholdings upon vesting of restricted stock unit awards ( 254 ) ( 333 ) Proceeds from stock option exercises and the issuance of shares under ESPP 2,180 225 Net cash provided by financing act"
+  ],
+  "drug_mentions": [
+   "siness to date and to assess our future viability. \u2022 We are substantially dependent on the success of our lead product candidate, telitacicept. If we are unable to complete development of, obtain approval for and commercialize telitacicept in a timely manner, our business will be harmed. \u2022 We may derive results and data for telitacicept from clinical trials conducted by RemeGen; our access to the cl",
+   "NANCIAL STATEMENTS (UNAUDITED) 1. Nature of the Business Vor Biopharma Inc. (the \"Company\") is a clinical-stage company advancing telitacicept, a novel, dual-target recombinant fusion protein that inhibits both BLyS (BAFF) and APRIL\u2014two key cytokines involved in B cell survival and autoantibody production. This dual-target mechanism reduces autoreactive B cells and autoantibody production, key drive",
+   "5 the Company issued a warrant to purchase up to 16,000,000 shares of the Company's common stock as partial consideration for the Telitacicept License Agreement (as defined below) to a subsidiary of RemeGen Co., Ltd. (\"RemeGen Warrant\"). Refer to Note 10 for additional information on the license arrangement. The 2025 PIPE Warrants and RemeGen Warrant are collectively referred to as the 2025 Warrants",
+   "asurement of lease liabilities Operating cash flows for operating leases $ 118 $ 10,232 $ 338 $ 11,920 10. Significant Agreements Telitacicept License Agreement On June 25, 2025, the Company and RemeGen Co., Ltd. (\"RemeGen\") entered into a license agreement (the \"Telitacicept License Agreement\") granting the Company exclusive rights to develop and commercialize RemeGen's proprietary fusion protein c",
+   "nse Agreement\") granting the Company exclusive rights to develop and commercialize RemeGen's proprietary fusion protein compound, telitacicept (the \"Licensed Compound\"), outside of the People's Republic of China, Hong Kong, Macau and Taiwan (collectively, \"Greater China\"). RemeGen retains all rights to the Licensed Compound in Greater China. Under the License Agreement, the Company received an exclu",
+   "lization activities and costs in the licensed territory, including the conduct of clinical trials and regulatory submissions. The Telitacicept License Agreement established a joint steering committee (\"JSC\") to oversee the ongoing development and commercialization of telitacicept. The JSC comprises an equal number of senior-level executives from each party; however, final decision-making authority a",
+   " RemeGen was paid during the year ended December 31, 2025. The Company incurred $ 0.2 million in transaction costs related to the Telitacicept License Agreement during the year ended December 31, 2025. The Company accounted for the Telitacicept License Agreement as an asset acquisition as substantially all of the value received was concentrated in the Licensed Compound which does not have an alterna",
+   "set acquisitions as an operating cash outflow on the condensed consolidated statement of cash flows. Pursuant to the terms of the Telitacicept License Agreement, RemeGen is eligible to receive up to $ 330 million in regulatory milestone payments and up to $ 3.775 billion in sales milestone payments. In addition, RemeGen is entitled to receive tiered royalties on net sales of the Licensed Products in"
+  ]
+ }
+}

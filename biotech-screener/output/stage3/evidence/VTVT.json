@@ -1,0 +1,127 @@
+{
+ "ticker": "VTVT",
+ "cik": 1641489,
+ "sec_name": "vTv Therapeutics Inc.",
+ "docs": {
+  "periodic": {
+   "form": "10-Q",
+   "accession": "0001641489-26-000036",
+   "filing_date": "2026-11-05",
+   "report_date": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1641489/000164148926000036/vtvt-20260930.htm",
+   "text_path": "raw/stage3/text/1641489_0001641489-26-000036.txt"
+  },
+  "annual": {
+   "form": "10-K",
+   "accession": "0001641489-26-000010",
+   "filing_date": "2026-03-10",
+   "report_date": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1641489/000164148926000010/vtvt-20251231.htm",
+   "text_path": "raw/stage3/text/1641489_0001641489-26-000010.txt"
+  }
+ },
+ "facts_retrieved_at": "2026-12-19T21:50:26Z",
+ "burn": {
+  "balance_date": "2026-09-30",
+  "ocf_ytd": -12477000,
+  "ocf_ytd_period": "2026-01-01..2026-09-30",
+  "ocf_q": -10188000,
+  "ocf_q_how": "derived 2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30",
+  "ocf_q_accn": "0001641489-26-000036",
+  "ocf_ttm": -21728000,
+  "ttm_quarters": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "quarters": {
+   "2026-09-30": -10188000,
+   "2026-06-30": -11443000,
+   "2026-03-31": 9154000,
+   "2025-12-31": -9251000
+  }
+ },
+ "cash": {
+  "cash": 77164000,
+  "cash_tag": "CashAndCashEquivalentsAtCarryingValue",
+  "cash_accn": "0001641489-26-000036",
+  "sti": 0.0,
+  "sti_tag": "",
+  "sti_all": {}
+ },
+ "xbrl_in_text": {
+  "cash": true,
+  "sti": false,
+  "ocf_ytd": true
+ },
+ "trials": [
+  {
+   "nct_id": "NCT06334133",
+   "bucket": "industry-led",
+   "sponsor_raw": "vTv Therapeutics",
+   "primary_completion_date": "2027-04",
+   "primary_completion_type": "ESTIMATED",
+   "interventions": "Cadisegliatin 800 mg QD | Cadisegliatin 800 mg BID | Placebo",
+   "conditions": "Diabetes Mellitus, Type 1",
+   "flags_stage1": "",
+   "flags_stage2": ""
+  }
+ ],
+ "snippets": {
+  "liquidity": [],
+  "going_concern": [],
+  "runway_statement": [],
+  "atm_shelf": [
+   " the original issuance date of the Pre-Funded Warrants. 14 Table of Contents ATM Offering On February 28, 2024, we entered into a sales agreement (the \"TD Cowen Sales Agreement\") with Cowen and Company, LLC (\"TD Cowen\"), pursuant to which we may offer and sell, from time to time, through or to TD Cowen, as sales agent or principal, shares of our Class A common stock, having an aggregate offering price ",
+   " float in any 12-calendar month period, so long as our public float remains below $ 75.0 million. Under the terms of the TD Cowen Sales Agreement, we will pay TD Cowen a commission of 3.0 % of the aggregate proceeds from the sale of shares and reimburse certain legal fees or other disbursements. On September 17, 2024, the Company sold 179,400 shares of Class A common stock under the TD Cowen ATM Offeri",
+   "h additional funding are not yet known and we can provide no assurance that these plans will be successful. ATM Offering TD Cowen Sales Agreement On February 28, 2024, we entered into a sales agreement (the \"TD Cowen Sales Agreement\") with Cowen and Company, LLC (\"TD Cowen\"), pursuant to which we may offer and sell, from time to time, through or to TD Cowen, as sales agent or principal, shares of our C",
+   "c float in any 12-calendar month period, so long as our public float remains below $75.0 million. Under the terms of the TD Cowen Sales Agreement, we will pay TD Cowen a commission of 3.0% of the aggregate proceeds from the sale of shares and reimburse certain legal fees or other disbursements. On September 17, 2024, the Company sold 179,400 shares of Class A common stock under the TD Cowen ATM Offerin",
+   "t proceeds of $2.5 million, leaving $47.5 million available to be sold. The shares are offered and sold pursuant to the Company's shelf registration statement on Form S-3. Cash Flows Nine Months Ended September 30, 2026 2025 (dollars in thousands) Net cash used in operating activities $ (12,477) $ (16,004) Net cash provided by financing activities 709 77,762 Net (decrease) increase in cash and cash equiva",
+   "aving an aggregate offering price of up to $ 50.0 million (the \"TD Cowen ATM Offering\"). Pursuant to General Instruction I.B.6 of Form S-3, at no time will we sell securities registered on the registration statement relating to the TD Cowen ATM Offering with an aggregate amount exceeding one-third of our public float in any 12-calendar month period, so long as our public float remains below $ 75"
+  ],
+  "warrants_converts": [
+   "n \u2014 \u2014 \u2014 \u2014 1,965 \u2014 1,965 Issuance of common stock upon exercise of stock options 16,428 \u2014 \u2014 \u2014 317 \u2014 317 Issuance of common stock - Pre-Funded Warrants exercised 39,024 1 \u2014 \u2014 \u2014 \u2014 1 Issuance of common stock - Common Warrants exercised 17,210 \u2014 \u2014 \u2014 391 \u2014 391 Conversion of Class B Common Stock to Class A Common Stock \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 Balances at September 30, 2026 4,011,465 $ 40 92 $ \u2014 $ 396,878 $ ( 327,232 ) $ 69",
+   "on shares and equity classified warrants, net of offering costs 682,018 7 \u2014 \u2014 77,469 \u2014 77,476 \u2014 77,476 Issuance of common stock - Pre-Funded Warrants exercised 61,677 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 Conversion of Class B common stock to Class A common stock 577,108 6 ( 577,108 ) ( 6 ) \u2014 \u2014 \u2014 \u2014 \u2014 Reclassification of noncontrolling interest to additional paid-in capital \u2014 \u2014 \u2014 \u2014 ( 2,004 ) \u2014 ( 2,004 ) 2,004 \u2014 Net loss attribut",
+   "n \u2014 \u2014 \u2014 \u2014 5,080 \u2014 5,080 Issuance of common stock upon exercise of stock options 16,428 \u2014 \u2014 \u2014 317 \u2014 317 Issuance of common stock - Pre-Funded Warrants exercised 39,024 1 \u2014 \u2014 \u2014 \u2014 1 Issuance of common stock - Common Warrants exercised 17,210 \u2014 \u2014 \u2014 391 \u2014 391 Conversion of Class B Common Stock to Class A Common Stock 149 \u2014 ( 149 ) \u2014 \u2014 \u2014 \u2014 Balances at September 30, 2026 4,011,465 $ 40 92 $ \u2014 $ 396,878 $ ( 327,23",
+   "ication of noncontrolling interest to additional paid-in capital \u2014 \u2014 \u2014 \u2014 ( 2,004 ) \u2014 ( 2,004 ) 2,004 \u2014 Issuance of common stock - Pre-Funded Warrants exercised 61,677 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 Net loss attributable to noncontrolling interest \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 ( 4,106 ) ( 4,106 ) Balances at September 30, 2025 3,938,018 $ 39 241 $ \u2014 $ 390,058 $ ( 319,554 ) $ 70,543 $ \u2014 $ 70,543 The accompanying notes are an integral part",
+   "d and Common Warrants, net of offering costs \u2014 77,476 Proceeds from the exercise of stock options 317 9 Proceeds from exercise of Pre-Funded Warrants 1 \u2014 Proceeds from exercise of Common Warrants 391 \u2014 Taxes paid related to net share settlement of equity awards \u2014 ( 51 ) Proceeds from debt issuance \u2014 392 Repayment of notes payable \u2014 ( 64 ) Net cash provided by financing activities 709 77,762 Net (decrease) ",
+   "September 30, 2026, the Company does not have any commercialized licensed products. Note 6: Stockholders' Equity Common Stock and Pre-Funded Warrants In August 2025, the Company entered into a securities purchase agreement with certain Private Placement Investors pursuant to which the Company issued and sold an aggregate of 682,018 shares of Class A common stock at a purchase price of $ 15.265 per share, P"
+  ],
+  "debt_covenants": [],
+  "ownership": [
+   "ation of private placements of common and preferred equity, research collaboration agreements, upfront and milestone payments for license agreements, debt and equity financings and the completion of its IPO in August 2015. As of September 30, 2026, the Company had an accumulated deficit of $ 327.2 million and has generated net losses in each year of its existence. As of September 30, 2026, the Company's ",
+   "sources included cash and cash equivalents of $ 77.2 million. On January 30, 2026, the Company entered into a Second Amendment to License Agreement with Newsoara Biopharma Co., Ltd. (\"Newsoara\") (the \"Second Amendment\"). Under the Second Amendment, Newsoara's rights in the Company's PDE4 inhibitor, HPP737 , expanded to include all countries of the world upon Newsoara's payment of the upfront fee of $ 20.",
+   "emnification provisions. Contemporaneously with the G42 Purchase Agreement, in 2022, the Company entered into a collaboration and license agreement (the \"Collaboration Agreement\") with Cogna Technology Solutions LLC, an affiliate of G42 Investments, with those rights transferring to G42 Healthcare Research Technology Projects LLC (\"G42\"), an affiliate of G42 Investments. The Collaboration Agreement requi",
+   " supply as of those dates. $ 0.5 million remains deferred and recorded in contract liabilities as of September 30, 2026. Newsoara License Agreement The Company is party to a license agreement with Newsoara Biopharma Co., Ltd., (\"Newsoara\") (the \"Newsoara License Agreement\") under which Newsoara obtained an exclusive and sublicensable license to develop and commercialize the Company's phosphodiesterase ty",
+   " Macau, Taiwan and other pacific rim countries (collectively, the \"Newsoara License Territory\"). Additionally, under the Newsoara License Agreement, the Company obtained a non-exclusive, sublicensable, royalty-free license to develop and commercialize certain Newsoara patent rights and know-how related to the Company's PDE4 program for therapeutic uses in humans outside of the Newsoara License Territory.",
+   "Territory. In accordance with ASC 606, the Company identified all of the performance obligations at the inception of the Newsoara License Agreement. The significant obligations were determined to be the license and the technology transfer services. The Company determined that the license and technology transfer services represent a single performance obligation because they were not capable of being dist"
+  ],
+  "timing": [
+   "2.71 per share and expire upon the earlier of the fifth anniversary of issuance or 90 days following the announcement of positive top-line data from the Company's ongoing CATT1 clinical trial. As of September 30, 2026, 4,544,504 of the 2025 Pre-Funded Warrants and 5,226,522 Common Warrants were still outstanding. In February 2024, the Company entered into a securities purchase agreement with cer",
+   " Therapy in Type 1 Diabetes (CATT1) study. A total of 166 patients were randomized in the study and the Company expects to report topline results from the CATT1 study in mid-2027. On October 27, 2026, the Company announced that the first participant had been randomized in its Phase 2a Hybrid CATT1 pilot study evaluating cadisegliatin in individuals with T1D who use hybrid closed-loop (\"HCL\") in",
+   "6, we announced the completion of enrollment in the CATT1 trial, with a total of 166 patients randomized, and we expect to report topline results in mid-2027. In 2025, the Company completed a food effect study in healthy volunteers that investigated the effect of fasting, low fat, and high fat meals on the absorption of cadisegliatin. The study showed significantly higher cadisegliatin exposure",
+   "ier to occur of (i) the fifth anniversary of the issuance of the Warrants and (ii) 90 days following the announcement of positive top-line data from the Company's ongoing CATT1 clinical trial. We are evaluating several financing strategies to increase our cash reserves, including direct equity investments and the potential licensing and monetization of other Company programs. The timing and avai"
+  ],
+  "annual_ownership": [
+   " a third party, sells all or substantially all of its assets related to cadisegliatin to a third party or grants a third party an exclusive license to develop, commercialize and manufacture cadisegliatin in the United States. If neither of these events happen within five years of the date of the issuance of the CinRx Warrants, the CinRx Warrants will expire and will not be exercisable by CinRx. The exerc",
+   "ntinue to advance the research and development of our other pipeline candidates through collaborations with academic partners and license agreements. 4 Table of Contents Our Pipeline The following table summarizes our current drug candidates and their respective stages of development: Our Strategy Our primary goal is to advance the development of our lead program cadisegliatin , a novel, oral, liver-sele",
+   "am for cadisegliatin ( TTP399 ) and, together with cash on hand and the upfront payment received from the recent amendment to the license agreement covering our PDE4 inhibitor ( HPP737 ), we expect it to provide funding well past topline data from the CATT1 clinical trial. The key components of our business strategy are: \u2022 Continuing to advance cadisegliatin (TTP399) as a potential treatment for diabetes",
+   "ne drug candidates as current internal resources are focused mainly on the development of cadisegliatin . We recently amended our license agreement with our partner, Newsoara BioPharma Co., Ltd. (\"Newsoara\"), to make it a global license to our PDE4 inhibitor ( HPP737 ), which included a $20.0 million upfront payment. Under the amendment, we are conditionally entitled to receive milestone payments totalin",
+   "sions. Contemporaneously with the G42 Purchase Agreement, effective on May 31, 2022, the Company entered into a collaboration and license agreement (the \"Cogna Agreement\") with Cogna Technology Solutions LLC, an affiliate of G42 Investments (\"Cogna\"), which requires Cogna to work with the Company in performing clinical trials for the Company's compound cadisegliatin (the \"Licensed Product\") as well as jo",
+   "vitro, and activity in multiple animal models of inflammation. A HPP737 and Newsoara Biopharma On May 31, 2018, we entered into a license agreement with Newsoara (the \"Newsoara License Agreement\"), under which Newsoara obtained an exclusive and sublicensable license to develop and commercialize our PDE4 program, including the compound HPP737 , in China and other Pacific Rim territories (collectively, the"
+  ],
+  "annual_debt_covenants": [
+   "restrictions on distributions that would either violate any contract or agreement to which vTv LLC is then a party, including the Loan Agreement or any other potential debt agreements, or any applicable law, or that would have the effect of rendering vTv LLC insolvent. If vTv LLC does not distribute sufficient funds for us to pay our taxes or other liabilities, we may have to borrow funds, which could"
+  ],
+  "annual_atm_shelf": [
+   "bmission for filing. We cannot be certain that any of these submissions will be accepted for filing and reviewed by the FDA, or that the marketing approval application submissions to any other regulatory authorities will be accepted for filing and review by those authorities. We cannot be certain that we will be able to respond to any regulatory requests during the review period in a timely manner, o",
+   "nd our research and development programs other than the funds we may raise through the sale of our Class A common stock under our sales agreement (the \"TD Cowen Sales Agreement\") with Cowen & Company, LLC (\"TD Cowen\") (the \"TD Cowen ATM Offering\"). As of March 10, 2026, there remains $47.5 million of availability under the TD Cowen ATM Offering. At no time will we sell shares of our Class A common stoc",
+   " of the world upon Newsoara's payment of the upfront fee of $20.0 million. See Note 15 for further details. ATM Offering TD Cowen Sales Agreement On February 28, 2024, we entered into a sales agreement (the \"TD Cowen Sales Agreement\") with Cowen and Company, LLC (\"TD Cowen\") pursuant to which we may offer and sell, from time to time, through or to TD Cowen, as sales agent or principal, shares of our Cl",
+   "endar month period pursuant to General Instruction I.B.6 of Form S-3 . We are not obligated to sell any shares under the TD Cowen Sales Agreement. Under the terms of the TD Cowen Sales Agreement, we will pay TD Cowen a commission of 3% of the aggregate proceeds from the sale of shares and reimburse certain legal fees or other disbursements. As of December 31, 2025, we have sold 179,400 shares of Class ",
+   "ancial Statements F- 8 (a)(2) Financial Statement Schedules Not applicable (a)(3) List of Exhibits Exhibit Number Description 1.1 Sales Agreement, dated February 28, 2024, by and between vTv Therapeutics Inc. and Cowen and Company, LLC (incorporated by reference from Exhibit 1.1 to the Company's Form 8-K, filed February 28, 2024 (File No. 001-37524)). 3.1 Amended and Restated Certificate of Incorporati",
+   "ails on financing transactions for the years ended December 31, 2025 and 2024. On February 28, 2024, we entered into the TD Cowen Sales Agreement, pursuant to which we may offer and sell, from time to time, through or to TD Cowen, as sales agent or principal, shares of our Class A common stock, having an aggregate offering price of up to $ 50.0 million (the \"TD Cowen ATM Offering\"). Pursuant to General"
+  ],
+  "drug_mentions": []
+ }
+}

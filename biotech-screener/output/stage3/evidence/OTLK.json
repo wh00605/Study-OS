@@ -1,0 +1,126 @@
+{
+ "ticker": "OTLK",
+ "cik": 1649989,
+ "sec_name": "Outlook Therapeutics, Inc.",
+ "docs": {
+  "periodic": {
+   "form": "10-K",
+   "accession": "0001104659-26-139146",
+   "filing_date": "2026-12-18",
+   "report_date": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649989/000110465926139146/otlk-20260930x10k.htm",
+   "text_path": "raw/stage3/text/1649989_0001104659-26-139146.txt"
+  }
+ },
+ "facts_retrieved_at": "2026-12-19T21:53:39Z",
+ "burn": {
+  "balance_date": "2026-09-30",
+  "ocf_ytd": -64902913,
+  "ocf_ytd_period": "2025-10-01..2026-09-30",
+  "ocf_q": -21125225,
+  "ocf_q_how": "derived 2025-10-01..2026-09-30 minus 2025-10-01..2026-06-30",
+  "ocf_q_accn": "0001104659-26-139146",
+  "ocf_ttm": -64902913,
+  "ttm_quarters": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "quarters": {
+   "2026-09-30": -21125225,
+   "2026-06-30": -21010522,
+   "2026-03-31": -7828055,
+   "2025-12-31": -14939111
+  }
+ },
+ "cash": {
+  "cash": 41122219,
+  "cash_tag": "CashAndCashEquivalentsAtCarryingValue",
+  "cash_accn": "0001104659-26-139146",
+  "sti": 0.0,
+  "sti_tag": "",
+  "sti_all": {}
+ },
+ "xbrl_in_text": {
+  "cash": true,
+  "sti": false,
+  "ocf_ytd": false
+ },
+ "trials": [
+  {
+   "nct_id": "NCT05112861",
+   "bucket": "industry-led",
+   "sponsor_raw": "Outlook Therapeutics, Inc.",
+   "primary_completion_date": "2027-12",
+   "primary_completion_type": "ESTIMATED",
+   "interventions": "bevacizumab",
+   "conditions": "Age-Related Macular Degeneration | Neovascular Age-related Macular Degeneration | Wet Macular Degeneration | BRVO - Branch Retinal Vein Occlusion | Diabetic Macular Edema",
+   "flags_stage1": "month-precision date 2027-12 straddles window edge",
+   "flags_stage2": ""
+  }
+ ],
+ "snippets": {
+  "liquidity": [],
+  "going_concern": [
+   "from operations for the foreseeable future and may not achieve consistent future profitability for some time, if ever. \u25cf There is substantial doubt about our ability to continue as a going concern. We will need to raise substantial additional capital to fund the commercialization of LYTENAVA \u00ae (bevacizumab-vikg (US), bevacizumab-gamma (EU, UK)) and support our operations until we are able to generate suf",
+   "ntinue our operations. A decline in our value could also cause our stockholders to lose all or part of their investment. There is substantial doubt about our ability to continue as a going concern. We will need to raise substantial additional capital to fund the commercialization of LYTENAVA and support our operations until we are able to generate sufficient revenue from the sales of LYTENAVA. This addit",
+   "lanned operations through one year from our Annual Report on Form 10-K for the year ended September 30, 2026. Therefore, there is substantial doubt about our ability to continue as a going concern. We will require substantial additional capital to continue to operate as a going concern. Although we continue to pursue discussions with additional potential strategic partners for LYTENAVA outside of the US,",
+   "er product candidate we may develop. We evaluated whether there are conditions or events, considered in the aggregate, that raise substantial doubt about our ability to continue as a going concern. We do not believe that the existing cash and cash equivalents as of September 30, 2026, are sufficient to fund our operations through one year from the date of this Form 10-K. As a result, there is a substanti",
+   "ptember 30, 2026, are sufficient to fund our operations through one year from the date of this Form 10-K. As a result, there is a substantial doubt about our ability to continue as a going concern. We will need to raise additional capital to fund our planned future operations, commercialize LYTENAVA, commence and continue clinical trials, or develop other product candidates. We plan to finance our future",
+   " in this Annual Report on Form 10-K. We evaluated whether there are conditions or events, considered in the aggregate, that raise substantial doubt about our ability to continue as a going concern. As of September 30, 2026, we had an accumulated deficit of $669.9 million. Additionally, we had $20.8 million of principal, accrued interest, and exit fees outstanding under the March 2026 Note. We do not beli"
+  ],
+  "runway_statement": [
+   "rity, are subject to a 7.5% exit fee. We do not believe that the existing cash and cash equivalents as of September 30, 2026, are sufficient to fund our currently planned operations through one year from our Annual Report on Form 10-K for the year ended September 30, 2026. Therefore, there is substantial doubt about our ability to continue as a going concern. We will require substantial additional capital",
+   "ility to continue as a going concern. We do not believe that the existing cash and cash equivalents as of September 30, 2026, are sufficient to fund our operations through one year from the date of this Form 10-K. As a result, there is a substantial doubt about our ability to continue as a going concern. We will need to raise additional capital to fund our planned future operations, commercialize LYTENAVA",
+   "the March 2026 Note. We do not believe that the existing cash and cash equivalents of $41.1 million as of September 30, 2026, are sufficient to fund our currently planned operations through one year from our Annual Report on Form 10-K for the year ended September 30, 2026. These factors raise substantial doubt about our ability to continue as a going concern. Our consolidated financial statements do not i",
+   "n additional territories. We do not believe our existing cash and cash equivalents of $41.1 million as of September 30, 2026, are sufficient to fund our operations through one year from the Form 10-K filing date. We have based this estimate on assumptions that may prove to be wrong, and we could utilize our available capital resources sooner than we expect. We plan to finance our future operations with a ",
+   ". Management does not believe that the Company's existing cash and cash equivalents of $ 41,122,219 as of September 30, 2026, are sufficient to fund the Company's operations through one year from the Form 10-K filing date. As a result, there is substantial doubt about the Company's ability to continue as a going concern and additional financing will be needed by the Company to fund its operations in the f"
+  ],
+  "atm_shelf": [
+   "ommitted external source of funding. To the extent that we raise additional capital through the sale of equity, including via any at the market offering program, or convertible debt securities, your ownership interest will be diluted, and the terms of these securities may include liquidation or other preferences that adversely affect your rights as a securityholder. Atlas has the right to redeem up t",
+   "ck, in connection with a financing, acquisition, employee arrangement, or otherwise. Any such issuance, including pursuant to any at-the-market agreements, could result in substantial dilution to our existing stockholders and could cause the price of our common stock to decline. Our common stock may be delisted from The Nasdaq Capital Market and begin trading in the over-the-counter markets if we are",
+   "ber 30, 2026, the entire balance of the March 2026 Note is classified in current liabilities. On May 13, 2026, we entered into an At The Market Offering Agreement, or the Sales Agreement, or the ATM Program, with H.C. Wainwright & Co., LLC, or H.C. Wainwright, pursuant to which we may issue and sell shares of our common stock, from time to time, through H.C. Wainwright as sales agent and/or principal",
+   "egions outside of the US, the issuance of additional debt, the issuance of equity securities, including accessing capital through at-the-market offerings (refer to Note 10 for further details), and revenues from product sales. There can be no assurance that any of these future funding efforts will be successful. The Company's future operations are highly dependent on a combination of factors, includi",
+   "rants as liabilities until they are exercised, expire, or are no longer required to be classified as liabilities. H.C. Wainwright At-The-Market Offering Agreement On May 13, 2026, the Company entered into an At The Market Offering Agreement (the \"Sales Agreement\" or the \"ATM Program\") with H.C. Wainwright & Co., LLC (\"H.C. Wainwright\"), pursuant to which the Company may issue and sell shares of its c",
+   "until a new prospectus supplement is filed with the SEC; however, the Sales Agreement remains in full force and effect. BTIG, LLC At-the-Market Offering Agreement On May 16, 2023, the Company entered into an At-the-Market Sales Agreement with BTIG, LLC (\"BTIG\"), as sales agent (the \"Prior Sales Agreement\" or the \"Prior ATM Program\"), under which the Company may issue and sell shares of its common sto"
+  ],
+  "warrants_converts": [
+   "itional dilution, which could cause the market price of our securities to fall. As of September 30, 2026, we also had outstanding warrants to purchase an aggregate of 120,705,867 shares of our common stock, with a weighted average exercise price of $1.53. Additionally, in the past we have granted, and may grant in the future, equity awards as an inducement material to employees entering into employment with",
+   "o the public offering, or the August 2026 Offering, by the Company of (i) 55,555,556 shares of common stock and (ii) accompanying warrants to purchase up to an aggregate of 55,555,556 shares of common stock, or the August 2026 Warrants, at a combined public offering price of $0.99 per share of common stock and accompanying August 2026 Warrant. The shares of common stock and August 2026 Warrants are immediat",
+   "e underwriters an option for a period of 30 days to purchase up to 8,333,333 additional shares of common stock and/or August 2026 Warrants to purchase up to 8,333,333 additional shares of common stock at the public offering price, less the underwriting discounts and commissions. On August 12, 2026, the underwriters exercised such option with respect to August 2026 Warrants to purchase up to 8,333,333 additi",
+   "ere issued concurrently with the exercise of the existing warrants. Gain from change in fair value of warrant liability We issued warrants to purchase our common stock in conjunction with convertible senior secured notes issued pursuant to a certain Note and Warrant Purchase Agreement dated December 22, 2017. Additionally, we issued warrants in connection with private placements that closed on March 18, 202",
+   "al statements, in March 2026, April 2026, and August 2026 the Company completed offerings of common stock and issued accompanying warrants to purchase common stock. The Company determined that the common stock warrants were classified as equity. We identified the evaluation of the balance sheet classification of the common stock warrants issued in 2026 as a critical audit matter. Challenging auditor judgmen",
+   " used in investing activities \u200b \u200b ( 2,100,000 ) \u200b \u200b \u2014 FINANCING ACTIVITIES \u200b \u200b \u200b \u200b \u200b \u200b Proceeds from the sale of common stock and warrants to purchase common stock \u200b \u200b 97,430,793 \u200b \u200b 25,874,583 Payment of issuance costs \u200b \u200b ( 2,674,817 ) \u200b \u200b ( 478,185 ) Proceeds from exercise of common stock warrants \u200b \u200b 5,286,071 \u200b \u200b 22,631,172 Proceeds from debt \u200b \u200b 17,000,000 \u200b \u200b 33,100,000 Repayment of debt \u200b \u200b ( 17,000"
+  ],
+  "debt_covenants": [
+   "lue (Note 4). Debt issuance costs were written off upon election of the fair value option and recognized as interest expense. The maturity date of the March 2026 Note is June 16, 2027. As such the entire September 30, 2026, balance is classified in current liabilities. \u200b 9. Commitments and Contingencies Selexis Commercial License Agreements In April 2013, the Company entered into commercial license a"
+  ],
+  "ownership": [
+   "rights only to our joint venture in the People's Republic of China, or PRC, for the greater China market (see \"\u2014Collaboration and License Agreements\u2014Syntone-Private Placement and PRC Joint Venture\"). The marketing authorization for LYTENAVA in the EEA provides eight years of data exclusivity and 10 years of market exclusivity. In July 2026, we received FDA approval for LYTENAVA (bevacizumab-vikg) for the",
+   "ith future long-acting agents and adjunct therapies for advanced treatment of wet AMD, DME and BRVO. Technology Collaboration and License Agreements We enter into collaboration and license agreements in the ordinary course of our business. Syntone \u2013 Private Placement and PRC Joint Venture In May 2020, we entered into a stock purchase agreement with Syntone Ventures LLC, or Syntone, pursuant to which we s",
+   "itional capital contribution of approximately $2.1 million in June 2026, consistent with the development plan contemplated in the license agreement. 7 Table of Contents Selexis In October 2011, Selexis SA, or Selexis, granted us a non-transferrable option to obtain a perpetual, non-exclusive, worldwide commercial license of the Selexis intellectual property, or the Selexis Technology, to manufacture, or ",
+   "xis Technology for clinical testing and commercial sale. We exercised this option in April 2013 and entered into three commercial license agreements with Selexis for ONS-1045 (which covers LYTENAVA), and two of our biosimilar product candidates, ONS-3010 and ONS-1050 (which are no longer in active clinical development). Under the terms of each commercial license agreement, we acquired a non-exclusive wor",
+   " through the sale of equity securities and debt financings, as well as to a limited degree, payments under our co-development and license agreements. We expect to incur increased expenses and operating losses for the foreseeable future, particularly as we continue and expand our commercial launch of LYTENAVA in the US and Europe and seek to launch LYTENAVA commercially in other jurisdictions. Additionall",
+   "p other product candidates that may be complementary to LYTENAVA; \u25cf make upfront, milestone, royalty, or other payments under any license agreements; \u25cf seek to create, maintain, protect, and expand our intellectual property portfolio; \u25cf engage in litigation, including the pending securities class action lawsuit, as well as any other pending or potential litigation; \u25cf seek to attract and retain skilled pe"
+  ],
+  "timing": [
+   "rnative dosing regimen of three monthly doses followed by quarterly dosing. In August 2020, we reported positive proof-of-concept topline results for ONS-5010/LYTENAVA as it achieved anticipated safety and efficacy expectations. In the analysis of treatment na\u00efve patients who had a baseline visual acuity of < 67 letters (20/50 or worse) at study entry, 2 of 4 (50%) patients in the ONS-5010/LYTE",
+   "r ONS-5010/LYTENAVA dosed on a monthly basis compared to ranibizumab dosed using the PIER alternative dosing regimen. We reported topline results for NORSE TWO in August 2021. The topline results reported from NORSE TWO in August 2021 showed that ONS-5010/LYTENAVA met the primary and key secondary endpoint for efficacy with clinically impactful change observed for treated patients. The NORSE TW",
+   "opment or upon approval, if any, such findings may harm our business, financial condition, and prospects significantly. Interim, \"top-line\" and preliminary results from our clinical trials that we announce or publish from time to time may change as more data become available and are subject to audit and verification procedures that could result in material changes in the final data. From time to",
+   "t and verification procedures that could result in material changes in the final data. From time to time, we may publish interim, top-line, or preliminary results from our clinical trials. Interim results from clinical trials that we may complete are subject to the risk that one or more of the clinical outcomes may materially change as patient enrollment continues and more patient data become av",
+   "he clinical outcomes may materially change as patient enrollment continues and more patient data become available. Preliminary or top-line results also remain subject to audit and verification procedures that may result in the final data being materially different from the preliminary data we previously published. As a result, interim and preliminary data should be viewed with caution until the ",
+   ", interim and preliminary data should be viewed with caution until the final data are available. Differences between preliminary, top-line, or interim data and final data could significantly harm our business prospects and may cause the trading price of our common stock to fluctuate significantly. We also make assumptions, estimations, calculations, and conclusions as part of our analyses of dat"
+  ],
+  "drug_mentions": [
+   "Inc. (formerly known as Oncobiologics, Inc.) and its consolidated subsidiaries. The Outlook logo, Oncobiologics logo, LYTENAVA \u00ae (bevacizumab-vikg (US), bevacizumab gamma (EU, UK)), and other trademarks or service marks of Outlook Therapeutics, Inc. appearing in this report are the property of Outlook Therapeutics, Inc. This report also contains registered marks, trademarks, and trade names of othe",
+   "ment or sponsorship of us by, these other companies. References to ONS-5010 and/or LYTENAVA refer to an ophthalmic formulation of bevacizumab for use in retinal indications which is approved for marketing in the US, EU, and UK. \u200b \u200b Table of Contents CAUTIONARY NOTE REGARDING FORWARD-LOOKING STATEMENTS AND INDUSTRY DATA This Annual Report on Form 10-K contains forward-looking statements that are mad",
+   "to continue as a going concern. We will need to raise substantial additional capital to fund the commercialization of LYTENAVA \u00ae (bevacizumab-vikg (US), bevacizumab-gamma (EU, UK)) and support our operations until we are able to generate sufficient revenue from the sales of LYTENAVA. This additional funding may not be available on acceptable terms or at all. Failure to obtain this necessary capital",
+   " LYTENAVA is approved in the United States, or US, European Union, or EU, and the United Kingdom, or UK, off-label repackaging of bevacizumab at compounding pharmacies may continue, which could have a material adverse effect on our business and financial condition. \u25cf We currently are building a marketing and sales organization. If we are unable to establish and maintain sales and marketing capabili",
+   "arkets. \u200b iv Table of Contents PART I Item 1. Business Overview \u200b We are a biopharmaceutical company that has developed LYTENAVA (bevacizumab-vikg (US), bevacizumab gamma (EU)) as the first and only ophthalmic formulation of bevacizumab approved by the U.S. Food and Drug Administration, or FDA, the European Commission in the European Union, or EU, and the Medicines and Healthcare products Regulator",
+   "hes in other European countries either directly or with a licensing partner. In July 2026, we received FDA approval for LYTENAVA (bevacizumab-vikg) for the treatment of wet AMD in the United States, or the US, which results in 12 years of regulatory exclusivity in the United States. We commercially launched LYTENAVA in the US in November 2026. In addition to the US, EU, and UK, we may seek approval",
+   "ercial operations in the UK due to commercial market conditions, while maintaining our commercial operations elsewhere in Europe. Bevacizumab is a full-length, humanized anti-VEGF (Vascular Endothelial Growth Factor) recombinant monoclonal antibody, or mAb, that inhibits VEGF and associated angiogenic activity. Prior to the approval of LYTENAVA in the US, EU and UK, bevacizumab had only been approv",
+   "forms of cancer and had not been optimized for use in the treatment of retina diseases. Because there previously were no approved bevacizumab products for the treatment of retinal diseases in the United States and other major markets, we submitted a standard biologic therapeutic application in the US, and full marketing authorization applications in the EU and UK, and did not use the biosimilar dru"
+  ]
+ }
+}

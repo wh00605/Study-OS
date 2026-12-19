@@ -1,0 +1,124 @@
+{
+ "ticker": "ANVS",
+ "cik": 1477845,
+ "sec_name": "Annovis Bio, Inc.",
+ "docs": {
+  "periodic": {
+   "form": "10-Q",
+   "accession": "0001104659-26-127105",
+   "filing_date": "2026-11-13",
+   "report_date": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926127105/anvs-20260930x10q.htm",
+   "text_path": "raw/stage3/text/1477845_0001104659-26-127105.txt"
+  },
+  "annual": {
+   "form": "10-K",
+   "accession": "0001104659-26-027751",
+   "filing_date": "2026-03-13",
+   "report_date": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926027751/anvs-20251231x10k.htm",
+   "text_path": "raw/stage3/text/1477845_0001104659-26-027751.txt"
+  }
+ },
+ "facts_retrieved_at": "2026-12-19T21:53:26Z",
+ "burn": {
+  "balance_date": "2026-09-30",
+  "ocf_ytd": -46962118,
+  "ocf_ytd_period": "2026-01-01..2026-09-30",
+  "ocf_q": -16036874,
+  "ocf_q_how": "derived 2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30",
+  "ocf_q_accn": "0001104659-26-127105",
+  "ocf_ttm": -55889153,
+  "ttm_quarters": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "quarters": {
+   "2026-09-30": -16036874,
+   "2026-06-30": -21913620,
+   "2026-03-31": -9011624,
+   "2025-12-31": -8927035
+  }
+ },
+ "cash": {
+  "cash": 2819898,
+  "cash_tag": "CashAndCashEquivalentsAtCarryingValue",
+  "cash_accn": "0001104659-26-127105",
+  "sti": 0.0,
+  "sti_tag": "",
+  "sti_all": {}
+ },
+ "xbrl_in_text": {
+  "cash": true,
+  "sti": false,
+  "ocf_ytd": true
+ },
+ "trials": [
+  {
+   "nct_id": "NCT06709014",
+   "bucket": "industry-led",
+   "sponsor_raw": "Annovis Bio Inc.",
+   "primary_completion_date": "2027-12",
+   "primary_completion_type": "ESTIMATED",
+   "interventions": "buntanetap/posiphen | Placebo",
+   "conditions": "Early Alzheimers Disease",
+   "flags_stage1": "month-precision date 2027-12 straddles window edge",
+   "flags_stage2": ""
+  }
+ ],
+ "snippets": {
+  "liquidity": [
+   "enerated negative cash flows from operations since inception. As of September 30, 2026, our principal source of liquidity was our cash and cash equivalents, which totaled $2.8 million. We do not believe that our cash on hand will be sufficient to fund our operations for at least twelve months beyond the date of this filing. November 2026 Canaccord Underwritten Offering On November 5, 2026, the Company entered into an Underwriting Agreement"
+  ],
+  "going_concern": [
+   "ent to fund operations for the period through one year after the date of this filing and therefore, Management has concluded that substantial doubt exists about the Company's ability to continue as a going concern. Management's plans to mitigate this risk include raising additional capital through equity financings, debt, or other potential alternatives. Management's plans may also include the deferral o",
+   "ul in deferring certain operating expenses. As such, Management has concluded that such plans do not alleviate the aforementioned substantial doubt. If the Company is unable to raise sufficient additional capital or defer sufficient operating expenses, the Company may be compelled to reduce the scope of, or cease, its operations. 7 Table of Contents The accompanying financial statements have been prepare",
+   "ent operating expenses, we may be compelled to reduce the scope of, or cease, our operations. Accordingly, we have concluded that substantial doubt exists with respect to our ability to continue as a going concern within one year after the date that these financial statements are issued. \u200b We expect to incur losses for the foreseeable future. We also expect these losses to further increase, as we ramp up",
+   "riod \u200b $ 2,819,898 \u200b $ 15,286,399 \u200b See accompanying notes to financial statements. \u200b 6 Table of Contents (1) Nature of Business, Going Concern and Management's Plan Annovis Bio, Inc. (the \"Company\" or \"Annovis\") was incorporated on April 29, 2008, under the laws of the State of Delaware. Annovis is a late-stage clinical drug platform company addressing neurodegeneration, such as Alzheimer's disease ",
+   "ed more than 1,600 patients and is conducting the final clinical study (pivotal Phase 3 AD) before filing for marketing approval. Going Concern Since its founding, the Company has been engaged in research and development as well as organizational activities, including raising capital. The Company has no t generated substantial revenues and has not yet achieved profitable operations, nor has it ever g",
+   "ccounting Standards Board, or FASB, Accounting Standards Codification, or ASC, Topic 205-40, Presentation of Financial Statements-Going Concern, or ASC 205-40, which requires Management to assess the Company's ability to continue as a going concern for one year after the date its financial statements are issued. The Company expects that its existing balance of cash and cash equivalents, as of Septemb"
+  ],
+  "runway_statement": [
+   "atements are issued. The Company expects that its existing balance of cash and cash equivalents, as of September 30, 2026, is not sufficient to fund operations for the period through one year after the date of this filing and therefore, Management has concluded that substantial doubt exists about the Company's ability to continue as a going concern. Management's plans to mitigate this risk include raising",
+   "eed to raise additional capital to meet our obligations as they become due. We believe that our cash and cash equivalents will be sufficient to fund our operating expenses and capital expenditure requirements until the first quarter of 2027. We will need to raise substantial additional capital to complete the development and commercialization of our product candidates through public or private equity offe",
+   "ource of liquidity was our cash and cash equivalents, which totaled $2.8 million. We do not believe that our cash on hand will be sufficient to fund our operations for at least twelve months beyond the date of this filing. November 2026 Canaccord Underwritten Offering On November 5, 2026, the Company entered into an Underwriting Agreement with with Canaccord Genuity LLC (\"Canaccord\"), with respect to an u"
+  ],
+  "atm_shelf": [],
+  "warrants_converts": [
+   "d direct offering an aggregate of 3,150,000 shares (the \"Shares\") of the Company's common stock, $ 0.0001 par value per share and pre-funded warrants to purchase up to an aggregate of 850,000 shares of Common Stock (the \"Pre-Funded Warrants\"). The Shares and the Pre-Funded Warrants are collectively referred to herein as the \"Securities.\" The offering price of each Share was $ 1.50 per share. The offering p",
+   "$ 5.5 million, net of offering costs of $ 0.5 million. The Company issued 850,000 shares of common stock upon the exercise of the pre-funded warrants during the year ended December 31, 2025. As of September 30, 2026, no pre-funded warrants remained outstanding. The Company evaluated the appropriate balance sheet classification for the Pre-Funded Warrants and the October 14, 2025 Placement Agent Warrants an",
+   "ct to an underwritten public offering of 19,000,000 shares of its common stock, par value $ 0.0001 per share, 2,000,000 shares of pre-funded warrants and one warrant for each share issued, a total of 21,000,000 warrants, to purchase one share of the Company Stock (the \"Canaccord November 2026 Warrants\"). The issued shares were priced at $ 1.00 per unit and the offering resulted in gross proceeds of $ 21.0 ",
+   "ect to an underwritten public offering of 19,000,000 shares of its common stock, par value $0.0001 per share, 2,000,000 shares of pre-funded warrants and one warrant for each share issued, a total of 21,000,000 warrants, to purchase one share of the Company Stock (the \"Canaccord November 2026 Warrants\"). The issued shares were priced at $1.00 per unit and the offering resulted in gross proceeds of $21.0 mi",
+   "ed direct offering an aggregate of 3,150,000 shares (the \"Shares\") of the Company's common stock, $0.0001 par value per share and pre-funded warrants to purchase up to an aggregate of 850,000 shares of Common Stock (the \"Pre-Funded Warrants\"). The Shares and the Pre-Funded Warrants are collectively referred to herein as the \"Securities.\" The offering price of each Share is $1.50 per 31 Table of Contents sh",
+   "ds to the Company from the Offering were $5.5 million. The Company issued 850,000 shares of common stock upon the exercise of the pre-funded warrants during the year ended December 31, 2025. As of September 30, 2026, no pre-funded warrants remained outstanding. On October 26, 2025, the Company entered into (i) a Securities Purchase Agreement, with the purchasers signatory thereto pursuant to which the Comp"
+  ],
+  "debt_covenants": [
+   ", The note plus any accrued interest is to be repaid within two month from issuance. The note can be repaid at anytime before the maturity date without penalty. The Company repaid the note plus accrued interest on November 11, 2026. \u200b On November 3, 2026, the Company held its Special Meeting of Stockholders. At the meeting the stockholders of the Company approved an amendment to the Company's Amended"
+  ],
+  "ownership": [
+   "and contract manufacturers (\"CMOs\") related to the Company's clinical trials. These contracts generally require upfront payments, milestone payments, and pass through cost reimbursements, to be made. While the contracts are generally cancellable with written notice, the Company is obligated to make payments for services rendered through the termination date of the project with any applicable CRO/CMO. (b) ",
+   "ack that we may receive from regulatory authorities; \u200b \u25cf the number and characteristics of product candidates that we discover or in-license and develop; \u200b \u25cf the outcome, timing and cost of regulatory meetings and reviews by the FDA and comparable foreign regulatory authorities, including the potential for the FDA or comparable foreign regulatory authorities to require that we perform more studie",
+   "llaborations, licenses and other similar arrangements\u037e and \u200b \u25cf the costs associated with any products or technologies that we may in-license or acquire. \u200b A change in the outcome of any of these or other variables with respect to the development of any of our product candidates could significantly change the costs and timing associated with the development of that product candidate. Furthermore, "
+  ],
+  "timing": [
+   " (\"MMSE\") score from 14 to 24. Our Phase 2/3 AD Study was completed on February 13, 2024, and on April 29, 2024, we announced the topline efficacy data. The data showed that in early AD patients, defined by the MMSE score from 21 to 24, with confirmed elevated levels of plasma phosphorylated tau217 (\"p-tau217\") biomarker, buntanetap improved cognition as measured by Alzheimer's Disease Assessme",
+   "D motor and/or non-motor symptoms occur between medication doses. Our Phase 3 PD Study was completed on December 4, 2023, and the topline efficacy data were released on July 2, 2024. The study data showed that in two subgroups buntanetap improved motor function on the Movement Disorder Society - Unified Parkinson's Disease Rating Scale (\"MDS-UPDRS\") Part II, III, II+III and total. MDS-UPDRS is "
+  ],
+  "annual_ownership": [
+   "verse effect on our business, results of operations, financial condition and prospects. We may seek to enter into collaborations, license agreements and other similar arrangements in the future, and may not be successful in doing so. We may seek to enter into collaborations, joint ventures, licensing arrangements or other similar arrangements with third parties for the development or commercialization of",
+   "rget market for a particular product, we may relinquish valuable rights to that product through collaboration, licensing or other royalty arrangements in circumstances under which it would have been more advantageous for us to retain sole development and commercialization rights to such product. If we are unsuccessful in identifying and developing additional product 35 Table of Contents candida",
+   "ur collaborators terminates its agreement with us, we may not receive any future research and development funding or milestone or royalty payments under such collaborations. If we do not receive the funding we expect under these agreements, our continued development of our product candidates could be delayed, and we may need additional resources to develop additional product candidates. All of ",
+   "reater degree and for longer periods of time than we could. In addition, patent holding companies that focus solely on extracting royalties and settlements by enforcing patent rights may target us. As the biotechnology and pharmaceutical industries expand and more patents are issued, the risk increases that our product candidates may be subject to claims of infringement of the intellectual proper",
+   "laims, we may choose to seek, or be required to seek, a license from the third party, which may require us to pay license fees or royalties or both. Furthermore, if we or our licensors are unsuccessful in any proceedings sought to enforce our patent rights, such patents and patent applications may be narrowed, invalidated or held unenforceable, we may be required to obtain licenses from third par",
+   "ered into contracts with CROs and CMOs related the Company's clinical trials. These contracts generally require upfront payments, milestone payments, and pass-through cost reimbursements, to be made. While the contracts are generally cancellable with (written) notice, the Company is obligated to make payments for services rendered through the termination date of the project with any applicable CRO/CMO. (b"
+  ],
+  "annual_debt_covenants": [],
+  "annual_atm_shelf": [
+   "supported several critical financing transactions, including a rights offering, public offerings, registered direct offerings and at-the-market offerings. Prior, he served as Vice President of Finance and Chief Financing Officer at Cardiokine, Inc. and as Director, Financial Reporting and Internal Controls at Barrier Therapeutics, Inc. Cheng Fang, Senior Vice President, Research and Development, has ",
+   " life-threatening, seriously debilitating or serious and chronic condition in the EU and that without incentives it is unlikely that the marketing of the drug in the EU would generate sufficient return to justify the necessary investment in development. For either of these conditions, the applicant must demonstrate that there exists no satisfactory method of diagnosis, prevention or treatment of the "
+  ],
+  "drug_mentions": []
+ }
+}

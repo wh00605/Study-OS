@@ -1,0 +1,152 @@
+{
+ "ticker": "HUMA",
+ "cik": 1818382,
+ "sec_name": "Humacyte, Inc.",
+ "docs": {
+  "periodic": {
+   "form": "10-Q",
+   "accession": "0001193125-26-455588",
+   "filing_date": "2026-11-10",
+   "report_date": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818382/000119312526455588/huma-20260930.htm",
+   "text_path": "raw/stage3/text/1818382_0001193125-26-455588.txt"
+  },
+  "annual": {
+   "form": "10-K",
+   "accession": "0001818382-26-000004",
+   "filing_date": "2026-03-27",
+   "report_date": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818382/000181838226000004/huma-20251231.htm",
+   "text_path": "raw/stage3/text/1818382_0001818382-26-000004.txt"
+  }
+ },
+ "facts_retrieved_at": "2026-12-19T21:53:35Z",
+ "burn": {
+  "balance_date": "2026-09-30",
+  "ocf_ytd": -62139000,
+  "ocf_ytd_period": "2026-01-01..2026-09-30",
+  "ocf_q": -14974000,
+  "ocf_q_how": "derived 2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30",
+  "ocf_q_accn": "0001193125-26-455588",
+  "ocf_ttm": -88263000,
+  "ttm_quarters": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "quarters": {
+   "2026-09-30": -14974000,
+   "2026-06-30": -22061000,
+   "2026-03-31": -25104000,
+   "2025-12-31": -26124000
+  }
+ },
+ "cash": {
+  "cash": 64523000,
+  "cash_tag": "CashAndCashEquivalentsAtCarryingValue",
+  "cash_accn": "0001193125-26-455588",
+  "sti": 0.0,
+  "sti_tag": "",
+  "sti_all": {}
+ },
+ "xbrl_in_text": {
+  "cash": true,
+  "sti": false,
+  "ocf_ytd": true
+ },
+ "trials": [
+  {
+   "nct_id": "NCT05908084",
+   "bucket": "industry-led",
+   "sponsor_raw": "Humacyte, Inc.",
+   "primary_completion_date": "2027-06",
+   "primary_completion_type": "ESTIMATED",
+   "interventions": "Acellular Tissue Engineered Vessel (ATEV) | AVF",
+   "conditions": "End Stage Renal Disease (ESRD)",
+   "flags_stage1": "",
+   "flags_stage2": ""
+  }
+ ],
+ "snippets": {
+  "liquidity": [],
+  "going_concern": [
+   "e to generate sufficient cash flows from commercial sales on a timely basis and/or obtain additional capital. These factors raise substantial doubt about the Company's ability to continue as a going concern. The future viability of the Company is dependent on its ability to generate cash flows from the sale of Symvess and raise additional capital to finance its operations. As further disclosed in Note 10",
+   "e to generate sufficient cash flows from commercial sales on a timely basis and/or obtain additional capital. These factors raise substantial doubt about our ability to continue as a going concern. See Note 1, Organization and Description of Business, to our accompanying condensed consolidated financial statements included elsewhere in this Quarterly Report for additional information regarding this asses",
+   "e to generate sufficient cash flows from commercial sales on a timely basis and/or obtain additional capital. These factors raise substantial doubt about our ability to continue as a going concern. Our future viability is dependent on our ability to generate cash flows from the sale of Symvess and raise additional capital to finance our operations. As further disclosed in Note 10, in May 2026, we impleme",
+   "nt to fund our anticipated operating expenses, capital expenditures and debt service obligations and our ability to continue as a going concern; \u2022 our future financial performance and capital requirements, including our ability to raise additional capital in the future; \u2022 our ability to implement and maintain effective internal controls; \u2022 the potential liquidity and trading of our securities; and \u2022 ",
+   "use in the treatment of diseases and conditions across a range of anatomic locations in multiple therapeutic areas. Liquidity and Going Concern Since its inception in 2004, the Company has incurred operating losses and negative cash flows from operations in each year. To date, the Company has financed its operations primarily through the sale of equity securities and convertible debt, proceeds from t",
+   "ion. The accompanying condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern and contemplate the realization of assets and the satisfaction of liabilities in the normal course of business. The accompanying condensed consolidated financial statements do not include any adjustments related to the recoverability and classification of ass"
+  ],
+  "runway_statement": [
+   "personnel and to manage our growth effectively; \u2022 our estimates regarding how long our existing cash and cash equivalents will be sufficient to fund our anticipated operating expenses, capital expenditures and debt service obligations and our ability to continue as a going concern; \u2022 our future financial performance and capital requirements, including our ability to raise additional capital in the future;"
+  ],
+  "atm_shelf": [
+   "e March 2026 Registered Direct Offering closed on March 20, 2026. ATM Facilities On September 1, 2022, the Company entered into a sales agreement with Jefferies LLC, acting as sales agent (the \"Jefferies ATM Sales Agreement\") for the sale from time to time of up to $ 80.0 million of shares of Common Stock (the \"Jefferies ATM Facility\"). During the three months ended September 30, 2025, the Company sold",
+   " approximately $ 9.8 million. On November 21, 2025, the Company delivered a notice to Jefferies LLC terminating the Jefferies ATM Sales Agreement, which termination became effective 10 days thereafter. On December 16, 2025, the Company entered into a sales agreement with TD Securities (USA) LLC (\"TD Cowen\"), acting as sales agent, or the TD Cowen ATM Facility, pursuant to which the Company may sell sha",
+   "(the \"ATM Prospectus\"), relating to the sale of up to $ 60.0 million of Common Stock, that may be issued and sold pursuant to the Sales Agreement, dated as of December 16, 2025, by and between the Company and TD Cowen (the \"Sales Agreement\"). The Company will not make any further sales of its Common Stock pursuant to the Sales Agreement unless and until a new prospectus, prospectus supplement or regist",
+   "s, prospectus supplement or registration statement is filed. Other than the suspension and termination of the ATM Prospectus, the Sales Agreement remains in full force and effect. Common Stock In June 2026, the Company amended its Second Amended and Restated Certificate of Incorporation to increase the authorized number of shares of Common Stock from 350,000,000 to 550,000,000 . The holders of Common S",
+   "ing the ATM Prospectus, relating to the sale of up to $ 60.0 million of Common Stock, that may be issued and sold pursuant to the Sales Agreement. (b) As of September 30, 2026, Conversion Shares issuable are calculated as $ 2.5 million divided by the Conversion Price of $ 1.04 per share. (c) The Common Stock Purchase Agreement expired on October 1, 2026, after which the 12,000,000 shares reserved under",
+   " June 12, 2026 and the sale of 2026 Option Shares closed on June 16, 2026. ATM Facilities On September 1, 2022, we entered into a sales agreement with Jefferies LLC, acting as sales agent (the \"Jefferies ATM Sales Agreement\"), for the sale from time to time of up to $80.0 million of shares of Common Stock (the \"Jefferies ATM Facility\"). During the three months ended September 30, 2025, we sold an aggre"
+  ],
+  "warrants_converts": [
+   "cise of options under stock plan 16,365,498 16,537,950 16,365,498 16,537,950 Vesting of RSUs under stock plan 990,485 \u2014 990,485 \u2014 Warrants to purchase Common Stock 40,805,852 9,833,910 41,526,388 11,527,441 Conversion shares issuable under the Loan Agreement 2,403,846 \u2014 2,403,846 \u2014 Exercise of option by underwriters \u2014 \u2014 \u2014 412,088 The 15,000,000 Contingent Earnout Shares (as defined in Note 7) were excluded ",
+   "mary affirmative and negative covenants. In connection with the entry into the Term Loan Facility, the Company issued the Lenders warrants to purchase up to $ 5.0 million in Common Stock. In addition, the Lenders have the right, subject to certain conditions, to convert up to $ 2.5 million of outstanding principal into shares of Common Stock. See Note 7 for further details. As of September 30, 2026, the Ter",
+   "s purchase agreement with an institutional investor pursuant to which the investor purchased 5,681,820 shares of Common Stock and warrants to purchase up to 5,681,820 shares of Common Stock (the \"October 2024 RDO Warrants\") in a registered direct offering (the \"October 2024 Registered Direct Offering\"). On November 13, 2024, the Company entered into a securities purchase agreement with an institutional inve",
+   "s purchase agreement with an institutional investor pursuant to which the investor purchased 2,808,988 shares of Common Stock and warrants to purchase up to 2,808,988 shares of Common Stock (the \"November 2024 RDO Warrants\") in a registered direct offering (the \"November 2024 Registered Direct Offering\"). 26 Table of Contents Humacyte, Inc. Notes to Condensed Consolidated Financial Statements (unaudited) On",
+   "ith an institutional investor pursuant to which the investor purchased 28,436,018 shares of Common Stock and the October 2025 RDO Warrants to purchase up to 28,436,018 shares of Common Stock in the October 2025 Registered Direct Offering (the \"October 2025 Registered Direct Offering\"). The purchase price for one share of Common Stock and one October 2025 RDO Warrant was $ 2.11 . The net proceeds to the Comp",
+   "ing of RSUs outstanding under stock plans 990,485 1,985,390 Options available for issuance under stock plans 10,198,526 4,581,530 Warrants to purchase Common Stock 39,629,303 42,569,928 96,587,658 149,941,529 (a) On March 19, 2026, the Company delivered written notice to TD Cowen that it was suspending and terminating the ATM Prospectus, relating to the sale of up to $ 60.0 million of Common Stock, that may"
+  ],
+  "debt_covenants": [
+   " the closing market price of Common Stock on the settlement date. The cash payment was funded with proceeds from a senior secured term loan facility with Avenue Venture Opportunities Fund II, L.P. (see Note 6, Debt). The extinguishment was accounted for as a 23 Table of Contents Humacyte, Inc. Notes to Condensed Consolidated Financial Statements (unaudited) debt extinguishment under ASC 470-50. U",
+   "es Fund II, L.P. and its affiliates (the \"Lenders\"), as administrative agent and collateral agent, providing for a senior secured term loan facility (the \"Term Loan Facility\") of up to $ 77.5 million in the aggregate that matures on December 1, 2029 . At closing, the Company drew $ 40.0 million under the first tranche of the Term Loan Facility, the proceeds of which were used primarily to repay t",
+   " regulatory approval, and liquidity conditions. The Company is not obligated to draw any additional amounts. Borrowings under the Term Loan Facility bear interest at a rate equal to the greater of 11.50 % or the Wall Street Journal Prime Rate plus 4.50 %. Interest-only payments are due monthly beginning in January 2026. As of December 31, 2025, the carrying value of the Term Loan Facility approxi",
+   ". As of December 31, 2025, the carrying value of the Term Loan Facility approximated its fair value. The Company entered into the Term Loan Facility in mid-December 2025, and its stated interest rate of 11.50 % was consistent with market terms for similar debt instruments as of year end. The Company is not required to make principal payments until December 1, 2027, or December 1, 2028 if the seco",
+   " tranche is funded. Beginning on that date, principal will be repaid in equal monthly installments through the maturity date. The Term Loan Facility includes a contractual final payment fee of $ 2.4 million due at maturity, which is recognized as 24 Table of Contents Humacyte, Inc. Notes to Condensed Consolidated Financial Statements (unaudited) additional interest cost and is accreted to the Ter",
+   "s Humacyte, Inc. Notes to Condensed Consolidated Financial Statements (unaudited) additional interest cost and is accreted to the Term Loan balance using the effective interest method over the contractual term of the Term Loan. Accretion of the final payment fee, together with amortization of debt discounts and debt issuance costs, is included in interest expense. The Term Loan Facility is secure"
+  ],
+  "ownership": [
+   "sable license to certain patents related to decellularized tissue engineering, referred to as the patent rights, as well as a non-exclusive license to use and practice certain know-how related to the patent rights. The relevant licensed patent on decellularization of tissue expired in 2021. The Company has agreed to use commercially reasonable efforts to develop, register, market and sell products utiliz",
+   "may terminate the agreement if the Company becomes insolvent. Duke may also terminate the license, convert the license into a non-exclusive license or seek assignment of any sublicense if the Company fails to reach diligence milestones within the applicable time period. If the Company abandons any claim, patent or patent application, its rights under the license with respect to such patent rights will be",
+   "r such patent applications or patents in the specified country. Under certain circumstances, Yale may, at its option, convert the exclusive licenses to non-exclusive licenses if the Company declines to initiate certain infringement or interference proceedings with respect to the licensed patents. The Company has agreed to indemnify Yale against certain third-party claims. Payments to Yale under the BVP L",
+   "ity to realize these assets. All losses before income taxes arose in the United States. 1 0. Commitments and Contingencies Patent License Agreements Duke University In March 2006, the Company entered into a license agreement with Duke University (\"Duke\"), which was subsequently amended in 2011, 2014, 2015, 2018, 2019 and 2022 (as amended, the \"Duke License Agreement\"). Under the Duke License Agreement, D",
+   "o development events, clinical trials, regulatory submissions and marketing approval, within specified timeframes. Under the Duke License Agreement, Duke retains the right to use the patent rights for its own educational and research purposes, and to provide the patent rights to other non-profit, governmental or higher-learning institutions for non-commercial purposes without paying royalties or other fe",
+   "acyte, Inc. Notes to Condensed Consolidated Financial Statements (unaudited) In connection with the Company's entry into the Duke License Agreement, the Company granted equity consideration to Duke in the form of 52,693 shares of Common Stock. Under the Duke License Agreement, the Company also agreed to pay Duke: \u2022 a low single-digit percentage royalty on eligible sales of licensed products and licensed "
+  ],
+  "timing": [],
+  "annual_ownership": [
+   "license to certain patents related to decellularized tissue engineering, which we refer to as the patent rights, as well as a non-exclusive license to use and practice certain know-how related to the patent rights. The relevant licensed patent on decellularization of tissue expired in 2021. We have agreed to use commercially reasonable efforts to develop, register, market and sell products utilizing the ",
+   "ach. Duke may terminate the agreement if we become insolvent. Duke may also terminate the license, convert the license into a non-exclusive license or seek assignment of any sublicense if we fail to reach diligence milestones within the applicable time period. If we abandon any claim, patent or patent application, our rights under the license with respect to such patent rights will be terminated in the t",
+   "on written notice to Yale following an uncured material breach. Under certain circumstances, Yale may, at its option, convert the exclusive license to a non-exclusive license if we decline to initiate certain infringement or interference proceedings with respect to the licensed patents. We have agreed to indemnify Yale against certain third-party claims. BioVascular Pancreas In August 2019, we entered in",
+   "r such patent applications or patents in the specified country. Under certain circumstances, Yale may, at its option, convert the exclusive license to a non-exclusive license if we decline to initiate certain infringement or interference proceedings with respect to the licensed patents. We have agreed to indemnify Yale against certain third-party claims. Competition Despite the magnitude and critical nat",
+   "nt applications are, and our future owned and licensed patents may be, co-owned with third parties. If we are unable to obtain an exclusive license to any such third-party co-owners' 89 Table of Contents interest in any future patents or patent applications, such co-owners may be able to license their rights to other third parties, including our competitors, and our competitors could market competing pro",
+   "ent. In addition, the U.S. Government has certain \"march-in\" rights to require us to grant exclusive, partially exclusive, or non-exclusive licenses to such inventions for the benefit of a third party if the U.S. Government determines that: (i) action is necessary to alleviate health or safety needs not reasonably met by us, our assignees, our licensees, or, in some cases, our licensors, (ii) action is n"
+  ],
+  "annual_debt_covenants": [
+   "nistrative agent and collateral agent for the lenders (the \"Loan Agent\") and as lender (\"Avenue\"), providing for a senior secured term loan facility (the \"Term Loan Facility\") of up to $77.5 million in the aggregate that we used to repay indebtedness under the Company's then-existing Revenue Interest Purchase Agreement, dated May 12, 2023 (the \"Purchase Agreement\"), with two purchasers (the \"Purc",
+   ", (ii) interest income earned on our cash and cash equivalents and short-term investments, (iii) interest expense incurred on our Term Loan Facility, finance leases, and our former Purchase Agreement during the periods each were outstanding, (iv) the change in fair value of our derivative liabilities and assets, including the private placement Common Stock warrant liabilities related to the Priva",
+   " operations primarily through the sale of equity securities and convertible debt, borrowings under loan facilities, including the Term Loan Facility, the Purchase Agreement, and, to a lesser extent, through grants from governmental and other agencies. Since our inception, we have incurred significant operating losses and negative cash flows. As of December 31, 2025 and 2024, we had an accumulated",
+   " Avenue Venture Opportunities Fund II, L.P., as administrative agent and collateral agent for the lenders, which provides for the Term Loan Facility of up to $77.5 million in the aggregate that matures on December 1, 2029. The Loan Agreement consists of (i) an initial term loan of $40.0 million, which was fully funded on December 15, 2025, (ii) a $12.5 million delayed draw term loan which will be",
+   "ject to the satisfaction of certain revenue, regulatory approval and liquidity conditions, and (iii) a $25.0 million delayed draw term loan which will be made available at the discretion of the lenders between July 1, 2027 and June 30, 2028, subject to the satisfaction of certain revenue, regulatory approval and liquidity conditions. The proceeds from the initial term loan were used primarily to ",
+   "inancial statements in Part II, Item 8 of this Annual Report on Form 10-K); (5) debt service obligations under our senior secured Term Loan Facility (for additional information see below and Note 8, Debt to our accompanying consolidated financial statements in Part II, Item 8 of this Annual Report on Form 10-K); and (6) payments under our JDRF Agreement (for additional information see Note 14, Co"
+  ],
+  "annual_atm_shelf": [
+   "25 (the \"ATM Prospectus\"), relating to the sale of up to $60 million of Common Stock, that may be issued and sold pursuant to the Sales Agreement, dated as of December 16, 2025, by and between us and TD Cowen (the \"Sales Agreement\"). We will not make any further sales of Common Stock pursuant to the Sales Agreement unless and until a new prospectus, prospectus supplement or registration statement is fi",
+   "s, prospectus supplement or registration statement is filed. Other than the suspension and termination of the ATM Prospectus, the Sales Agreement remains in full force and effect. Also on March 19, 2026, we entered into certain securities purchase agreements, pursuant to which we agreed to issue and sell to certain investors in a registered direct offering 25,000,000 shares of Common Stock at a price o",
+   "ed offering expenses payable by us. The offering closed on March 20, 2026. ATM Facilities On September 1, 2022, we entered into a sales agreement with Jefferies LLC, acting as sales agent (the \"Jefferies ATM Sales Agreement\") for the sale from time to time of up to $80.0 million of shares of Common Stock (the \"Jefferies ATM Facility\"). In December 2024, we sold an aggregate of 1,333,596 shares of Commo",
+   " approximately $10.0 million. On November 21, 2025, the Company delivered a notice to Jefferies LLC terminating the Jefferies ATM Sales Agreement, which termination became effective 10 days thereafter. As of December 31, 2025, no shares remained available for issuance under the Jefferies ATM Facility. On December 16, 2025, we entered into a sales agreement with TD Securities (USA) LLC (\"TD Cowen\"), act",
+   "eement that provided $ 2.5 million in gross proceeds. See Note 10 for further discussion. On September 1, 2022, we entered into a sales agreement with Jefferies LLC, acting as sales agent (the \"Jefferies ATM Sales Agreement\") for the sale from time to time of up to $ 80.0 million of shares of Common Stock (the \"Jefferies ATM 134 Table of Contents HUMACYTE, INC. NOTES TO CONSOLIDATED FINANCIAL STATEMENT",
+   "approximately $ 10.0 million. On November 21, 2025, the Company delivered a notice to Jefferies LLC terminating the Jefferies ATM Sales Agreement, which termination became effective 10 days thereafter. As of December 31, 2025, no shares remained available for issuance under the Jefferies ATM Facility. The Company will not have sufficient liquidity to fund its operations beyond one year from the issuanc"
+  ],
+  "drug_mentions": [
+   "ement. Forward-looking statements may include, for example, statements about: \u2022 our plans and ability to commercialize Symvess \u00ae (acellular tissue engineered vessel-tyod or \"ATEV\") and, if approved by regulatory authorities, our product candidates, successfully and on our anticipated timelines; \u2022 the degree of market acceptance of and the availability of third-party coverage and reimbursement for Symvess and, if appr",
+   "endment, the Distribution Agreement granted Fresenius Medical Care rights to develop and commercialize the Company's 6 millimeter acellular tissue engineered vessel-tyod (the \"Distribution Product\") outside the United States. Pursuant to the Third Amendment, the Company has the sole right to develop and commercialize, and conduct all regulatory matters relating to the Distribution Product on a worldwide basis. In con",
+   "ement. Forward-looking statements may include, for example, statements about: \u2022 our plans and ability to commercialize Symvess \u00ae (acellular tissue engineered vessel-tyod or \"ATEV\") and, if approved by regulatory authorities, our product candidates, successfully and on our anticipated timelines; \u2022 the degree of market acceptance of and the availability of third-party coverage and reimbursement for Symvess and, if appr",
+   "in multiple therapeutic areas. We are initially using our proprietary, scientific technology platform to engineer and manufacture acellular tissue engineered vessels, or ATEVs. On December 19, 2024, the FDA granted full approval for the ATEV under the brand name Symvess \u00ae for use in adults as a vascular conduit for extremity arterial injury when urgent revascularization is needed to avoid imminent limb loss, and auto",
+   "ng American military personnel. We received our first FDA approval of the ATEV on December 19, 2024, a full approval for Symvess (acellular tissue engineered vessel-tyod) for use in adults as a vascular conduit for extremity arterial injury when urgent revascularization is needed to avoid imminent limb loss, and autologous vein graft is not feasible. In April 2023, we announced completion of enrollment of our V007 Ph",
+   " wartime injuries in Ukraine, both of which are described below. On December 19, 2024, the FDA granted full approval for Symvess (acellular tissue engineered vessel-tyod) for use in adults as a vascular conduit for extremity arterial injury when urgent revascularization is needed to avoid imminent limb loss, and autologous vein graft is not feasible. 15 Table of Contents V005 Phase 2/3 Civilian Trial for Vascular Tra",
+   "Vascular Surgery Cases, Innovations and Techniques (JVS-CIT). In the study, titled \"Long-term Safety and Efficacy Outcomes of the Acellular Tissue Engineered Vessel (ATEV) in Extremity Arterial Trauma Repair,\" the ATEV was observed to maintain structural integrity over the long term, exhibit low infection rates, and support high rates of limb salvage in patients followed for up to 36 months. Once early complications ",
+   " life-threatening conditions facing American military personnel. On December 19, 2024, the FDA granted full approval for Symvess (acellular tissue engineered vessel-tyod) for use in adults as a vascular conduit for extremity arterial injury when urgent revascularization is needed to avoid imminent limb loss, and autologous vein graft is not feasible. In February 2025, the FDA completed its required review of commerci"
+  ]
+ }
+}

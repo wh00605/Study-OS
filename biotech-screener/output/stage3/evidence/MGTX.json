@@ -1,0 +1,138 @@
+{
+ "ticker": "MGTX",
+ "cik": 1735438,
+ "sec_name": "MeiraGTx Holdings plc",
+ "docs": {
+  "periodic": {
+   "form": "10-Q",
+   "accession": "0001104659-26-125914",
+   "filing_date": "2026-11-12",
+   "report_date": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125914/mgtx-20260930x10q.htm",
+   "text_path": "raw/stage3/text/1735438_0001104659-26-125914.txt"
+  },
+  "annual": {
+   "form": "10-K",
+   "accession": "0001104659-26-036494",
+   "filing_date": "2026-03-30",
+   "report_date": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926036494/mgtx-20251231x10k.htm",
+   "text_path": "raw/stage3/text/1735438_0001104659-26-036494.txt"
+  }
+ },
+ "facts_retrieved_at": "2026-12-19T21:53:36Z",
+ "burn": {
+  "balance_date": "2026-09-30",
+  "ocf_ytd": -45276000,
+  "ocf_ytd_period": "2026-01-01..2026-09-30",
+  "ocf_q": -24549000,
+  "ocf_q_how": "derived 2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30",
+  "ocf_q_accn": "0001104659-26-125914",
+  "ocf_ttm": 1355000,
+  "ttm_quarters": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "quarters": {
+   "2026-09-30": -24549000,
+   "2026-06-30": -38537000,
+   "2026-03-31": 17810000,
+   "2025-12-31": 46631000
+  }
+ },
+ "cash": {
+  "cash": 184650000,
+  "cash_tag": "CashAndCashEquivalentsAtCarryingValue",
+  "cash_accn": "0001104659-26-125914",
+  "sti": 0.0,
+  "sti_tag": "",
+  "sti_all": {}
+ },
+ "xbrl_in_text": {
+  "cash": true,
+  "sti": false,
+  "ocf_ytd": true
+ },
+ "trials": [
+  {
+   "nct_id": "NCT05926583",
+   "bucket": "industry-led",
+   "sponsor_raw": "MeiraGTx Ocular UK Ltd",
+   "primary_completion_date": "2027-06-30",
+   "primary_completion_type": "ESTIMATED",
+   "interventions": "AAV5-hRKp.RPGR | AAV5-hRKp.RPGR",
+   "conditions": "Retinitis Pigmentosa",
+   "flags_stage1": "",
+   "flags_stage2": ""
+  }
+ ],
+ "snippets": {
+  "liquidity": [
+   "elopment and commercialization of genetic medicines in and related to the area of ophthalmology. As of September 30, 2026, we had cash, cash equivalents and 35 Table of Contents restricted cash of $186.8 million, as well as a total of $23.4 million billed and unbilled receivables from Lilly and Reogen in connection with research and development and transition services and contract manufacturing processes. We are a clinical stage company and have not generated any pro",
+   "and development programs. Our operations have consumed significant amounts of cash since inception. As of September 30, 2026, our cash, cash equivalents and restricted cash were $186.8 million. Based on our cash, cash equivalents, accounts receivable, accounts receivable \u2013 related party, unbilled receivables \u2013 related party, unbilled receivables and tax incentive receivable at September 30, 2026, together with the additional $95.0 million upfront p"
+  ],
+  "going_concern": [],
+  "runway_statement": [],
+  "atm_shelf": [
+   "re-based compensation activity \u200b 824,466 \u200b \u200b \u2014 \u200b \u200b ( 2,244 ) \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b ( 2,244 ) Issuance of ordinary shares in at-the-market offering \u200b 1,770,729 \u200b \u200b \u2014 \u200b \u200b 14,027 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b 14,027 Issuance costs in connection with ordinary shares \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b ( 35 ) \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b ( 35 ) Repurchase of treasury shares \u200b ( 2,300,000 ) \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b ( 18,193 ) \u200b \u200b \u2014 \u200b",
+   "30 ) Share-based compensation activity \u200b 237,245 \u200b \u200b \u2014 \u200b \u200b 4,545 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b 4,545 Issuance of ordinary shares in at-the-market offering \u200b 1,393,636 \u200b \u200b \u2014 \u200b \u200b 14,180 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b 14,180 Issuance of ordinary shares in connection with registered offering \u200b 11,111,111 \u200b \u200b \u2014 \u200b \u200b 100,000 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b 100,000 Contributions from non-controlling interest \u200b \u2014 \u200b \u200b ",
+   "5,781 Share-based compensation activity \u200b 70,162 \u200b \u200b \u2014 \u200b \u200b 8,280 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b 8,280 Issuance of ordinary shares in at-the-market offering \u200b 2,410,603 \u200b \u200b \u2014 \u200b \u200b 32,551 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b 32,551 Issuance of shares in connection with Royalty Note Purchase Agreement \u200b 950,570 \u200b \u200b \u2014 \u200b \u200b 10,000 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b 10,000 Contributions from non-controlling interest \u200b \u2014 \u200b \u200b \u2014 ",
+   "022 ) \u200b $ 67,827 Share-based compensation activity \u200b 457,679 \u200b \u200b \u2014 \u200b \u200b 2,130 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b 2,130 Issuance of ordinary shares in at-the-market offering \u200b 563,379 \u200b \u200b \u2014 \u200b \u200b 4,482 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b 4,482 Issuance costs in connection with ordinary shares \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b ( 12 ) \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b ( 12 ) Other comprehensive loss \u2014 \u200b \u2014 \u200b \u200b \u2014 \u200b ( 1,347 ) \u200b \u2014 \u200b ( 1,347 ) Net loss for the three-month period ended M",
+   ",003 ) \u200b \u200b 33,099 Share-based compensation activity \u200b 80,925 \u200b \u200b \u2014 \u200b \u200b 5,696 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b 5,696 Issuance of ordinary shares in at-the-market offering \u200b 946,921 \u200b \u200b \u2014 \u200b \u200b 5,433 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b 5,433 Issuance costs in connection with ordinary shares \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b ( 14 ) \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b ( 14 ) Other comprehensive loss \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b ( 2,459 ) \u200b \u200b \u2014 \u200b \u200b ( 2,459 ) Net loss for the three-month peri",
+   "s from financing activities for the nine-month periods ended September 30, 2026 and 2025. 25 Table of Contents 7. Ordinary Shares At-the-Market In December 2023, the Company entered into an \" at-the-market \" sales agreement with BofA Securities, Inc., or BofA, pursuant to which the Company may sell from time to time, ordinary shares having an aggregate offering price of up to $ 100.0 million through "
+  ],
+  "warrants_converts": [
+   "In addition, an affiliate of Perceptive Advisors LLC, our largest shareholder that employs a director serving on our board, holds warrants to purchase an aggregate of 700,000 of our ordinary shares. 107 Table of Contents As a result, if these shareholders choose to act together, they would be able to significantly influence all matters submitted to our shareholders for approval, as well as our management an"
+  ],
+  "debt_covenants": [
+   "titution terms. Pursuant to an amendment to the Notes Purchase Agreement entered 29 Table of Contents into on March 25, 2026, the maturity date of the Notes Purchase Agreement was extended from August 2, 2026 to May 2, 2027 and the Company agreed to redeem a portion of the outstanding principal amount equal to $ 25.0 million on or before June 30, 2026. The parties also agreed to amend the warrants fu",
+   "ercise price to $ 8.00 per share. Pursuant to another amendment to the Notes Purchase Agreement entered into on May 12, 2026, the maturity date of the Notes Purchase Agreement was extended from May 2, 2027 to July 1, 2027. In the second quarter of 2026, the Company voluntarily prepaid all outstanding principal and accrued interest under the Notes Purchase Agreement, resulting in the full repayment an",
+   "75.0 million of senior secured notes. \u200b During the second quarter of 2026, the Notes Purchase Agreement was amended to extend its maturity date to July 1, 2027 and to require the repayment of $ 25.0 million of the outstanding principal on or before June 30, 2026. Outstanding borrowings bore interest at a variable annual rate equal to 10.0 % plus one-month secured overnight financing rate, subject to ",
+   "s Agency of any product, and increase by an additional amount if the Third Purchase is funded. The repayment amount is due on the maturity date of June 30, 2036 or earlier acceleration for an event of default or change of control. Interest shall accrue on all past due payments immediately upon the occurrence and during the continuance of an event of default. \u200b The Company's obligations under the Roya",
+   "purchase for the positive data readouts from the Phase 2 AQUAx2 study for AAV-hAQP1 is funded. The repayment amount is due on the maturity date of June 30, 2036 or earlier acceleration for an event of default or change of control. Interest shall accrue on all past due payments immediately upon the occurrence and during the continuance of an event of default. We may elect at any time and at our sole d"
+  ],
+  "ownership": [
+   "duct candidates which are intended to treat other inherited retinal dystrophies. As of the Lilly Effective Date, Lilly has (i) an exclusive license to proprietary intravitreal capsids for use with up to five targets, relating to or useful in the field of ophthalmology, to be selected by Lilly, (ii) an exclusive license to proprietary pan-retinal or rod-specific promoters for use with up to five targets, ",
+   "er preclinical product candidates which are intended to treat other inherited retinal dystrophies. Additionally, Lilly has (i) an exclusive license to proprietary intravitreal capsids for use with up to five targets, relating to or useful in the field of ophthalmology, to be selected by Lilly, (ii) an exclusive license to proprietary pan-retinal or rod-specific promoters for use with up to five targets, ",
+   "shares \u200b ( 2,300,000 ) \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b ( 18,193 ) \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b ( 18,193 ) Issuance of ordinary shares in connection with license agreement \u200b 30,000 \u200b \u200b \u2014 \u200b \u200b 249 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b 249 Other comprehensive gain \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b 172 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b 172 Net loss for the three-month period ended March 31, 2026 \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b \u2014 \u200b \u200b ( 46,313 ) \u200b \u200b \u2014 \u200b \u200b ( 46,313 ) Balance ",
+   "-cash contribution for acquisition of in-process research and development \u200b $ 3,263 \u200b $ \u2014 Issuance of shares in connection with a license agreement \u200b $ 249 \u200b $ \u2014 Fixed asset acquisitions included in accounts payable and accrued expenses \u200b $ 172 \u200b $ 753 Right-of-use assets obtained in exchange for lease liabilities \u200b $ \u2014 \u200b $ 8,200 Change in estimate of asset retirement obligation \u200b $ 290 \u200b $ 1,476 Issuanc",
+   "t of X-linked retinitis pigmentosa associated with mutations in the RPGR gene (the \"RPGR Product\") through the acquisition of the license agreement and related assets associated with the development, manufacture and commercialization of the RPGR Product. The Company paid Janssen an upfront cash purchase price of $ 25.0 million, regaining full ownership and control of the RPGR Product and all associated f",
+   "te\"), MeiraGTx Ocular, MeiraGTx Limited and MeiraGTx UK II (collectively, \"MeiraGTx\"), entered into a strategic collaboration and license agreement with Eli Lilly and Company (\"Lilly\") (the \"Lilly Collaboration Agreement\") for the research, development and commercialization of genetic medicines in and related to the area of ophthalmology. Under the Lilly Collaboration Agreement, MeiraGTx has granted Lill"
+  ],
+  "timing": [
+   "rcement action, which would adversely affect our business, prospects and ability to achieve or sustain profitability. \u200b Interim, \"topline\" and preliminary data from our clinical trials that we announce or publish from time to time may change as more patient data become available and are subject to audit and verification procedures that could result in material changes in the final data. \u200b From ",
+   " procedures that could result in material changes in the final data. \u200b From time to time, we may publicly disclose preliminary or topline data from our clinical trials, which is based on a preliminary analysis of then-available data, and the results and related findings and conclusions are subject to change following a more comprehensive review of the data related to the particular study or tri",
+   " analyses of data, and we may not have received or had the opportunity to fully and carefully evaluate all data. As a result, the topline or preliminary results that we report may differ from future results of the same studies, or different conclusions or considerations may qualify such results, once additional data have been received and fully evaluated. Topline and preliminary data also remai",
+   "ta also remain subject to audit and verification procedures that may result in the final data being materially different from the topline or preliminary data we previously published. As a result, topline and preliminary data should be viewed with caution until the final data are available. \u200b From time to time, we may also disclose interim data from our clinical trials. Interim data from these t",
+   "ay materially change as subject enrollment continues and more data become available. Adverse differences between interim data and topline, preliminary, or final data could significantly harm our business prospects. Further, disclosure of interim data by us or by our competitors could result in volatility in the price of our ordinary shares. Further, others, including regulatory agencies, may no",
+   "y not agree with what we determine is material or otherwise appropriate information to include in our disclosure. If the interim, topline, or preliminary data that we report differ from actual results, or if others, including regulatory authorities, disagree with the conclusions reached, our ability to obtain approval for, and commercialize, our product candidates may be harmed, which could har"
+  ],
+  "annual_ownership": [
+   "al product candidates which are intended to treat other inherited retinal dystrophies. As of the Effective Date, Lilly has (i) an exclusive license to proprietary intravitreal capsids for use with up to five targets, relating to or useful in the field of ophthalmology, to be selected by Lilly, (ii) an exclusive license to proprietary pan-retinal or rod-specific promoters for use with up to five targets, ",
+   "tered into an agreement with ZipBio, a biotechnology company pioneering AI-driven protein therapeutics, which granted MeiraGTx an exclusive license to several proprietary AI-designed complement inhibitors. 19 Table of Contents Our Strengths In addition to our three core therapeutic areas of focus, our ongoing clinical development programs, and our broad pipeline of preclinical programs, we have core capa",
+   "r exclusively license, and we may enter into such licenses from time to time. As of December 31, 2025, we own, co-own, or have an exclusive license to 530 United States and foreign issued or allowed patents and 351 patent applications, pending in the United States and internationally. For any individual patent, the term depends on the applicable law in the country in which the patent is granted. In most ",
+   "may adversely affect UCL's and/or UCLB's reputation. Each Stand-Alone UCLB Agreement may also be terminated or converted to a non-exclusive license by UCLB upon three months' notice if we, based on an independent expert determination, fail to use diligent efforts to develop and commercially exploit licensed products and do not cure such failure within a certain cure period. 29 Table of Contents The First",
+   "al product candidates which are intended to treat other inherited retinal dystrophies. As of the Effective Date, Lilly has (i) an exclusive license to proprietary intravitreal capsids for use with up to five targets, relating to or useful in the field of ophthalmology, to be selected by Lilly, (ii) an exclusive license to proprietary pan-retinal or rod-specific promoters for use with up to five targets, ",
+   "UCL Business Plc, MeiraGTx UK II Limited and MeiraGTx Limited. \u200b 10-K \u200b 001-38520 \u200b 10.22 \u200b 3/26/19 \u200b 10.23\u2020 \u200b Amendment No. 4 to Exclusive License Agreement, dated January 29, 2019, between UCLB and MeiraGTx Limited. \u200b 10-K \u200b 001-38520 \u200b 10.24 \u200b 3/26/19 \u200b 10.24\u2020\u2020 \u200b Collaboration, Option and License Agreement, dated January 30, 2019, by and among Janssen Pharmaceuticals, Inc., MeiraGTx UK II Limited and "
+  ],
+  "annual_debt_covenants": [
+   "orated by Reference \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b Form \u200b \u200b \u200b File No. \u200b \u200b \u200b Exhibit \u200b \u200b \u200b Filing Date \u200b \u200b \u200b Filed/ Furnished Herewith 10.34\u2020\u2020 \u200b Credit Agreement and Guaranty, dated August 2, 2022, by and among MeiraGTx Holdings plc, as borrower, MeiraGTx UK II Limited and MeiraGTx Ireland DAC, as guarantors, the lenders and other parties from time to time party thereto and Perceptive Credit Holdings III, LP, as admin",
+   " Credit Holdings III, LP, as administrative agent and lender. \u200b 10-Q \u200b 001-38520 \u200b 10.1 \u200b 11/10/22 \u200b \u200b 10.35 \u200b Amendment No. 1 to Credit Agreement and Guaranty, dated December 19, 2022, by and among MeiraGTx Holdings plc, as borrower, certain subsidiary guarantors and lenders party thereto, and Perceptive Credit Holdings III, LP, as administrative agent. \u200b 10-K \u200b 001-38520 \u200b 10.36 \u200b 3/14/23 \u200b \u200b 10.36\u2020\u2020 ",
+   "nth tenor, subject to a 1.00% floor. Pursuant to an amendment to the Notes Purchase Agreement entered into on March 25, 2026, the maturity date of the Notes Purchase Agreement has been extended from August 2, 2026 to May 2, 2027 and we have agreed to redeem a portion of the outstanding principal amount of the Tranche 1 Notes equal to $25.0 million on or before June 30, 2026. The Notes Purchase Agreem",
+   "es was to be determined at Perceptive's sole discretion. The Notes Purchase Agreement was amended on March 25, 2026 to extend the maturity date to May 2, 2027, as further described below, and is interest-only during the term. We have the option to redeem outstanding principal notes at any time along with an applicable early redemption fee. Under each of the First Consent and Amendment and the Second ",
+   "ated Notes Purchase Agreement and Amendment No. 1 to Warrant Certificates (the \"Amendments\"). Under these amended agreements, the maturity date of the Notes Purchase Agreement has been extended from August 2, 2026 to May 2, 2027 and we have agreed to redeem a portion of the outstanding principal amount of the Tranche 1 Notes equal to $25.0 million on or before June 30, 2026. The Warrants were amended",
+   "ion. Pursuant to an amendment to the Notes Purchase Agreement entered into on March 25, 2026 as further described in Note 17, the maturity date of the Notes Purchase Agreement has been extended from August 2, 2026 to May 2, 2027 and the Company has agreed to redeem a portion of the outstanding principal amount of the Tranche 1 Notes equal to $ 25.0 million on or before June 30, 2026. The Company has "
+  ],
+  "annual_atm_shelf": [
+   "r all of your investment. \u200b We may raise additional capital pursuant to our shelf registration statement, including through our \" at-the-market\" offering program, or through additional public or private placements, any of which could substantially dilute the investment of our stockholders. \u200b Sales of a substantial number of our ordinary shares in the public market could dilute your ownership interest",
+   "\u200b Sales of a substantial number of our ordinary shares in the public market could dilute your ownership interest. Pursuant to an \"at-the-market\" sales agreement we entered into with BofA Securities, Inc., or BofA, in December 2023, we may sell from time to time, ordinary shares having an aggregate offering price of up to $100.0 million through BofA, acting as our agent. During the year ended December",
+   " ended December 31, 2025, we raised gross proceeds of $15.1 million through the sale of 2,121,883 ordinary shares pursuant to an \"at-the-market\" equity offering program. Whether we choose to affect future sales under the \"at-the-market\" equity offering program will depend on a number of factors, including, among others, market conditions and the trading price of our ordinary shares relative to other ",
+   "price of our ordinary shares relative to other sources of capital. The issuance from time to time of ordinary shares through our \"at-the-market\" equity offering program or in any other equity offering, or the perception that such sales may occur, could have the effect of depressing the market price of our ordinary shares. \u200b Our executive officers, directors and principal shareholders, if they choose ",
+   "received in the past or may receive in the future pursuant to existing or future equity and debt financings, including under our \"at-the-market\" equity offering program. Shareholders may not agree with our decisions, and our use of the proceeds and our existing cash and cash equivalents may not improve our results of operation or enhance the value of our ordinary shares. Our ability to apply certain ",
+   "and other associated costs including the management of our intellectual property portfolio. In December 2023, we entered into an \"at-the-market\" sales agreement with BofA Securities, Inc., or BofA, pursuant to which we may sell from time to time, ordinary shares having an aggregate offering price of up to $100.0 million through BofA, acting as our agent. During the years ended December 31, 2025 and 2"
+  ],
+  "drug_mentions": []
+ }
+}

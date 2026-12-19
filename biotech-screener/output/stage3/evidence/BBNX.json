@@ -1,0 +1,113 @@
+{
+ "ticker": "BBNX",
+ "cik": 1674632,
+ "sec_name": "Beta Bionics, Inc.",
+ "docs": {
+  "periodic": {
+   "form": "10-Q",
+   "accession": "0001674632-26-000003",
+   "filing_date": "2026-10-27",
+   "report_date": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674632/000167463226000003/bbnx-20260930.htm",
+   "text_path": "raw/stage3/text/1674632_0001674632-26-000003.txt"
+  },
+  "annual": {
+   "form": "10-K",
+   "accession": "0001193125-26-067065",
+   "filing_date": "2026-02-24",
+   "report_date": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674632/000119312526067065/bbnx-20251231.htm",
+   "text_path": "raw/stage3/text/1674632_0001193125-26-067065.txt"
+  }
+ },
+ "facts_retrieved_at": "2026-12-19T21:53:30Z",
+ "burn": {
+  "balance_date": "2026-09-30",
+  "ocf_ytd": -50741000,
+  "ocf_ytd_period": "2026-01-01..2026-09-30",
+  "ocf_q": -12287000,
+  "ocf_q_how": "derived 2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30",
+  "ocf_q_accn": "0001674632-26-000003",
+  "ocf_ttm": -59368000,
+  "ttm_quarters": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "quarters": {
+   "2026-09-30": -12287000,
+   "2026-06-30": -14622000,
+   "2026-03-31": -23832000,
+   "2025-12-31": -8627000
+  }
+ },
+ "cash": {
+  "cash": 81551000,
+  "cash_tag": "CashAndCashEquivalentsAtCarryingValue",
+  "cash_accn": "0001674632-26-000003",
+  "sti": 158653000,
+  "sti_tag": "ShortTermInvestments",
+  "sti_all": {
+   "ShortTermInvestments": 158653000
+  }
+ },
+ "xbrl_in_text": {
+  "cash": true,
+  "sti": true,
+  "ocf_ytd": true
+ },
+ "trials": [
+  {
+   "nct_id": "NCT06449677",
+   "bucket": "collaborator-led",
+   "sponsor_raw": "Beta Bionics, Inc.",
+   "primary_completion_date": "2027-06-30",
+   "primary_completion_type": "ESTIMATED",
+   "interventions": "iLet Bionic Pancreas System (BP) | Usual Care (UC)",
+   "conditions": "Cystic Fibrosis-related Diabetes",
+   "flags_stage1": "",
+   "flags_stage2": ""
+  }
+ ],
+ "snippets": {
+  "liquidity": [
+   " products. We have also received payments under collaboration agreements and government grants. As of September 30, 2026 , we had cash, cash equivalents and short-term and long-term investments of $373.6 million. Cash Flows The following table summarizes our cash flows for the periods presented: Nine Months Ended September 30, 2026 2025 (in thousands) Net cash used in operating activities $ (50,741 ) $ (42,298 ) Net cash used in investing activities (65,308 ) (163,46",
+   "ces is capital-intensive. Our operations have consumed substantial amounts of cash since inception. As of September 30, 2026, our cash, cash equivalents and short-term investments were $240.3 million. In January 2025, we completed our initial public offering and a concurrent private placement, pursuant to which we received aggregate net proceeds of approximately $190.4 million and approximately $15.6 million, respectively, in each case after deducting und"
+  ],
+  "going_concern": [],
+  "runway_statement": [
+   "ng cash, cash equivalents and short-term and long-term investments, as well as cash generated from sales of our products, will be sufficient to fund our projected operating expenses and capital expenditure requirements for the foreseeable future. This assessment is based on assumptions that may prove to be wrong, and we could utilize our available capital resources sooner than we expect. We expect to fina"
+  ],
+  "atm_shelf": [],
+  "warrants_converts": [
+   "he issuance of common stock from private placement, net of issuance costs \u2014 15,591 Proceeds from the issuance of common stock and pre-funded warrants, net of underwriting discounts, commissions and issuance costs 161,801 \u2014 Proceeds from stock option exercises and employee stock purchase plan issuances 4,223 2,793 Net cash provided by financing activities 166,024 213,814 Net increase in cash, cash equivalen",
+   "ions and Comprehensive Loss for the three and nine months ended September 30, 2026 and 2025 (Unaudited) 5 Condensed Statements of Convertible Preferred Stock and Stockholders' Equity for the three and nine months ended September 30, 2026 and 2025 (Unaudited) 6 Condensed Statements of Cash Flows for the nine months ended September 30, 2026 and 2025 (Unaudited) 8 Notes to Financial Statements (Unaudited) 9 Ite",
+   "anying notes are an integral part of these unaudited condensed financial statements. 5 BETA BIONICS, INC. CONDENSED STATEMENTS OF CONVERTIBLE PREFERRED STOCK AND STOCKHOLDERS' EQUITY (Unaudited) (In thousands, except number of shares) Nine months ended September 30, 2026 Accumulated Convertible Additional Other Total Preferred Stock Common Stock Paid-in Comprehensive Accumulated Stockholders' Shares Amount S",
+   "it Equity Balance at December 31, 2024 17,228,954 $ 321,373 6,667,793 $ 1 $ 51,311 $ 65 $ ( 296,737 ) $ ( 245,360 ) Conversion of convertible preferred stock into common stock on initial public offering ( 17,228,954 ) ( 321,373 ) 19,827,003 2 321,371 \u2014 \u2014 321,373 Issuance of common stock in initial public offering, net of underwriting discounts and commissions and offering costs of $ 21.7 million \u2014 \u2014 12,475,0",
+   " stock under private placement offering, net of offering costs of $ 1.4 million 1,000,000 \u2014 15,591 \u2014 \u2014 15,591 Reclassification of convertible preferred stock and common stock warrants into common stock on initial public offering \u2014 \u2014 3,369,473 \u2014 57,348 \u2014 \u2014 57,348 Vesting of restricted stock units \u2014 \u2014 190,222 \u2014 \u2014 \u2014 \u2014 \u2014 Stock option exercises \u2014 \u2014 462,107 \u2014 2,793 \u2014 \u2014 2,793 Stock-based compensation expense \u2014 \u2014 \u2014 ",
+   "Capital Income Deficit Equity Balance at June 30, 2025 \u2014 $ \u2014 43,465,136 $ 4 $ 643,742 $ 149 $ ( 342,262 ) $ 301,633 Conversion of convertible preferred stock into common stock on initial public offering \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 Issuance of common stock in initial public offering, net of underwriting discounts and commissions and offering costs of $ 21.7 million \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 Issuance of common stock under private p"
+  ],
+  "debt_covenants": [],
+  "ownership": [
+   "GM models, there is no assurance we will be successful in our efforts. Our development agreement with DexCom provides us with non-exclusive licenses to integrate the currently available generation of DexCom's iCGM technology with our iLet. Under our current commercialization agreement with DexCom, we and DexCom have agreed to commercialize an AID system comprised of our iLet and DexCom's G6 or G7 iCGM. W",
+   "stimable. 21 Xeris Agreements In May 2024, the Company and Xeris Pharmaceuticals, Inc. (\"Xeris\") entered into a collaboration and license agreement (\"Collaboration and License Agreement\") to develop and commercialize glucagon products for use in the Company's pump-based systems. Under the Collaboration and License Agreement, the Company received a worldwide, exclusive, sublicensable license to certain Xe",
+   "ee \"Business\u2014License and Collaboration Agreements\" in our Annual Report on Form 10-K for the year ended December 31, 2025. Device License Agreement with Boston University We have a Device License Agreement with Boston University (BU) that requires ongoing royalty payments and other financial obligations related to products incorporating BU-licensed technology. Under the agreement, we are required to pay ",
+   "s cost of sales or operating expenses, as applicable, and expect these costs to increase as sales volumes grow. Control Algorithm License Agreement with Boston University We have a Control Algorithm license agreement with BU covering automated control system technology incorporated into the iLet. Under the financial terms of the agreement, we are required to pay BU (i) quarterly royalties of a mid-single",
+   "oyalty and license-related costs under this agreement and expect these costs to increase as sales volumes grow. Collaboration and License Agreement with Xeris Pharmaceuticals, Inc. We have a Collaboration and License Agreement with Xeris Pharmaceuticals, Inc. to develop and commercialize a glucagon formulation for use in our bihormonal system. Under this agreement, we paid an upfront fee of $0.5 million ",
+   " regulatory efforts, personnel costs such as salaries, bonuses, stock-based compensation and benefits, payments under third-party license agreements, supplies, development prototypes, design and testing services, depreciation and allocated facilities and information technology expenses, all of which are expensed as incurred. We track research and development expenses by individual product candidate. We e"
+  ],
+  "timing": [],
+  "annual_ownership": [
+   "GM models, there is no assurance we will be successful in our efforts. Our development agreement with DexCom provides us with non-exclusive licenses to integrate the currently available generation of DexCom's iCGM technology with our iLet. Under our current commercialization agreement with DexCom, we and DexCom have agreed to commercialize an AID system comprised of our iLet and DexCom's G6 or G7 iCGM. W",
+   " circumstances, to require the contractor or successors in title to the patent to grant a \"non-exclusive, partially exclusive, or exclusive license\" to a \"responsible applicant or applicants.\" If the patent owner refuses to do so, the government may grant the license itself. If we choose to collaborate with academic institutions to accelerate our preclinical research or development, we cannot be sure tha",
+   "evels, potentially eliminating the fear of hypoglycemia that affects many people with T1D. Through an exclusive collaboration and license agreement with Xeris Pharmaceuticals (Xeris), we are developing a pump-compatible, shelf-stable glucagon formulation utilizing Xeris' XeriSol technology. We plan to initiate at least one pre-pivotal and one pivotal clinical trial prior to submitting the device and algo",
+   "d under Part I. Item IA. \"Risk Factors \u2014Risks Related to Our Intellectual Property .\" License and Collaboration Agreements Device License Agreement with Boston University 12 In December 2015, we and Boston University (BU), entered into a device license agreement, which was amended in December 2017, September 2020, February 2022 and November 2024 (collectively, the Device License Agreement). Under the Dev",
+   " in December 2017, September 2020, February 2022 and November 2024 (collectively, the Device License Agreement). Under the Device License Agreement, we received a royalty-bearing license (with the right to sublicense) under certain of BU's patent rights related to a system and individual components thereof for delivering multiple medicaments to a patient without medicament mis-channeling to make, use, se",
+   "ensed patent rights (collectively, the Licensed Products and Licensed Processes). The rights granted to us by BU under the Device License Agreement are exclusive, subject to certain reserved rights, including BU's right to practice and/or use the licensed patent rights for non-profit purposes such as sponsored research and collaborations, government rights and other third party rights. Furthermore, at BU"
+  ],
+  "annual_debt_covenants": [],
+  "annual_atm_shelf": [],
+  "drug_mentions": []
+ }
+}

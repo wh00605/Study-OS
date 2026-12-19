@@ -1,0 +1,138 @@
+{
+ "ticker": "NTLA",
+ "cik": 1652130,
+ "sec_name": "Intellia Therapeutics, Inc.",
+ "docs": {
+  "periodic": {
+   "form": "10-Q",
+   "accession": "0001193125-26-449862",
+   "filing_date": "2026-11-05",
+   "report_date": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/ntla-20260930.htm",
+   "text_path": "raw/stage3/text/1652130_0001193125-26-449862.txt"
+  },
+  "annual": {
+   "form": "10-K",
+   "accession": "0001193125-26-076550",
+   "filing_date": "2026-02-26",
+   "report_date": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526076550/ntla-20251231.htm",
+   "text_path": "raw/stage3/text/1652130_0001193125-26-076550.txt"
+  }
+ },
+ "facts_retrieved_at": "2026-12-19T21:53:38Z",
+ "burn": {
+  "balance_date": "2026-09-30",
+  "ocf_ytd": -285889000,
+  "ocf_ytd_period": "2026-01-01..2026-09-30",
+  "ocf_q": -85430000,
+  "ocf_q_how": "derived 2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30",
+  "ocf_q_accn": "0001193125-26-449862",
+  "ocf_ttm": -355174000,
+  "ttm_quarters": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "quarters": {
+   "2026-09-30": -85430000,
+   "2026-06-30": -83113000,
+   "2026-03-31": -117346000,
+   "2025-12-31": -69285000
+  }
+ },
+ "cash": {
+  "cash": 156098000,
+  "cash_tag": "CashAndCashEquivalentsAtCarryingValue",
+  "cash_accn": "0001193125-26-449862",
+  "sti": 318012000,
+  "sti_tag": "MarketableSecuritiesCurrent",
+  "sti_all": {
+   "MarketableSecuritiesCurrent": 318012000
+  }
+ },
+ "xbrl_in_text": {
+  "cash": true,
+  "sti": true,
+  "ocf_ytd": true
+ },
+ "trials": [
+  {
+   "nct_id": "NCT06672237",
+   "bucket": "industry-led",
+   "sponsor_raw": "Intellia Therapeutics",
+   "primary_completion_date": "2027-07",
+   "primary_completion_type": "ESTIMATED",
+   "interventions": "nexiguran ziclumeran | Normal Saline as Placebo",
+   "conditions": "Neuromuscular Disease | Neuromuscular Diseases (NMD) | Neurodegenerative Disease | Neurodegenerative Disease, Hereditary | Neurodegenerative Diseases | Neuromuscular Diseases | Nerve Disorders | Nervous System Disease | Nervous System Diseases | Genetic Disease, Inborn | Amyloidosis, Familial | Amyloidosis, Hereditary | Amyloidosis | Polyneuropathies | Amyloid Neuropathies | Amyloid Neuropathies, Familial | Peripheral Nervous System Disease | Peripheral Nervous System Diseases | Metabolism, Inborn Errors | Metabolic Diseases",
+   "flags_stage1": "",
+   "flags_stage2": ""
+  }
+ ],
+ "snippets": {
+  "liquidity": [],
+  "going_concern": [],
+  "runway_statement": [],
+  "atm_shelf": [
+   "uity Balance at December 31, 2025 116,317,060 $ 12 $ 3,260,444 $ 1,032 $ ( 2,590,094 ) $ 671,394 Issuance of common stock through at-the-market offerings, net of issuance costs of $ 222 2,612,344 - 33,569 - - 33,569 Vesting of restricted stock units 1,518,117 - - - - - Stock-based compensation - - 13,479 - - 13,479 Other comprehensive income (loss) - unrealized loss on marketable securities - - - ( 1",
+   "329 ) ( 114,329 ) Balance at March 31, 2025 103,539,685 10 3,070,581 1,057 ( 2,291,729 ) 779,919 Issuance of common stock through at-the-market offerings, net of issuance costs of $ 0 1,459,257 - 13,722 - - 13,722 Vesting of restricted stock units 176,579 - - - - - Issuance of shares under employee stock purchase plan 155,172 - 1,237 - - 1,237 Stock-based compensation - - 22,036 - - 22,036 Other comp",
+   "01,255 ) ( 101,255 ) Balance at June 30, 2025 105,330,693 10 3,107,576 653 ( 2,392,984 ) 715,255 Issuance of common stock through at-the-market offerings, net of issuance costs of $ 0 10,331,367 2 114,451 - - 114,453 Exercise of stock options 8,879 - 97 - - 97 Vesting of restricted stock units 116,346 - - - - - Stock-based compensation - - 19,604 - - 19,604 Other comprehensive income (loss) - unreali",
+   "eeds from issuance of common stock through follow-on public offering 194,580 - Net proceeds from issuance of common stock through at-the-market offerings 33,569 128,175 Proceeds from options exercised 16 97 Issuance of shares through employee stock purchase plan 1,520 1,237 Proceeds from issuance of debt, net of fees paid to lender 73,758 - Payment of debt issuance costs ( 301 ) - Net cash provided b",
+   " funded its operations through its initial public offering (\"IPO\") and concurrent private placements, follow-on public offerings, at-the-market offerings, the sale of convertible preferred stock and debt financing, as well as through its collaboration agreements. The Company expects that its cash, cash equivalents and marketable securities as of September 30, 2026 will enable the Company to fund its ",
+   "losed on April 30, 2026, for aggregate net proceeds of $ 194.6 million after deducting underwriting discounts and commissions. 19 At-the-Market Offering Programs 2022 Sale Agreement In 2022, the Company entered into an Open Market Sale Agreement (the \"2022 Sale Agreement\") with Jefferies LLC (\"Jefferies\"), under which Jefferies was able to offer and sell, from time to time in \"at-the-market\" offering"
+  ],
+  "warrants_converts": [
+   "itial public offering (\"IPO\") and concurrent private placements, follow-on public offerings, at-the-market offerings, the sale of convertible preferred stock and debt financing, as well as through its collaboration agreements. The Company expects that its cash, cash equivalents and marketable securities as of September 30, 2026 will enable the Company to fund its ongoing operating expenses and capital expend",
+   "through our initial public offering (\"IPO\"), private placements, follow-on public offerings, at-the-market offerings, the sale of convertible preferred stock, debt financing and our collaboration agreements. Our Pipeline We are the first company to advance in vivo genome editing product candidates into Phase 3 clinical development. These candidates are being developed for patients with HAE and ATTR amyloidos",
+   "erations through an initial public offering, private placements, follow-on public offerings, at-the-market offerings, the sale of convertible preferred stock, debt financing and our collaboration agreements. As of September 30, 2026, we had $614.8 million in cash, cash equivalents and marketable securities. Follow-on Public Offering On April 28, 2026, we entered into an underwriting agreement related to a fo"
+  ],
+  "debt_covenants": [
+   "400 million (the \"OrbiMed Credit Facility\") , consisting of (i) an initial draw of $ 75 million on the Closing Date (the \"Initial Term Loan\"), (ii) several potential future loans (the \"Delayed Draw Term Loans\") including a potential additional $ 75 million loan at the Company's option upon the approval by the FDA of the Company's BLA for lonvo-z prior to a certain date and three additional potent",
+   "nth Secured Overnight Financing Rate (\"SOFR\") applicable to such period plus (2) an applicable margin of 6.15 %. The Delayed Draw Term Loans are also subject to a fee on the undrawn amounts of 0.50 % per annum. These fees will end when the relevant delayed-draw commitments are funded or terminated, which will be no later than March 31, 2029. Each Delayed Draw Term Loan commitment will expire if t",
+   " 1.8 million . An upfront fee of $ 0.7 million paid to the lender was treated as a deduction to the carrying value of the Initial Term Loan. Debt discounts and issuance costs amounting to $ 2.3 million were then allocated to each of the components of the OrbiMed Credit Facility proportionally based on commitment amounts, resulting in $ 0.6 million being allocated to the Initial Term Loan and $ 1.",
+   "mounts, resulting in $ 0.6 million being allocated to the Initial Term Loan and $ 1.7 million being allocated to the Delayed Draw Term Loans. The 14 debt discounts and issuance costs allocated to the Initial Term Loan were recorded as a direct deduction of the carrying amount of the Initial Term Loan and are being amortized over the term of the loan using the effective interest rate. As of Septem",
+   "f September 30, 2026, the effective interest rate was 11.1 %. The debt discounts and issuance costs allocated to the Delayed Draw Term Loans were recorded to other noncurrent assets. When the Delayed Draw Term Loans are issued, a proportionate amount of the capitalized cost will be reclassified as a direct deduction of the carrying amount of the issued Delayed Draw Term Loan(s). The Company may e",
+   "atives at issuance and through September 30, 2026 were not material. As of September 30, 2026, the carrying amount of the Initial Term Loan, net of unamortized debt discount, issuance costs and exit fee, was approximately $ 73.7 million. The Initial Term Loan is carried at historical cost, adjusted for the debt discount, debt issuance costs and exit fee, and is not required to be carried at fair "
+  ],
+  "ownership": [
+   " developed with our collaborators, which may also require us to defend and/or indemnify our collaborators. For example, through a license agreement between Caribou Biosciences, Inc. and us (the \"Caribou License\"), we sublicense the rights of the Regents of the University of California and the University of Vienna (collectively, \"UC/Vienna\") to a worldwide patent portfolio that covers methods of use and c",
+   "l property with our licensors or their licensors, regarding the scope of our rights to intellectual property that is subject to a license agreement, including those relating to: \u2022 the scope of rights, if any, granted under the license agreement (e.g., the Caribou License) and other issues related to the terms of the license agreement; \u2022 whether and the extent to which our technology, products and process",
+   "our technology, products and processes infringe, or derive from, intellectual property of the licensor that is not subject to the license agreement; \u2022 whether our licensor or its licensor in the case of a sublicense (e.g., UC/Vienna as Caribou's licensor in the case of our Caribou License) had the right to grant the license agreement, or whether they are compliant with their contractual obligations to th",
+   " property by our licensors and by us and our partners; and \u2022 the amounts of royalties, milestones or other payments due under the license agreement. If disputes over intellectual property that we have licensed prevent or impair our ability to maintain our current licensing arrangements on acceptable terms or are insufficient to provide us the necessary rights to use the intellectual property, we may be u",
+   "est interests or will result in valid and enforceable patents or other intellectual property rights. Pursuant to the terms of the license agreements with our licensors, the licensors may have the right to control enforcement of our licensed patents or defense of any claims asserting the invalidity of these patents and, even if we are permitted to pursue such enforcement or defense, we cannot ensure the c",
+   "llectual property, UC retained the right to control the prosecution, enforcement and defense of this intellectual property in its license agreement with Caribou and, pursuant to an Invention Management Agreement, shares these responsibilities with CRISPR Therapeutics AG and, under certain circumstances, ERS Genomics, Ltd., as the designated managers of the intellectual property. For these reasons, UC may"
+  ],
+  "timing": [
+   "need with a single intravenous (\"IV\") infusion that is administered in an outpatient setting. In April 2026, we reported positive topline data from the global Phase 3 HAELO clinical trial of lonvo-z in HAE, and preparations are underway for the planned commercial launch of lonvo-z in the first quarter of 2027, if approved. Our management's discussion and analysis of our financial condition and ",
+   "atients were enrolled in the trial and received a one-time 50 mg dose of lonvo-z or placebo. In April 2026, we announced positive topline results from the global Phase 3 HAELO clinical trial. In June 2026, we reported additional data in a late-breaking oral session at the European Academy of Allergy & Clinical Immunology Annual Congress 2026 and in a manuscript published in the New England Jour"
+  ],
+  "annual_ownership": [
+   "ive in vivo targets to which Regeneron may develop CRISPR/Cas-based therapeutic products to fifteen and (b) grant Regeneron a non-exclusive license under certain of our intellectual property (\"IP\") to independently develop and commercialize up to 10 CRISPR/Cas-based ex vivo gene edited products made using certain defined cell types. In September 2023, we further amended the 2016 Regeneron Agreement (the ",
+   "llaboration with third parties. Caribou Biosciences In-Licensed Intellectual Property (\"Caribou\") In July 2014, we entered into a license agreement with Caribou (the \"Caribou License\"), as subsequently amended and supplemented, for an exclusive, worldwide license for human therapeutic, prophylactic, and palliative uses, except for anti-fungal and anti-microbial uses, defined in the license agreement as o",
+   " developed with our collaborators, which may also require us to defend and/or indemnify our collaborators. For example, through a license agreement between Caribou Biosciences, Inc. and us (the \"Caribou License\"), we sublicense the rights of the Regents of the University of California and the University of Vienna (collectively, \"UC/Vienna\") to a worldwide patent portfolio that covers methods of use and c",
+   "l property with our licensors or their licensors, regarding the scope of our rights to intellectual property that is subject to a license agreement, including those relating to: \u2022 the scope of rights, if any, granted under the license agreement (e.g, the Caribou License) and other issues related to the terms of the license agreement; \u2022 whether and the extent to which our technology, products and processe",
+   "our technology, products and processes infringe, or derive from, intellectual property of the licensor that is not subject to the license agreement; \u2022 whether our licensor or its licensor in the case of a sublicense (e.g., UC/Vienna as Caribou's licensor in the case of our Caribou License) had the right to grant the license agreement, or whether they are compliant with their contractual obligations to th",
+   " property by our licensors and by us and our partners; and \u2022 the amounts of royalties, milestones or other payments due under the license agreement. If disputes over intellectual property that we have licensed prevent or impair our ability to maintain our current licensing arrangements on acceptable terms or are insufficient to provide us the necessary rights to use the intellectual property, we may be u"
+  ],
+  "annual_debt_covenants": [],
+  "annual_atm_shelf": [
+   "sales and issuances of our common stock or rights to purchase common stock, including pursuant to our equity incentive plans and \"at-the-market\" offerings, could result in additional dilution of the percentage ownership of stockholders and could cause our stock price to fall. We will need additional capital in the future to continue our planned operations. To the extent we raise additional capital by",
+   " through our initial public offering and concurrent private placements, follow-on public offerings, our collaboration agreements, at-the-market offerings and the sale of convertible preferred stock. As of December 31, 2025, we had $605.1 million in cash, cash equivalents and marketable securities. At-the-Market Offering Programs 2022 Sale Agreement In 2022, we entered into an Open Market Sale Agreeme",
+   "e \"2022 Sale Agreement\") with Jefferies LLC (\"Jefferies\"), under which Jefferies is able to offer and sell, from time to time in \"at-the-market\" offerings, shares of our common stock having aggregate gross proceeds of up to $400.0 million. In February 2024, we entered into an amendment to the 2022 Sale Agreement (the \"2022 Sale Agreement, as amended\") to increase the size of the at-the-market offerin",
+   "ed by financing activities of $131.5 million during the year ended December 31, 2025 includes $128.2 million in net proceeds from at-the-market offerings, $2.6 million in cash received from the issuance of shares through our employee stock purchase plan and $0.7 million in cash received from the exercise of stock options. Net cash provided by financing activities of $185.7 million during the year end",
+   "ed by financing activities of $185.7 million during the year ended December 31, 2024 includes $176.9 million in net proceeds from at-the-market offerings, $5.9 million in cash received from the exercise of stock options and $3.0 million in cash received from the issuance of shares through our employee stock purchase plan. Contractual Obligations We have entered into arrangements that contractually ob",
+   " Balance at December 31, 2022 87,103,007 $ 9 $ 2,420,223 $ ( 7,461 ) $ ( 1,177,187 ) $ 1,235,584 Issuance of common stock through at-the-market offerings, net of issuance costs of $ 376 4,122,824 - 121,870 - - 121,870 Contingent consideration paid to Rewrite Holders 567,045 - 24,126 - - 24,126 Exercise of stock options 385,130 - 6,599 - - 6,599 Vesting of restricted stock units 677,055 - - - - - Issu"
+  ],
+  "drug_mentions": [
+   " of lonvoguran ziclumeran (\"lonvo-z,\" previously referred to as NTLA-2002) for the treatment of hereditary angioedema (\"HAE\") and nexiguran ziclumeran (\"nex-z,\" previously referred to as NTLA-2001) for the treatment of transthyretin (\"ATTR\") amyloidosis. These lead product candidates are the first in vivo genome editing product candidates to advance into Phase 3 clinical development. These systemically admi",
+   "n the U.S. in the first quarter of 2027, or the success of such program; \u2022 our ability to execute our clinical study strategy for nexiguran ziclumeran (\"nex-z,\" previously referred to as NTLA-2001), our program for the treatment of transthyretin (\"ATTR\") amyloidosis, including our ability to successfully complete the MAGNITUDE and MAGNITUDE-2 Phase 3 studies, or the success of such program; \u2022 our ability to",
+   " of lonvoguran ziclumeran (\"lonvo-z,\" previously referred to as NTLA-2002) for the treatment of hereditary angioedema (\"HAE\") and nexiguran ziclumeran (\"nex-z,\" previously referred to as NTLA-2001) for the treatment of transthyretin (\"ATTR\") amyloidosis. These lead product candidates are the first in vivo genome editing product candidates to advance into Phase 3 clinical development. These systemically admi",
+   " (\"FDA\") placed on our investigational new drug (\"IND\") applications for the MAGNITUDE and MAGNITUDE-2 Phase 3 clinical trials of nexiguran ziclumeran (\"nex-z\") for the treatment of patients with transthyretin (\"ATTR\") amyloidosis with cardiomyopathy (\"ATTR-CM\") and hereditary ATTR amyloidosis with polyneuropathy (\"ATTRv-PN\"), respectively, we have resumed, and intend to successfully complete, the MAGNITUDE",
+   "solving any or all of these issues. With regards to CRISPR-based therapies specifically, we are in clinical-stage development for nexiguran ziclumeran (\"nex-z,\" previously referred to as NTLA-2001) and for lonvoguran ziclumeran, (\"lonvo-z,\" previously referred to as NTLA-2002) and advancing towards clinical testing for our other in vivo and ex vivo product candidates. Although one CRISPR-edited ex vivo ther",
+   "z in the U.S. in the first half of 2027, or the success of such program; \u2022 our ability to execute our clinical study strategy for nexiguran ziclumeran (\"nex-z,\" also referred to as NTLA-2001), our program for the treatment of transthyretin (\"ATTR\") amyloidosis, including the ability to resume dosing and screening in the MAGNITUDE Phase 3 clinical trial by resolving the clinical hold placed by the U.S. Food ",
+   "opment of lonvoguran ziclumeran (\"lonvo-z,\" also referred to as NTLA-2002) for the treatment of hereditary angioedema (\"HAE\") and nexiguran ziclumeran (\"nex-z,\" also referred to as NTLA-2001) for the treatment of transthyretin (\"ATTR\") amyloidosis. These lead product candidates are the first in vivo genome editing product candidates into Phase 3 development. These systemically administered CRISPR-based cand",
+   "solving any or all of these issues. With regards to CRISPR-based therapies specifically, we are in clinical-stage development for nexiguran ziclumeran (\"nex-z,\" also referred to as NTLA-2001) (pending resolution of the clinical hold on the IND for the MAGNITUDE trial) and for lonvoguran ziclumeran, (\"lonvo-z,\" also known as NTLA-2002) and advancing towards clinical testing for our other in vivo and ex vivo "
+  ]
+ }
+}
