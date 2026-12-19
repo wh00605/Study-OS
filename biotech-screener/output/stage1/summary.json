@@ -1,0 +1,64 @@
+{
+  "retrieved_at": "20261219T212805Z",
+  "api_version": "2.0.5",
+  "api_data_timestamp": "2026-12-18T10:00:05",
+  "window": [
+    "2027-03-19",
+    "2027-12-19"
+  ],
+  "query_window": [
+    "2027-03-01",
+    "2027-12-31"
+  ],
+  "query_params": {
+    "filter.overallStatus": "ACTIVE_NOT_RECRUITING",
+    "filter.advanced": "AREA[Phase]PHASE3 AND AREA[PrimaryCompletionDate]RANGE[2027-03-01,2027-12-31]",
+    "fields": "NCTId|BriefTitle|Phase|OverallStatus|LeadSponsorName|LeadSponsorClass|CollaboratorName|CollaboratorClass|PrimaryCompletionDate|PrimaryCompletionDateType|ResultsFirstPostDate|LastUpdatePostDate|EnrollmentCount|EnrollmentType|PrimaryOutcomeMeasure|PrimaryOutcomeTimeFrame|Condition|HasResults|InterventionName",
+    "sort": "PrimaryCompletionDate:asc"
+  },
+  "expected_total": 448,
+  "retrieved_unique": 448,
+  "pages": 3,
+  "counts": {
+    "bucket_A_industry_led": 246,
+    "bucket_B_collaborator_led": 20,
+    "excluded_no_industry_party": 108,
+    "excluded_outside_window": 42,
+    "parked_phase2_3": 32
+  },
+  "reasons": {
+    "bucket_A_industry_led [flag: month date straddles edge]": 28,
+    "bucket_A_industry_led": 218,
+    "excluded_outside_window: primary completion 2027-03-01 outside window": 5,
+    "excluded_outside_window: primary completion 2027-03-08 outside window": 1,
+    "excluded_outside_window: primary completion 2027-03-09 outside window": 2,
+    "excluded_outside_window: primary completion 2027-03-11 outside window": 1,
+    "excluded_outside_window: primary completion 2027-03-14 outside window": 1,
+    "excluded_outside_window: primary completion 2027-03-15 outside window": 2,
+    "excluded_outside_window: primary completion 2027-03-16 outside window": 3,
+    "excluded_outside_window: primary completion 2027-03-17 outside window": 1,
+    "excluded_outside_window: primary completion 2027-03-18 outside window": 1,
+    "excluded_outside_window: primary completion 2027-12-20 outside window": 3,
+    "excluded_outside_window: primary completion 2027-12-27 outside window": 2,
+    "excluded_outside_window: primary completion 2027-12-28 outside window": 1,
+    "excluded_outside_window: primary completion 2027-12-30 outside window": 2,
+    "excluded_outside_window: primary completion 2027-12-31 outside window": 17,
+    "bucket_B_collaborator_led [flag: month date straddles edge]": 6,
+    "bucket_B_collaborator_led": 14,
+    "parked_phase2_3: Phase 2/3 trial, held out of main buckets for v1 [flag: month date straddles edge]": 2,
+    "parked_phase2_3: Phase 2/3 trial, held out of main buckets for v1": 30,
+    "excluded_no_industry_party: lead sponsor class OTHER, no industry collaborator [flag: month date straddles edge]": 12,
+    "excluded_no_industry_party: lead sponsor class OTHER_GOV, no industry collaborator [flag: month date straddles edge]": 1,
+    "excluded_no_industry_party: lead sponsor class OTHER, no industry collaborator": 80,
+    "excluded_no_industry_party: lead sponsor class NIH, no industry collaborator": 8,
+    "excluded_no_industry_party: lead sponsor class NETWORK, no industry collaborator": 4,
+    "excluded_no_industry_party: lead sponsor class OTHER_GOV, no industry collaborator": 2,
+    "excluded_no_industry_party: lead sponsor class NETWORK, no industry collaborator [flag: month date straddles edge]": 1
+  },
+  "raw_file": "raw/stage1/ctgov_studies_20261219T212805Z.json",
+  "http_stats": {
+    "network": 4,
+    "cache_hits": 0,
+    "retries": 0
+  }
+}

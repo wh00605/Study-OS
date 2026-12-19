@@ -1,0 +1,32 @@
+{
+  "run_name": "v1",
+  "readout_window": {
+    "start": "2027-03-19",
+    "end": "2027-12-19"
+  },
+  "trial_statuses": [
+    "ACTIVE_NOT_RECRUITING"
+  ],
+  "phase": "PHASE3",
+  "phase2_3_handling": "park in separate list, not in main buckets",
+  "therapeutic_areas": "all",
+  "market_cap": {
+    "max_usd": 2000000000,
+    "soft_floor_flag_usd": 50000000,
+    "hard_floor": null
+  },
+  "include_foreign_issuers": false,
+  "price_source": "user CSV at Stage 3: ticker, price, shares_outstanding, share_unit, as_of_date",
+  "price_staleness_trading_days": 5,
+  "sec_user_agent_env_var": "SEC_USER_AGENT",
+  "ctgov": {
+    "base": "https://clinicaltrials.gov/api/v2",
+    "page_size": 200,
+    "min_interval_seconds": 1.0
+  },
+  "sanity_check_trials": [
+    "NCT05949593",
+    "NCT06881784"
+  ],
+  "sanity_check_note": "Chosen 2026-12-19 via a separate registry query (industry lead, Phase 3, other date ranges, no status filter), then verified on each /studies/{nctId} record. Not supplied by the user."
+}

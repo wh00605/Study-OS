@@ -1,0 +1,8 @@
+# Raw API and EDGAR caches: large, re-fetchable
+cache/
+raw/
+# Local contact details for the SEC User-Agent header. Never commit.
+.env
+.env.*
+__pycache__/
+.pytest_cache/
